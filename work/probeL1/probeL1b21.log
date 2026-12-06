@@ -1,0 +1,1535 @@
+SM1:BL:511f6b:81ca2f;FEAT:A0F83180:20282000;POC:F;RCY:0;EMMC:0;READ:0;0.0;CHK:0;
+bl2_stage_init 0x01
+bl2_stage_init 0x81
+hw id: 0x0001 - pwm id 0x00
+bl2_stage_init 0xc0
+bl2_stage_init 0x02
+
+L0:00000000
+L1:00000703
+L2:00008067
+L3:15000020
+S1:00000000
+B2:20282000
+B1:a0f83180
+
+TE: 150816
+
+BL2 Built : 15:21:48, Aug 28 2019. g12a g1bf2b53 - luan.yuan@droid15-sz
+
+Board ID = 1
+Set cpu clk to 24M
+Set clk81 to 24M
+Use GP1_pll as DSU clk.
+DSU clk: 1200 Mhz
+CPU clk: 1200 MHz
+Set clk81 to 166.6M
+eMMC boot @ 0
+sw8 s
+DDR driver_vesion: LPDDR4_PHY_V_0_1_18 build time: Aug 28 2019 15:21:45
+board id: 1
+Load FIP HDR from eMMC, src: 0x00010200, des: 0xfffd0000, size: 0x00004000, part: 0
+fw parse done
+Load ddrfw from eMMC, src: 0x00060200, des: 0xfffd0000, size: 0x0000c000, part: 0
+Load ddrfw from eMMC, src: 0x00038200, des: 0xfffd0000, size: 0x00004000, part: 0
+PIEI prepare done
+fastboot data load
+00000000
+emmc switch 1 ok
+ddr saved addr:00016000
+Load ddr parameter from eMMC, src: 0x02c00000, des: 0xfffd0000, size: 0x00001000, part: 0
+00000000
+emmc switch 0 ok
+fastboot data verify
+verify result: 265
+Cfg max: 5, cur: 1. Board id: 255. Force loop cfg
+DDR4 probe
+ddr clk to 912MHz
+Load ddrfw from eMMC, src: 0x00014200, des: 0xfffd0000, size: 0x0000c000, part: 0
+
+dmc_version 0001
+Check phy result
+INFO : End of initialization
+INFO : End of read enable training
+INFO : End of fine write leveling
+INFO : ERROR : Training has failed!
+1D training failed
+Cfg max: 5, cur: 2. Board id: 255. Force loop cfg
+DDR3 probe
+ddr clk to 792MHz
+Load ddrfw from eMMC, src: 0x0002c200, des: 0xfffd0000, size: 0x0000c000, part: 0
+
+dmc_version 0001
+Check phy result
+INFO : End of initialization
+INFO : End of read enable training
+INFO : End of fine write leveling
+INFO : End of read dq deskew training
+INFO : End of MPR read delay center optimization
+INFO : End of Write leveling coarse delay
+INFO : End of write delay center optimization
+INFO : End of read delay center optimization
+INFO : End of max read latency training
+INFO : Training has run successfully!
+1D training succeed
+aml_ddr_fw_vesion: LPDDR4_PHY_V_0_1_18 build time: Aug 28 2019 13:53:31
+auto size-- 65535DDR cs0 size: 4096MB
+DDR cs1 size: 0MB
+DMC_DDR_CTRL: 0000002dDDR size: 3928MB
+cs0 DataBus test pass
+cs0 AddrBus test pass
+
+100bdlr_step_size ps== 415
+result report
+boot times 0Enable ddr reg access
+00000000
+emmc switch 3 ok
+Authentication key not yet programmed
+get rpmb counter error 0x00000007
+00000000
+emmc switch 0 ok
+Load FIP HDR from eMMC, src: 0x00010200, des: 0x01700000, size: 0x00004000, part: 0
+Load BL3X from eMMC, src: 0x00078200, des: 0x01768000, size: 0x000c8000, part: 0
+bl2z: ptr: 05129330, size: 00001e40
+0.0;M3 CHK:0;cm4_sp_mode 0
+MVN_1=0x00000000
+MVN_2=0x00000000
+[Image: g12a_v1.1.3390-6ac5299 2019-09-26 14:09:46 luan.yuan@droid15-sz]
+OPS=0x10
+ring efuse init
+2b 0c 10 00 01 21 06 00 00 08 35 38 57 4b 52 50 
+[0.017354 Inits done]
+secure task start!
+high task start!
+low task start!
+run into bl31
+NOTICE:  BL31: v1.3(release):4fc40b1
+NOTICE:  BL31: Built : 15:57:33, May 22 2019
+NOTICE:  BL31: G12A normal boot!
+NOTICE:  BL31: BL33 decompress pass
+ERROR:   Error initializing runtime service opteed_fast
+
+
+U-Boot 2015.01 (Aug 17 2020 - 19:26:30)
+
+DRAM:  3.8 GiB
+Relocation Offset is: d6e5e000
+spi_post_bind(spifc): req_seq = 0
+register usb cfg[0][1] = 00000000d7f3ec88
+NAND:  get_sys_clk_rate_mtd() 290, clock setting 200!
+NAND device id: 0 ff ff ff ff ff 
+No NAND device found!!!
+nand init failed: -6
+get_sys_clk_rate_mtd() 290, clock setting 200!
+NAND device id: 0 ff ff ff ff ff 
+No NAND device found!!!
+nand init failed: -6
+MMC:   aml_priv->desc_buf = 0x00000000d3e4ea70
+aml_priv->desc_buf = 0x00000000d3e50db0
+SDIO Port B: 0, SDIO Port C: 1
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 400000
+emmc/sd response timeout, cmd8, status=0x1ff2800
+emmc/sd response timeout, cmd55, status=0x1ff2800
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 40000000
+aml_sd_retry_refix[983]:delay = 0x0,gadjust =0x162000
+[mmc_startup] mmc refix success
+init_part() 297: PART_TYPE_AML
+[mmc_init] mmc init success
+      Amlogic multi-dtb tool
+      GZIP format, decompress...
+      Multi dtb detected
+      Multi dtb tool version: v2 .
+      Support 4 dtbs.
+        aml_dt soc: sm1 platform: ac213 variant: 4g
+        dtb 0 soc: g12a   plat: u212   vari: 2g
+        dtb 1 soc: g12a   plat: u212   vari: 4g
+        dtb 2 soc: sm1   plat: ac213   vari: 2g
+        dtb 3 soc: sm1   plat: ac213   vari: 4g
+      Find match dtb: 3
+start dts,buffer=00000000d3e53620,dt_addr=00000000d3e53620
+get_partition_from_dts() 91: ret 0
+      Amlogic multi-dtb tool
+      Single dtb detected
+get_partition_from_dts: not find /partitions node FDT_ERR_NOTFOUND.
+get_ptbl_from_dtb()-272: get partition table from dts faild
+mmc_device_init()-1254: get partition table from dtb failed
+init_part() 297: PART_TYPE_AML
+eMMC/TSD partition table have been checked OK!
+crc32_s:0x1577dad == storage crc_pattern:0x1577dad!!!
+crc32_s:0xee152b83 == storage crc_pattern:0xee152b83!!!
+crc32_s:0x79f50f07 == storage crc_pattern:0x79f50f07!!!
+mmc env offset: 0x4d400000 
+In:    serial
+Out:   serial
+Err:   serial
+reboot_mode=cold_boot
+[store]To run cmd[emmc dtb_read 0x1000000 0x40000]
+_verify_dtb_checksum()-3477: calc 23b4a1bc, store 23b4a1bc
+_verify_dtb_checksum()-3477: calc 23b4a1bc, store 23b4a1bc
+dtb_read()-3694: total valid 2
+update_old_dtb()-3675: do nothing
+      Amlogic multi-dtb tool
+      GZIP format, decompress...
+      Multi dtb detected
+      Multi dtb tool version: v2 .
+      Support 4 dtbs.
+        aml_dt soc: sm1 platform: ac213 variant: 4g
+        dtb 0 soc: g12a   plat: u212   vari: 2g
+        dtb 1 soc: g12a   plat: u212   vari: 4g
+        dtb 2 soc: sm1   plat: ac213   vari: 2g
+        dtb 3 soc: sm1   plat: ac213   vari: 4g
+      Find match dtb: 3
+amlkey_init() enter!
+[EFUSE_MSG]keynum is 4
+vpu: clk_level in dts: 7
+vpu: vpu_power_on
+vpu: set clk: 666667000Hz, readback: 666666667Hz(0x100)
+vpu: vpu_module_init_config
+vpp: vpp_init
+vpp: vpp osd2 matrix rgb2yuv..............
+cvbs: cpuid:0x2b
+Net:   [KM]Error:f[keymanage_dts_get_key_device]L105:eth_exphy_para key name is not exist
+[KM]Error:f[_get_km_ops_by_name]L248:key eth_exphy_para not know device 4
+[KM]Error:f[key_unify_read]L312:key[eth_exphy_para] no cfg in dts
+dwmac.ff3f0000 Waiting for PHY auto negotiation to complete.... done
+The Best Window is index 44
+[KM]Error:f[keymanage_dts_get_key_device]L105:eth_exphy_para key name is not exist
+[KM]Error:f[_get_km_ops_by_name]L248:key eth_exphy_para not know device 4
+[KM]Error:f[key_unify_write]L279:key[eth_exphy_para] no cfg in dts
+libfdt fdt_setprop(): FDT_ERR_NOSPACE
+dwmac.ff3f0000amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+
+CONFIG_AVB2: null 
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+wipe_data=successful
+wipe_cache=successful
+upgrade_step=2
+reboot_mode:::: cold_boot
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+hpd_state=1
+edid preferred_mode is <NULL>[0]
+hdr mode is 1
+dv  mode is ver:0  len: 0
+hdr10+ mode is 0
+[OSD]load fb addr from dts:/meson-fb
+[OSD]load fb addr from dts:/fb
+[OSD]set initrd_high: 0xdf800000
+[OSD]fb_addr for logo: 0xdf800000
+[OSD]load fb addr from dts:/meson-fb
+[OSD]load fb addr from dts:/fb
+[OSD]fb_addr for logo: 0xdf800000
+[OSD]VPP_OFIFO_SIZE:0xfff01fff
+[CANVAS]canvas init
+[CANVAS]addr=0xdf800000 width=3840, height=2160
+[OSD]osd_hw.free_dst_data: 0,3839,0,2159
+[OSD]osd1_update_disp_freescale_enable
+cvbs: outputmode[2160p60hz] is invalid
+vpp: vpp_matrix_update: 2
+set hdmitx VIC = 97
+config HPLL = 5940000 frac_rate = 1
+HPLL: 0x3b3a04f7
+HPLL: 0x1b3a04f7
+HPLLv1: 0xdb3a04f7
+config HPLL done
+j = 10  vid_clk_div = 1
+hdmitx: set enc for VIC: 97
+hdmitx phy setting done
+enc_vpu_bridge_reset[1245]
+rx version is 2.0  div=40
+vpp: Rx hdr_info.hdr_sup_eotf_smpte_st_2084 = 1
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+gpio: pin GPIOAO_3 (gpio 3) value is 1
+SARADC channel(2) is 0x1fe.
+saradc - saradc sub-system
+
+Usage:
+saradc saradc open <channel>	- open a SARADC channel
+saradc close	- close the SARADC
+saradc getval	- get the value in current channel
+saradc test	- test the SARADC by channel-7
+saradc get_in_range <min> <max>	- return 0 if current value in the range of current channel
+
+Command: bcb uboot-command 
+Start read misc partition datas!
+BCB hasn't any datas,exit!
+InUsbBurn
+[MSG]sof
+Set Addr 9
+Get DT cfg
+Get DT cfg
+Get DT cfg
+Try connect time out 701, 700, 4066
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+Hit Enter or space or Ctrl+C key to stop autoboot -- :  1  0 
+card in
+co-phase 0x2, tx-dly 0, clock 400000
+co-phase 0x2, tx-dly 0, clock 400000
+co-phase 0x2, tx-dly 0, clock 400000
+co-phase 0x2, tx-dly 0, clock 400000
+co-phase 0x2, tx-dly 0, clock 40000000
+aml_sd_retry_refix[983]:delay = 0x0,gadjust =0x172000
+[mmc_startup] mmc refix success
+init_part() 274: PART_TYPE_EFI
+[mmc_init] mmc init success
+Device: SDIO Port B
+Manufacturer ID: 6f
+OEM: 303
+Name: SDABC 
+Tran Speed: 50000000
+Rd Block Len: 512
+SD version 3.0
+High Capacity: Yes
+Capacity: 29.1 GiB
+mmc clock: 40000000
+Bus Width: 4-bit
+reading cfgload
+286 bytes read in 2 ms (139.6 KiB/s)
+## Executing script at 01080000
+=== UX SD STAGE1 (devnr=0 partnr=1) ===
+reading uxcfg2
+351 bytes read in 2 ms (170.9 KiB/s)
+ux stage2 loaded
+## Executing script at 04000000
+=== UX STAGE2 ===
+reading uxdtb.img
+94504 bytes read in 7 ms (12.9 MiB/s)
+ux dtb ok
+reading uxboot.img
+54908928 bytes read in 2981 ms (17.6 MiB/s)
+ux image ok
+avb2: 0
+ee_gate_off ...
+avb2: 0
+## Booting Android Image at 0x01080000 ...
+reloc_addr =d43d3690
+copy done
+No androidboot.dtbo_idx configuredStart read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+active_slot is normal
+load dtb from 0x1000000 ......
+      Amlogic multi-dtb tool
+      Single dtb detected
+find 1 dtbos
+No androidboot.dtbo_idx configured
+And no dtbos will be applied
+   Uncompressing Kernel Image ... OK
+   kernel loaded at 0x01080000, end = 0x018800c0
+   Loading Ramdisk to d0a4b000, end d3e4b000 ... OK
+   Loading Device Tree to 000000001ffe5000, end 000000001ffff2dd ... OK
+
+Starting kernel ...
+
+uboot time: 10003283 us
+
+Project Silicium for Amlogic X96max+
+Firmware Version 4.0 Build at 06:49:24 on Nov 30 2026
+
+MMU InMMU: 25 regions
+MMU: map valid
+MMU: HOBs built, enabling
+MMU: enabled
+SEC: memory HOBs done
+SEC: platform HOBs done (Success)
+SEC: HOB list ok, 59 entries
+SEC: constructor debug
+SEC: constructor guided-section
+SEC: constructor mmu
+SEC: constructor lzma
+SEC: constructors done
+SEC: HOB list ok, 63 entries
+SEC: FV decompressed (Success)
+SEC: loading DXE core
+Loading DxeCore at 0x006FCE5000 EntryPoint=0x006FCE6A90
+HOBLIST address in DXE = 0x6FB1F018
+Memory Allocation 0x00000007 0x7300000 - 0x73FFFFF
+Memory Allocation 0x00000007 0x7500000 - 0x1FFE4FFF
+Memory Allocation 0x00000007 0x1FFFE000 - 0x3D7FFFFF
+Memory Allocation 0x00000007 0x3E000000 - 0x3FFFFFFF
+Memory Allocation 0x00000004 0x40000000 - 0x407FFFFF
+Memory Allocation 0x00000004 0x40800000 - 0x4080FFFF
+Memory Allocation 0x00000004 0x40810000 - 0x4084FFFF
+Memory Allocation 0x00000007 0x40850000 - 0x5FFFFFFF
+Memory Allocation 0x00000007 0x60000000 - 0x6FFFFFFF
+Memory Allocation 0x00000007 0x70000000 - 0x7F7FFFFF
+Memory Allocation 0x00000007 0x80000000 - 0xD0A4AFFF
+Memory Allocation 0x00000007 0xD3E4B000 - 0xD7FFFFFF
+Memory Allocation 0x00000004 0x6FFFF000 - 0x6FFFFFFF
+Memory Allocation 0x00000004 0x6FFFE000 - 0x6FFFEFFF
+Memory Allocation 0x00000004 0x6FFFD000 - 0x6FFFDFFF
+Memory Allocation 0x00000004 0x6FFFC000 - 0x6FFFCFFF
+Memory Allocation 0x00000004 0x6FFFB000 - 0x6FFFBFFF
+Memory Allocation 0x00000004 0x6FFFA000 - 0x6FFFAFFF
+Memory Allocation 0x00000004 0x6FFF9000 - 0x6FFF9FFF
+Memory Allocation 0x00000004 0x6FFF8000 - 0x6FFF8FFF
+Memory Allocation 0x00000004 0x6FFF7000 - 0x6FFF7FFF
+Memory Allocation 0x00000004 0x6FFF6000 - 0x6FFF6FFF
+Memory Allocation 0x00000004 0x6FFF5000 - 0x6FFF5FFF
+Memory Allocation 0x00000004 0x6FFF4000 - 0x6FFF4FFF
+Memory Allocation 0x00000004 0x6FFF3000 - 0x6FFF3FFF
+Memory Allocation 0x00000004 0x6FFF2000 - 0x6FFF2FFF
+Memory Allocation 0x00000004 0x6FFF1000 - 0x6FFF1FFF
+Memory Allocation 0x00000004 0x40810000 - 0x4084FFFF
+Memory Allocation 0x00000004 0x6FFE1000 - 0x6FFF0FFF
+Memory Allocation 0x00000004 0x6FE79000 - 0x6FFE0FFF
+Memory Allocation 0x00000004 0x6FD12000 - 0x6FE78FFF
+Memory Allocation 0x00000003 0x6FCE5000 - 0x6FD11FFF
+Memory Allocation 0x00000003 0x6FCE5000 - 0x6FD11FFF
+FV Hob            0x40000000 - 0x407FFFFF
+FV Hob            0x6FD12000 - 0x6FE77FFF
+FV2 Hob           0x6FD12000 - 0x6FE77FFF
+                  00000000-0000-0000-0000-000000000000 - 9E21FD93-9C72-4C15-8C4B-E77F1DB2D792
+FV3 Hob           0x6FD12000 - 0x6FE77FFF - 0x0 - 0x1
+                  00000000-0000-0000-0000-000000000000 - 9E21FD93-9C72-4C15-8C4B-E77F1DB2D792
+Loading driver at 0x0006F9C1000 EntryPoint=0x0006F9C2050 PcdDxe.efi
+Loading driver at 0x0006FB50000 EntryPoint=0x0006FB602C4 ReportStatusCodeRouterRuntimeDxe.efi
+Loading driver at 0x0006F970000 EntryPoint=0x0006F980050 StatusCodeHandlerRuntimeDxe.efi
+Loading driver at 0x0006F900000 EntryPoint=0x0006F91089C RuntimeDxe.efi
+Loading driver at 0x0006F8D8000 EntryPoint=0x0006F8D9E34 ArmCpuDxe.efi
+Loading driver at 0x0006F8CE000 EntryPoint=0x0006F8CF908 ArmGicDxe.efi
+Loading driver at 0x0006F8E7000 EntryPoint=0x0006F8E8210 MetronomeDxe.efi
+Loading driver at 0x0006F8C3000 EntryPoint=0x0006F8C47B0 ArmTimerDxe.efi
+Loading driver at 0x0006F860000 EntryPoint=0x0006F8700F0 ResetSystemRuntimeDxe.efi
+Loading driver at 0x0006F843000 EntryPoint=0x0006F844050 DiskIoDxe.efi
+Loading driver at 0x0006F831000 EntryPoint=0x0006F832050 PartitionDxe.efi
+Loading driver at 0x0006F83C000 EntryPoint=0x0006F83D050 EnglishDxe.efi
+Loading driver at 0x0006F817000 EntryPoint=0x0006F8181DC Fat.efi
+Loading driver at 0x0006F790000 EntryPoint=0x0006F7A02C4 VariableRuntimeDxe.efi
+Loading driver at 0x0006F82A000 EntryPoint=0x0006F82B050 WatchdogTimer.efi
+Loading driver at 0x0006F803000 EntryPoint=0x0006F804050 SecurityStubDxe.efi
+Loading driver at 0x0006F730000 EntryPoint=0x0006F740050 EmbeddedMonotonicCounter.efi
+Loading driver at 0x0006F6D0000 EntryPoint=0x0006F6E0210 RealTimeClock.efi
+InitializeRealTimeClock: using default timezone/daylight settings
+Loading driver at 0x0006F810000 EntryPoint=0x0006F811050 PrintDxe.efi
+Loading driver at 0x0006F6B1000 EntryPoint=0x0006F6B2050 DevicePathDxe.efi
+Loading driver at 0x0006F660000 EntryPoint=0x0006F67093C CapsuleRuntimeDxe.efi
+Loading driver at 0x0006F614000 EntryPoint=0x0006F615050 HiiDatabase.efi
+Loading driver at 0x0006F559000 EntryPoint=0x0006F55A89C BdsDxe.efi
+Loading driver at 0x0006F6C9000 EntryPoint=0x0006F6CA050 SimpleTextInOutSerial.efi
+Loading driver at 0x0006F648000 EntryPoint=0x0006F649050 ConPlatformDxe.efi
+Loading driver at 0x0006F634000 EntryPoint=0x0006F635050 ConSplitterDxe.efi
+Loading driver at 0x0006F640000 EntryPoint=0x0006F641050 UniXNURamDiskDxe.efi
+UNIXNURAMDISK: device tree at 0x1FFE5000, 98432 bytes
+UNIXNURAMDISK: initrd block device 0xD0A4B000 size 0x3400000 Success
+Installed Fat filesystem on 6F829798
+Loading driver at 0x0006F5FC000 EntryPoint=0x0006F5FD050 SmbiosDxe.efi
+Loading driver at 0x0006F5F4000 EntryPoint=0x0006F5F5934 SmBiosTableDxe.efi
+Loading driver at 0x0006F5ED000 EntryPoint=0x0006F5EE050 UniXNUDxe.efi
+Loading driver at 0x0006F0BB000 EntryPoint=0x0006F0BC050 SetupBrowser.efi
+[Bds]BootManagerMenu FFS section can not be found, skip its boot option registration
+CreateFvBootOption: Failed to Read EFI Application Section from q! Status = Not Found
+RegisterFvBootOption: Failed to Create a New FV Boot Option! Status = Not Found
+CreateFvBootOption: Failed to Read EFI Application Section from q! Status = Not Found
+RegisterFvBootOption: Failed to Create a New FV Boot Option! Status = Not Found
+CreateFvBootOption: Failed to Read EFI Application Section from —hÌÎ”	L£wKí^nœ¹™‹²{»aÕš]! Status = Not Found
+RegisterFvBootOption: Failed to Create a New FV Boot Option! Status = Not Found
+PostGopSetup: Failed to Locate GOP Protocol! Status = Not Found
+DisplayBootGraphic - Failed to find GOP on ConsoleOutHandle. Unsupported
+DisplayBootGraphic - Failed to find GOP globally. Not Found
+PlatformBootManagerAfterConsole: Failed to Display Boot Logo! Status = Not Found
+SetupKeypad: Failed to Locate STI Device Path! Status = Not Found
+[Bds]BootManagerMenu FFS section can not be found, skip its boot option registration
+SecurityLock::LockType: SOFTWARE_LOCK, Module: CBD2E4D5-7068-4FF5-B462-9822B4AD8D60, Function: LockVariablePolicy, Output: VariablePolicy Lock
+[Bds]Booting UniXNU
+Loading driver at 0x0006F081000 EntryPoint=0x0006F082050 UniXNU.efi
+UNIXNU: UniXNU 0.1.0 starting as firmware boot option, firmware Project Silicium rev 0x10000
+UNIXNU: config: loaded \EFI\UniXNU\unixnu.toml
+UNIXNU: config: 3 entries, 1 drivers, 0 dt patches, 0 acpi tables, 0 slices, 0 kits loaded, 0 skipped
+Loading driver at 0x0006F0A1000 EntryPoint=0x0006F0A3970 DarwinBoot.efi
+DARWINBOOT: loader v2 installed EL2
+UNIXNU: driver \EFI\UniXNU\Payloads\DarwinBoot.efi (config): started
+UNIXNU: ui: text console 80x25
+UNIXNU: menu: shown 3 entries, default 0 'xnu-ipad', timeout 5000 ms, input yes, rotate 0 ms
+[Bds] Connect ConIn failed - Not Found!!!
+UNIXNU: menu: timeout, booting default 0
+UNIXNU: boot: entry 'xnu-ipad' (iPadOS 17.7.11 k21 kernel, 2 GiB seed, shared-data keybag bypass (b21))
+UNIXNU: xnu: handing off 0 staged kext(s) to loader
+DARWINBOOT: ARM64 va=0xFFFFFFF00427C000 pa=0x767C000 args=0xB6C8000 entry=0xA81C488 owned=0x10000000
+DARWINBOOT: video base=0x0 display=0 row=0 width=0 height=0 depth=0
+DARWINBOOT: command line: -v serial=3 debug=0x14e meson-mmc=3 meson-mmc-root=1 -apfs_shared_datavolume
+DARWINBOOT: inputs validated; exiting boot services
+DARWINBOOT: hand-off to the kernel
+
+kernel   va 0xFFFFFFF00427C000  pa 0x767C000
+entry    pa 0xA81C488
+args     pa 0xB6C8000  window 0x10000000 bytes
+video    base 0x0  0x0  row 0 bytes  0 bpp
+entry words 140006F5 00000000 00000000 00000000
+CurrentEL 2  SCTLR_EL1 0x30D00800  TCR_EL1 0x0
+HCR_EL2 0x8800003A (firmware value; DarwinEnter replaces it with RW-only in the EL2 path, E0046/F0037)
+ID_AA64MMFR0_EL1 0x101122  (PARange 2, 4 KiB granule supported)
+ID_AA64PFR0_EL1  0x10112222
+
+Exiting boot services. A green bar across the top
+marks the loader handoff before the kernel branch.
+SecurityLock::LockType: SOFTWARE_LOCK, Module: 42857F0A-13F2-4B21-8A23-53D3F714B840, Function: LockCapsuleInterface, Output: Lock Capsule Interface
+
+DBENTER
+
+DBE2 HCR=0000000080000002 SPSR=00000000000003c5 ELR=000000000a81c488
+Darwin Kernel Version 23.6.0: Mon Nov 30 18:57:22 CST 2026; root:ios-obj/DEVELOPMENT_ARM64_BCM2837
+pmap_startup() init/release time: 6869 microsec
+pmap_startup() delayed init/release of 0 pages
+vm_page_bootstrap: 47877 free pages, 17659 wired pages, (up to 0 of which are delayed free)
+VM boostrap: 51 maps, 153 entries and 128 holes available
+Maximum number of VM swap files: 5
+zone_meta               : 0xfffffff053800000 - 0xfffffff0598df000 (96M)
+gIOKitPageableFixed2    : 0xfffffff0598df000 - 0xfffffff05f8df000 (96M)
+zones                   : 0xfffffff05f8df000 - 0xfffffff65f8df000 (24G)
+gIOKitPageableFixed1    : 0xfffffff65f8df000 - 0xfffffff6658df000 (96M)
+kmem_ptr_range          : 0xfffffff6658df000 - 0xfffffff7b92df000 (5G)
+io_submap               : 0xfffffff7b92df000 - 0xfffffff7b9adf000 (8M)
+ipc_kernel_map          : 0xfffffff7b9adf000 - 0xfffffff7bbadf000 (32M)
+bsd_pageable            : 0xfffffff7bbadf000 - 0xfffffff7bc361000 (8M)
+bufferhdr               : 0xfffffff7bc361000 - 0xfffffff7bc3ee000 (564K)
+compressor              : 0xfffffff7bc3ee000 - 0xfffffff7f43fd000 (896M)
+gIOKitPageableFixed0    : 0xfffffff7f43fd000 - 0xfffffff7fa3fd000 (96M)
+gIOKitPageableFixed3    : 0xfffffff7fa3fd000 - 0xfffffff8003fd000 (96M)
+mb                      : 0xfffffff8003fd000 - 0xfffffff8043fd000 (64M)
+kmem_data_range         : 0xfffffff8043fd000 - 0xfffffffbf95db000 (15G)
+ipc_kernel_copy_map     : 0xfffffffbf95db000 - 0xfffffffbf9ddb000 (8M)
+kmem_sprayqtn_range     : 0xfffffffbf9ddb000 - 0xfffffffbffcfd000 (95M)
+kmem_ptr_range_meta     : 0xfffffffbffcfd000 - 0xfffffffbffdfc000 (1020K)
+kmem_large_ranges[1]    : 0 - 0 (0B)
+kmem_large_ranges[2]    : 0 - 0 (0B)
+kmem_large_ranges[3]    : 0 - 0 (0B)
+kmem_large_ranges[4]    : 0xfffffffbfa9bf400 - 0xfffffffbffcfd000 (83M)
+kmem_large_ranges[5]    : 0xfffffff882e38c00 - 0xfffffffbf95db000 (13G)
+"vm_compressor_mode" is 8
+mapping deprecated VM_PAGER_FREEZER_DEFAULT to VM_PAGER_FREEZER_COMPRESSOR_NO_SWAP
+Unable to find vm tag  for btlog
+zone_init: pgzalloc  0xfffffff05f8df000:0xfffffff05f93e000 (380K) [47 slots]
+zone_init: map VM    0xfffffff05f93e000:0xfffffff145f96000 (3686M)
+zone_init: map RO    0xfffffff145f96000:0xfffffff192c5e000 (1228M)
+zone_init: map GEN0  0xfffffff192c5e000:0xfffffff2792b6000 (3686M)
+zone_init: map GEN1  0xfffffff2792b6000:0xfffffff35f90e000 (3686M)
+zone_init: map GEN2  0xfffffff35f90e000:0xfffffff445f66000 (3686M)
+zone_init: map GEN3  0xfffffff445f66000:0xfffffff52c5be000 (3686M)
+zone_init: map DATA  0xfffffff52c5be000:0xfffffff65f8df000 (4915M)
+zone_init: metadata  0xfffffff053810000:0xfffffff059810000 (96M)
+zone_init: metabits  0xfffffff059810000:0xfffffff0598cf000 (764K)
+zone_init: extra     0:0 (0B)
+VM bootstrap done: 39 maps, 112 entries and 116 holes left
+Log queues configured: slot count: 32, per-slot size: 32768, total size: 1048576
+OSLog stream configured: stream: 8192 bytes, cache: 2112 bytes
+OSLog stream verification: 0
+Firehose configured: 16 chunks, 8 io pages
+Long logs support configured: size: 16384
+standard timeslicing quantum is 10000 us
+standard background quantum is 2500 us
+mig_table_max_displ = 54 mach_kobj_count = 372
+kdp_core zlib memory 0x7000
+Serial requested, consistent debug disabled or debug boot arg not present, configuring debugging over serial
+iBoot version: 
+iBoot Stage 2 version: 
+IONVRAM.cpp:initImageFormat:1433 - NVRAM size is 8192 bytes
+IONVRAM.cpp:getNVRAMProperties:1244 - _bankSize=0x2000, _bankCount=0x1, _currentBank=0
+IONVRAMCHRPHandler.cpp:unserializeImage:479 - NVRAM : commonPartitionOffset - 0x30, commonPartitionSize - 0x800, systemPartitionOffset - 0xffffffff, systemPartitionSize - 0
+lockdown_mode: lockdown mode in nvram is off
+Darwin Image4 Validator Version 6.3.0: Fri Jul 11 17:30:14 PDT 2025; root:AppleImage4-257.140.2~280/AppleImage4/RELEASE_ARM64
+calling mpo_policy_init for AppleImage4
+Security policy loaded: AppleImage4 hooks (AppleImage4)
+AppleImage4: no legacy blob present
+AppleImage4: magazine[pdmg]: failed to read nonce slot data: 2
+AppleImage4: magazine[cptx]: failed to read nonce slot data: 2
+AppleImage4: magazine[dvdi]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1bt]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1ab]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1gn]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1sm]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1ep]: failed to read nonce slot data: 2
+AppleImage4: root power domain not yet available: 19
+AMFI: queried model name from device tree: iPad7,1
+calling mpo_policy_init for AMFI
+Security policy loaded: Apple Mobile File Integrity (AMFI)
+calling mpo_policy_init for Sandbox
+Security policy loaded: Seatbelt sandbox policy (Sandbox)
+attempting to load 2 external trust cache modules
+loaded external trust cache module: 0
+loaded external trust cache module: 1
+completed loading external trust cache modules
+No POST boot-arg set.
+AppleARMBootPerf: Error: profile handoff region not found (1)
+AppleARMBootPerf: Error: failed to publish profile data (1)
+AppleARMSFRManifest: Starting
+AppleARMSFRManifest: Error: Failed to open reg-entry /chosen/secure-boot-hashes
+AppleARMSFRManifest: Error: Failed to find property boot-manifest-hash
+AppleARMSFRManifest: Error: Failed to find manifest hash
+AppleARMSFRManifest: Error: Failed to locate manifest information
+AppleARMSFRManifest: Error: Failed to find entry /chosen/iBoot
+AppleARMSFRManifest: Error: Failed to publish sfr manifest
+virtual bool CoreAnalyticsHub::start(IOService *)::139:CoreAnalyticsHub start
+Registered CoreAnalyticsHub functions with xnu.virtual bool CoreAnalyticsHub::start(IOService *)::218:CoreAnalyticsHub start completed
+Copyright (c) 1982, 1986, 1989, 1991, 1993
+	The Regents of the University of California. All rights reserved.
+
+MAC Framework successfully initialized
+using 974 buffer headers and 974 cluster IO buffer headers
+ktriage_register_subsystem_strings: set subsystem 8 strings
+mbinit: done [64 MB total pool size, (64/0) split]
+dlil_init: Waiting for all the create dlil kernel threads to get scheduled at least once.
+dlil_init: All the created dlil kernel threads have been scheduled at least once. Proceeding.
+ifnet_attach: All kernel threads created for interface lo0 have been scheduled at least once. Proceeding.
+skip attaching fsw to lo0 using legacy TX modelcom.apple.AppleFSCompressionTypeZlib kmod start
+apfs_module_start:3232: load: com.apple.filesystems.apfs, v2236.140.6, apfs-2236.140.6, 2025/07/11
+ktriage_register_subsystem_strings: set subsystem 7 strings
+IOCPUInterruptController: not registry member at registerService()
+NRB-DIAG: start entered
+NRB-DIAG: packed=0xfffffff52c4bebf0 len=16 range=0 len=0
+NRB-DIAG: phys=0xb6cd000 bytes=0x1180c0 gPhysBase=0x767c000 gPhysSize=0x10000000 packed=1
+NRB-DIAG: registering, capacity=4194304 blocks
+NRB-DIAG: registered
+MMC-DIAG: start mode=3
+MMC-DIAG: snapshot clock=0x10000259 cfg=0x4791 status=0x1ff2000 irqen=0x0 start=0x0
+MMC-DIAG: dma ready phys=0xbf1b000 bytes=262144
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd17 issued arg=0x1 cfg=0x9104c800 dat=0xbf1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=1 n=1 ok resp=0x900
+MMC-DIAG: layout uncached head=45 46 49 20 50 41 52 54 00 00 01 00 5c 00 00 00 tail510=00 00
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x2 cfg=0x9204ca20 dat=0xbf1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=2 n=32 ok resp=0x900
+MMC-DIAG: userdata partition lba 247808..18573311 (8948 MiB)
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3c800 cfg=0x9204ca08 dat=0xbf1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=247808 n=8 ok resp=0x900
+MMC-DIAG: window 0 "OS" offset=1048576 size=6077580800
+MMC-DIAG: window 1 "SystemOS" offset=6079643648 size=3303014400
+MMC-DIAG: warm layout ok blocks=61081567 (inherited state)
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3d000 cfg=0x9204ca80 dat=0xbf1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=249856 n=128 ok resp=0x900
+MMC-DIAG: window "OS" head fnv1a64=0x181cdac6e5117fb4
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xb8f800 cfg=0x9204ca80 dat=0xbf1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=12122112 n=128 ok resp=0x900
+MMC-DIAG: window "SystemOS" head fnv1a64=0xdced5d17aaa5079f
+com.apple.AppleFSCompressionTypeZlib load succeeded
+Setting up notifier for CoreAnalyticsHub
+install_apfs_vfs_fs:8248: apfs: speculative telemetry feature ENABLED by boot-arg
+apfs_sysctl_register:1407: done registering sysctls.
+NRB-DIAG: reportMediaState call 0 online=1
+NRB-DIAG: reportBlockSize called
+NRB-DIAG: reportMaxValidBlock called
+MMC-DIAG: published window "SystemOS" lba=12122112 bytes=3303014400
+MMC-DIAG: bulk phase begin (per-command diagnostics off)
+MMC-DIAG: published window "OS" lba=249856 bytes=6077580800
+NRB-DIAG: rw call 0 block=0 count=1 dir=1
+NRB-DIAG: rw done block=0 count=1 status=0x0 actual=512
+NRB-DIAG: rw call 1 block=0 count=1 dir=1
+NRB-DIAG: rw done block=0 count=1 status=0x0 actual=512
+NRB-DIAG: rw call 2 block=0 count=3 dir=1
+NRB-DIAG: rw done block=0 count=3 status=0x0 actual=1536
+NRB-DIAG: rw call 3 block=0 count=1 dir=1
+NRB-DIAG: rw done block=0 count=1 status=0x0 actual=512
+NRB-DIAG: rw call 4 block=1 count=1 dir=1
+NRB-DIAG: rw done block=1 count=1 status=0x0 actual=512
+NRB-DIAG: rw call 5 block=0 count=8 dir=1
+NRB-DIAG: rw done block=0 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 6 block=0 count=8 dir=1
+NRB-DIAG: rw done block=0 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 7 block=0 count=8 dir=1
+NRB-DIAG: rw done block=0 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 8 block=8 count=8 dir=1
+NRB-DIAG: rw done block=8 count=8 status=0x0 actual=4096
+dev_init:303: disk0 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk0 device_handle block size 4096 block count 524288 features 0 internal 
+NRB-DIAG: rw call 9 block=0 count=8 dir=1
+NRB-DIAG: rw done block=0 count=8 status=0x0 actual=4096
+nx_mount:1275: disk0 initializing cache w/hash_size 1024 and cache size 2500
+NRB-DIAG: rw call 10 block=70648 count=8 dir=1
+NRB-DIAG: rw done block=70648 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 11 block=70656 count=8 dir=1
+NRB-DIAG: rw done block=70656 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 12 block=70664 count=8 dir=1
+NRB-DIAG: rw done block=70664 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 13 block=70672 count=8 dir=1
+NRB-DIAG: rw done block=70672 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 14 block=70680 count=8 dir=1
+NRB-DIAG: rw done block=70680 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 15 block=70688 count=8 dir=1
+NRB-DIAG: rw done block=70688 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 16 block=70696 count=8 dir=1
+NRB-DIAG: rw done block=70696 count=8 status=0x0 actual=4096
+dev_init:303: disk1 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk1 device_handle block size 4096 block count 806400 features 0 internal 
+nx_mount:1275: disk1 initializing cache w/hash_size 1024 and cache size 2500
+nx_mount:1617: disk1 checkpoint search: largest xid 14, best xid 14 @ 9
+nx_mount:1644: disk1 stable checkpoint indices: desc 8 data 16
+import_iboot_forwarded_roothash:3491: importing root hash (basesystem ? 0)...
+apfs_extract_root_hash_arm:13275: could not retrieve system-volume-auth-blob from device tree
+import_iboot_forwarded_roothash:3496: apfs_extract_root_hash_and_manifest failed with error: No such file or directory (2)
+dev_init:303: disk2s1 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk2s1 device_handle block size 4096 block count 1483776 features 0 internal 
+nx_mount:1275: disk2s1 initializing cache w/hash_size 1024 and cache size 2500
+nx_mount:1617: disk2s1 checkpoint search: largest xid 418, best xid 418 @ 3
+nx_mount:1644: disk2s1 stable checkpoint indices: desc 2 data 4
+AppleImage4: magazine[cptx]: magazine data cannot be written: 30
+AppleImage4: magazine[zine]: magazine write failed; may be expected: 30
+[System Event] [717685753] [INFO] [Subsystem: nvram] [Event: sync] triggered
+IONVRAMCHRPHandler.cpp:serializeVariables:615 - No _nvramController
+IONVRAMCHRPHandler.cpp:sync:894 - serializeVariables failed, ret=0xe00002d8[System Event] [718143712] [INFO] [Subsystem: nvram] [Event: sync] completed with ret=e00002d8
+NRB-DIAG: rw call 17 block=70704 count=8 dir=1
+NRB-DIAG: rw done block=70704 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 18 block=70712 count=8 dir=1
+NRB-DIAG: rw done block=70712 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 19 block=70720 count=8 dir=1
+NRB-DIAG: rw done block=70720 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 20 block=70728 count=8 dir=1
+NRB-DIAG: rw done block=70728 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 21 block=70736 count=8 dir=1
+NRB-DIAG: rw done block=70736 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 22 block=70744 count=8 dir=1
+NRB-DIAG: rw done block=70744 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 23 block=70752 count=8 dir=1
+NRB-DIAG: rw done block=70752 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 24 block=70760 count=8 dir=1
+NRB-DIAG: rw done block=70760 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 25 block=70768 count=8 dir=1
+NRB-DIAG: rw done block=70768 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 26 block=70776 count=8 dir=1
+NRB-DIAG: rw done block=70776 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 27 block=70784 count=8 dir=1
+NRB-DIAG: rw done block=70784 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 28 block=70792 count=8 dir=1
+NRB-DIAG: rw done block=70792 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 29 block=70800 count=8 dir=1
+NRB-DIAG: rw done block=70800 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 30 block=70808 count=8 dir=1
+NRB-DIAG: rw done block=70808 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 31 block=70816 count=8 dir=1
+NRB-DIAG: rw done block=70816 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70824 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70832 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70656 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70648 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70648 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=54528 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=54536 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=54544 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=3000 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=3008 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2992 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2816 count=8 status=0x0 actual=4096
+nx_mount:1617: disk0 checkpoint search: largest xid 7, best xid 7 @ 1
+nx_mount:1644: disk0 stable checkpoint indices: desc 0 data 0
+Waiting on <dict ID="0"><key>IOProviderClass</key><string ID="1">IOMedia</string><key>IOPropertyMatch</key><dict ID="2"><key>UUID</key><string ID="3">04769D26-2CA0-4825-B443-E2E5F88300F2</string></dict></dict>
+Got boot device = IOService:/IOResources/MesonMmc/MesonMmcBlock/IOBlockStorageDriver/Meson OS Media/IOGUIDPartitionScheme/Untitled 1@1/AppleAPFSContainerScheme/AppleAPFSMedia/AppleAPFSContainer/DawnUpdate21H461.J120J121J207J208OS@1
+BSD root: disk4s1, major 1, minor 7
+spec_open : si_devbsdunit initialized to (2), throttle_mask is (0x14), isssd is (1)
+disk4s1: device is not readable.
+mockfs_mountroot failed: 13
+apfs_vfsop_mountroot:2965: apfs: mountroot called!
+spec_open : si_devbsdunit initialized to (2), throttle_mask is (0x14), isssd is (1)
+dev_init:303: disk4 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk4 device_handle block size 4096 block count 1483776 features 0 internal solidstate
+nx_mount:1275: disk4 initializing cache w/hash_size 1024 and cache size 2500
+nx_mount:1617: disk4 checkpoint search: largest xid 418, best xid 418 @ 3
+nx_mount:1644: disk4 stable checkpoint indices: desc 2 data 4
+apfs_vfsop_mount:2675: disk4 Promoter has been locked 
+fs_lookup_root_snapshot_name:373: disk4s1 failed to get root-snapshot-name from DT
+apfs_find_named_root_snapshot_xid:2035: disk4s1 failed to retrieve default root snapshot xid: No such file or directory (2)
+apfs_find_named_root_snapshot_xid:2073: disk4s1 The global payload bytes pointer is NULL
+apfs_vfsop_mount:2714: disk4s1 failed to find named root snapshot: Need authenticator (81)
+apfs_log_op_with_proc:3091: disk4s1 mounting volume DawnUpdate21H461.J120J121J207J208OS, requested by: kernel_task (pid 0); parent: kernel_task (pid 0)
+handle_mount:817: disk4s1 vol-uuid: 04769D26-2CA0-4825-B443-E2E5F88300F2 block size: 4096 block count: 1483776 (unencrypted; flags: 0x1; features: 8.0.12)
+handle_mount:830: disk4s1 setting dev block size to 4096 from 512
+apfs_log_op_with_proc:3091: disk4s1 mount-complete volume DawnUpdate21H461.J120J121J207J208OS, requested by: kernel_task (pid 0); parent: kernel_task (pid 0)
+is_root_hash_authentication_required_ios:472: disk4s1 Release kext, booting xid: 0
+is_root_hash_authentication_required:555: disk4s1 Root Volume, root hash authentication is required
+MMC-DIAG: root authorized dev=16777223 -> 1
+VM Swap Subsystem is ON
+Failed to open swap file 30
+vm_swap_create_file failed @ 30 secs
+No POST boot-arg set.
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+spec_open : si_devbsdunit initialized to (1), throttle_mask is (0xa), isssd is (1)
+spec_open : si_devbsdunit initialized to (1), throttle_mask is (0xa), isssd is (1)
+dev_init:303: disk3 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk3 device_handle block size 4096 block count 806400 features 0 internal solidstate
+nx_mount:1275: disk3 initializing cache w/hash_size 1024 and cache size 2500
+nx_mount:1617: disk3 checkpoint search: largest xid 14, best xid 14 @ 9
+nx_mount:1644: disk3 stable checkpoint indices: desc 8 data 16
+apfs_log_op_with_proc:3091: disk3s1 mounting volume DawnUpdate21H461.J120J121J207J208SystemCryptex, requested by: init (pid 1); parent: kernel_task (pid 0)
+handle_mount:817: disk3s1 vol-uuid: 8846FE78-2910-4297-AF97-D59BB6F8FC16 block size: 4096 block count: 806400 (unencrypted; flags: 0x1; features: 28.0.2)
+handle_mount:830: disk3s1 setting dev block size to 4096 from 512
+apfs_log_op_with_proc:3091: disk3s1 mount-complete volume DawnUpdate21H461.J120J121J207J208SystemCryptex, requested by: init (pid 1); parent: kernel_task (pid 0)
+MMC-DIAG: root authorized dev=16777221 -> 1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: manifest sha384 dev=16777223 -> 1
+MMC-DIAG: manifest sha384 dev=16777221 -> 1
+spec_open : si_devbsdunit initialized to (0), throttle_mask is (0x21), isssd is (1)
+spec_open : si_devbsdunit initialized to (0), throttle_mask is (0x21), isssd is (1)
+dev_init:303: disk5 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk5 device_handle block size 4096 block count 524288 features 0 internal solidstate
+NRB-DIAG: rw done block=0 count=8 status=0x0 actual=4096
+nx_mount:1275: disk5 initializing cache w/hash_size 1024 and cache size 2500
+NRB-DIAG: rw done block=70648 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70656 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70664 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70672 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70680 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70688 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70696 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70704 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70712 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70720 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70728 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70736 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70744 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70752 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70760 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70768 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70776 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70784 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70792 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70800 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70808 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70816 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70824 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70832 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70656 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70648 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70648 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=54528 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=54536 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=54544 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=3000 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=3008 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2992 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2816 count=8 status=0x0 actual=4096
+nx_mount:1617: disk5 checkpoint search: largest xid 7, best xid 7 @ 1
+nx_mount:1644: disk5 stable checkpoint indices: desc 0 data 0
+spaceman_metazone_init:111: disk5 no metazone for device 0, of size 2147483648 bytes, block_size 4096
+NRB-DIAG: rw done block=2824 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2808 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=1328 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=1280 count=8 status=0x0 actual=4096
+apfs_log_op_with_proc:3091: disk5s1 mounting volume Data, requested by: init (pid 1); parent: kernel_task (pid 0)
+handle_mount:817: disk5s1 vol-uuid: 64C39613-5089-4773-814D-D29709CA3200 block size: 4096 block count: 524288 (unencrypted; flags: 0x1; features: 1.0.2)
+NRB-DIAG: rw done block=2880 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2840 count=8 status=0x0 actual=4096
+handle_mount:830: disk5s1 setting dev block size to 4096 from 512
+apfs_log_op_with_proc:3091: disk5s1 mount-complete volume Data, requested by: init (pid 1); parent: kernel_task (pid 0)
+NRB-DIAG: rw done block=70240 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70248 count=8 status=0x0 actual=4096
+spaceman_scan_free_blocks:3878: disk5 scan took 0.009116 s (no trims)
+spaceman_fxc_print_stats:473: disk5 dev 0 smfree 515584/524288 table 5/129 blocks 515584 1:103116:515417 100.00% range 1:524287 99.99% scans 1
+load_init_program: attempting to load /usr/appleinternal/sbin/launchd.development
+load_init_program: attempting to load /sbin/launchd
+shared_region: 0x86933571b60d945 [1(launchd)] check_np(0x16f5fcb50) vm_shared_region_start_address() failed
+shared_region: 0x86933571b60d945 [1(launchd)] check_np(0x16f5fc0f0) vm_shared_region_start_address() failed
+MMC-DIAG: bulk reads=1024 blocks=237934
+MMC-DIAG: bulk reads=2048 blocks=588289
+MMC-DIAG: bulk reads=3072 blocks=935801
+MMC-DIAG: bulk reads=4096 blocks=1282439
+MMC-DIAG: bulk reads=5120 blocks=1632346
+MMC-DIAG: bulk reads=6144 blocks=1980303
+MMC-DIAG: bulk reads=7168 blocks=2328144
+MMC-DIAG: bulk reads=8192 blocks=2675338
+MMC-DIAG: bulk reads=9216 blocks=3021289
+MMC-DIAG: bulk reads=10240 blocks=3371704
+MMC-DIAG: bulk reads=11264 blocks=3721082
+MMC-DIAG: bulk reads=12288 blocks=4058154
+MMC-DIAG: bulk reads=13312 blocks=4407214
+MMC-DIAG: bulk reads=14336 blocks=4754256
+MMC-DIAG: bulk reads=15360 blocks=5101906
+MMC-DIAG: bulk reads=16384 blocks=5448327
+MMC-DIAG: bulk reads=17408 blocks=5736073
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: volume device for 04769D26-2CA0-4825-B443-E2E5F88300F2 is /dev/disk4s1
+MMC-DIAG: volume device for 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk3s1
+MMC-DIAG: root authorized dev=16777223 -> 1
+MMC-DIAG: bulk reads=18432 blocks=5854498
+MMC-DIAG: bulk reads=19456 blocks=5864762
+NRB-DIAG: rw done block=2928 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2904 count=8 status=0x0 actual=4096
+MMC-DIAG: bulk reads=20480 blocks=5874234
+NRB-DIAG: rw done block=2936 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2920 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2912 count=8 status=0x0 actual=4096
+skip attaching fsw to lo0 using legacy TX modelcom.apple.xpc.launchd|2026-11-29 19:00:58.179287 <Notice>: boot-mode set by sysctl: main
+com.apple.xpc.launchd|2026-11-29 19:00:58.193662 <Notice>: hello, launchd UUID: 4B525992-8C69-315E-A51A-CC9433E45B51
+com.apple.xpc.launchd|2026-11-29 19:00:58.194523 <Notice>: Darwin Bootstrapper Version 7.0.0: Tue Mar 11 22:08:20 PDT 2025; root:libxpc_executables-2748.140.10.703.1~1/launchd/RELEASE_ARM64
+com.apple.xpc.launchd|2026-11-29 19:00:58.195164 <Notice>: boot-args = -v serial=3 debug=0x14e meson-mmc=3 meson-mmc-root=1 -apfs_shared_datavolume
+com.apple.xpc.launchd|2026-11-29 19:00:58.211190 (system) <Notice>: entering ondemand mode
+com.apple.xpc.launchd|2026-11-29 19:00:58.212067 (system) <Notice>: created
+com.apple.xpc.launchd|2026-11-29 19:00:58.277112 (exclaves-boot) <Notice>: Doing boot task
+com.apple.xpc.launchd|2026-11-29 19:00:58.279460 (fsck) <Notice>: Doing boot task
+MMC-DIAG: bulk reads=21504 blocks=5883514
+MMC-DIAG: bulk reads=22528 blocks=5892938
+failed to get filesystem info
+fsck: not booting main or diagnostic OS. Skipping fsck on OS container
+com.apple.xpc.launchd|2026-11-29 19:00:59.580729 (mount-phase-1) <Notice>: Doing boot task
+failed to get filesystem info
+failed to get filesystem info
+mount: data volume missing, but not required in env: 0
+DT_get_fstab_entries:12205: failed to get filesystem entry at: /filesystems/fstab
+ERROR: BindFS bindfs_mount: lookup of /private/preboot/EE35D4571EC71183CC1C5A2FCCEA1F48DAC5007CF99EFC843B152757DC0565307E770DD2E347C8C550C26C856B6C0880/usr/standalone/firmware failed error: 2
+com.apple.xpc.launchd|2026-11-29 19:00:59.742300 (data-protection) <Notice>: Doing boot task
+init_data_protection: No SEP present on this device
+com.apple.xpc.launchd|2026-11-29 19:00:59.843114 (finish-obliteration) <Notice>: Doing boot task
+MMC-DIAG: bulk reads=23552 blocks=5902610
+Obliterator: In INIT check
+Sun Nov 29 19:01:00 2026: checkOblitNVRAMkey: IORegistryEntryGetProperty failed, may be does not exist [gF: 0x0000000000000000]
+Obliterator: No obliteration needed, continue booting, returning 0
+com.apple.xpc.launchd|2026-11-29 19:01:00.296625 (detect-installed-roots) <Notice>: Doing boot task
+com.apple.xpc.launchd|2026-11-29 19:01:00.297585 <Notice>: No cookie from system volume
+com.apple.xpc.launchd|2026-11-29 19:01:00.298332 <Notice>: No cookie: /private/preboot/EE35D4571EC71183CC1C5A2FCCEA1F48DAC5007CF99EFC843B152757DC0565307E770DD2E347C8C550C26C856B6C0880/.roots-installed
+com.apple.xpc.launchd|2026-11-29 19:01:00.298908 (commit-boot-mode) <Notice>: Doing boot task
+com.apple.xpc.launchd|2026-11-29 19:01:00.299469 <Notice>: boot-mode committed: main
+com.apple.xpc.launchd|2026-11-29 19:01:00.300029 (restore-datapartition) <Notice>: Doing boot task
+com.apple.xpc.launchd|2026-11-29 19:01:00.358706 (restore-datapartition) <Notice>: optional boot task not present
+com.apple.xpc.launchd|2026-11-29 19:01:00.359453 (mount-phase-2) <Notice>: Doing boot task
+failed to get filesystem info
+failed to get filesystem info
+mount: data volume missing, but not required in env: 0
+DT_get_fstab_entries:12205: failed to get filesystem entry at: /filesystems/fstab
+ERROR: BindFS bindfs_mount: lookup of /private/var/hardware/FactoryData/System/Library/Caches/com.apple.factorydata failed error: 2
+com.apple.xpc.launchd|2026-11-29 19:01:00.490628 (init-with-data-volume) <Notice>: Doing boot task
+NRB-DIAG: rw done block=2896 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2888 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2960 count=8 status=0x0 actual=4096
+com.apple.xpc.launchd|2026-11-29 19:01:00.564089 (fixup-mobile-tmp) <Notice>: Doing boot task
+com.apple.xpc.launchd|2026-11-29 19:01:00.576449 (fixup-mobile-tmp) <Notice>: /private/var/mobile/tmp already exists, skipping
+com.apple.xpc.launchd|2026-11-29 19:01:00.577073 (fixup-mobile-tmp) <Notice>: Finished boot task
+com.apple.xpc.launchd|2026-11-29 19:01:00.577665 (MSUEarlyBootTask) <Notice>: Doing boot task
+MSUEarlyBootTask: MSUEarlyBootTask running
+MMC-DIAG: bulk reads=24576 blocks=5912250
+MMC-DIAG: bulk reads=25600 blocks=5921154
+main: Content from the ramdisk will be present at /private/var/MobileSoftwareUpdate//ee35d4571ec71183cc1c5a2fccea1f48dac5007cf99efc843b152757dc0565307e770dd2e347c8c550c26c856b6c0880-MSUData if it exists
+MSUEarlyBootTask: I have nothing to do. Goodbye!!
+com.apple.xpc.launchd|2026-11-29 19:01:01.674828 (fips) <Notice>: Doing boot task
+About to call the FIPS_POST function in the corecrypto.dylib
+Tracing: disabled
+FIPSPOST_USER [5842676611] fipspost_post:154: [FIPSPOST][Module-ID] Apple corecrypto Module v14.0 [Apple ARM, User, Software, SL1]
+FIPSPOST_USER [5844158595] fipspost_post:162: PASSED: (40 ms) - fipspost_post_hmac
+FIPSPOST_USER [5845119202] fipspost_post:166: PASSED: (36 ms) - fipspost_post_integrity
+FIPSPOST_USER [5845230047] fipspost_post:170: PASSED: (0 ms) - fipspost_post_indicator
+FIPSPOST_USER [5845418318] fipspost_post:171: PASSED: (0 ms) - fipspost_post_aes_ecb
+FIPSPOST_USER [5845550620] fipspost_post:172: PASSED: (0 ms) - fipspost_post_aes_cbc
+FIPSPOST_USER [5846227222] fipspost_post:173: PASSED: (20 ms) - fipspost_post_rsa_sig
+FIPSPOST_USER [5847388467] fipspost_post:174: PASSED: (43 ms) - fipspost_post_ecdsa
+FIPSPOST_USER [5847487069] fipspost_post:175: PASSED: (1 ms) - fipspost_post_ecdh
+FIPSPOST_USER [5847650927] fipspost_post:176: PASSED: (0 ms) - fipspost_post_aes_ccm
+FIPSPOST_USER [5847843710] fipspost_post:177: PASSED: (0 ms) - fipspost_post_aes_cmac
+FIPSPOST_USER [5848043003] fipspost_post:178: PASSED: (0 ms) - fipspost_post_hkdf
+FIPSPOST_USER [5849246850] fipspost_post:179: PASSED: (44 ms) - fipspost_post_pbkdf
+FIPSPOST_USER [5849353009] fipspost_post:180: PASSED: (0 ms) - fipspost_post_drbg_hmac
+FIPSPOST_USER [5849483364] fipspost_post:182: PASSED: (0 ms) - fipspost_post_kdf_ctr
+FIPSPOST_USER [5849678514] fipspost_post:183: PASSED: (0 ms) - fipspost_post_kdf_ctr_cmac
+FIPSPOST_USER [5849875047] fipspost_post:184: PASSED: (0 ms) - fipspost_post_aes_gcm
+FIPSPOST_USER [5850071544] fipspost_post:185: PASSED: (0 ms) - fipspost_post_aes_xts
+FIPSPOST_USER [5850270128] fipspost_post:186: PASSED: (0 ms) - fipspost_post_tdes_ecb
+FIPSPOST_USER [5850465139] fipspost_post:187: PASSED: (0 ms) - fipspost_post_drbg_ctr
+FIPSPOST_USER [5852197758] fipspost_post:189: PASSED: (66 ms) - fipspost_post_ffdh
+FIPSPOST_USER [5853273582] fipspost_post:190: PASSED: (40 ms) - fipspost_post_rsa_enc_dec
+FIPSPOST_USER [5853349310] fipspost_post:191: PASSED: (0 ms) - fipspost_post_shake
+FIPSPOST_USER [5853544703] fipspost_post:210: all tests PASSED (452 ms)
+Returned from calling the FIPS_POST function in the corecrypto.dylib: result = true
+com.apple.xpc.launchd|2026-11-29 19:01:02.191577 (keybag) <Notice>: Doing boot task
+MMC-DIAG: bulk reads=26624 blocks=5930890
+****** IN MKB_INIT ****
+MKB_INIT: Could not open /private/var/keybags/systembag.kb: No such file or directory
+MKB_INIT: Could not open /private/var/keybags/systembag.kb: No such file or directory
+no-effaceable-storageMKB_INIT: Unable to load /private/var/keybags/systembag.kb
+MKB_INIT: Failed to validate keybag file: -1, 0
+MKB_INIT: Could not open /private/var/keybags/systembag.kb.writing: No such file or directory
+MKB_INIT: Unable to load /private/var/keybags/systembag.kb.writing
+MKB_INIT: Failed to validate keybag file: -1
+MKB_INIT: Can't load secure keybag Object: -8
+MKB_INIT: Unable to load keybag with Crypto: -8
+ngMKB_INIT: dt = -8, bootarg = 1
+MKB_INIT: No system keybag loaded.
+VGoMKB_INIT: Setup allow list:
+oaded.
+mount point (/private/var) does not support Data ProtectionVGo/private/var//wireless set 4
+/private/var//wireless/Library set 4
+/private/var//wireless/baseband_data set 4
+aks:aks_fs_supports_enhanced_apfs:437:0: ioreg: 0, boot_arg: 1
+NRB-DIAG: rw done block=70240 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70840 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70248 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=8 count=8 status=0x0 actual=4096
+****** DONE MKB_INIT ****
+NRB-DIAG: rw done block=2640 count=8 status=0x0 actual=4096
+com.apple.xpc.launchd|2026-11-29 19:01:02.963383 (usermanagerd) <Notice>: Doing boot task
+MMC-DIAG: bulk reads=27648 blocks=5940498
+****** IN UMD_INIT ****
+****** STARTING EARLYBOOT SETUP ****
+UMD_INIT: STARTING EARLYBOOT SETUP
+UMD_INIT: LOADING USER SESSIONS
+UMD_INIT: LoadAllUserSessions: diskLoadUserSessions failed
+UMD_INIT: NO USER SESSIONS
+UMD_INIT: No UserSessions
+UMD_INIT: SaveAllUserSessions failed
+UMD_INIT: ALL Users List is (
+)
+UMD_INIT: Determining the user to boot
+UMD_INIT: Mobile user not found
+UMD_INIT: Creating New Primary Session with uid 501
+UMD_INIT: creating with shortname mobile
+UMD_INIT: Setting Default Language
+UMD_INIT: Session default uuid created
+UMD_INIT: Session  creation date set
+UMD_INIT: Set Primary true
+UMD_INIT: Libinfo Path set to /var/mobile
+UMD_INIT: Adding to session dictionary
+UMD_INIT: Savind sessions
+UMD_INIT: SAVING SESSION TODISK
+UMD_INIT: SESSION TABLE TO BLOB
+UMD_INIT: NOTHING TO SAVE IN LRU UID LIST
+NRB-DIAG: rw done block=24 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=32 count=32 status=0x0 actual=16384
+NRB-DIAG: rw done block=64 count=32 status=0x0 actual=16384
+NRB-DIAG: rw done block=96 count=32 status=0x0 actual=16384
+NRB-DIAG: rw done block=70256 count=16 status=0x0 actual=8192
+NRB-DIAG: rw done block=70848 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=54552 count=32 status=0x0 actual=16384
+NRB-DIAG: rw done block=70664 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2968 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70672 count=8 status=0x0 actual=4096
+UMD_INIT: diskSaveUserSessions Success
+UMD_INIT: Created default user 501
+UMD_INIT: Created mobile user
+UMD_INIT: Removed next session file
+UMD_INIT: LOADING PERSONA..
+UMD_INIT: Failed to load persona manifest: Failed to read persona manifest file from disk
+UMD_INIT: Failed to load personas: Failed to load persona manifest
+UMD_INIT: Failed to load persona manifest: [2: No such file or directory]
+UMD_INIT: Loaded persona manifest
+UMD_INIT: Creating system session personas...
+UMD_INIT: Creating System Persona
+UMD_INIT: Creating new persona with ID:99
+MMC-DIAG: bulk reads=28672 blocks=5950162
+UMD_INIT: Setup Default Bundles for System
+UMD_INIT: Allocating kernel persona for System/Default PersonaID:99
+UMD_INIT: Allocated kernel persona with ID: 99, Type: 4, Name: C9B38175-2495-4127-8082-41476B9CF387, UID: 4294967295
+UMD_INIT: PersonaID:99 registered with Kernel
+UMD_INIT: Created persona 99 for user FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF
+UMD_INIT: PRINTING ALL 1 Entries of PERSONASESSIONa
+UMD_INIT: 0 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 99;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "C9B38175-2495-4127-8082-41476B9CF387";
+    UserPersonaUserODUUID = "FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF";
+}
+UMD_INIT: Created System Persona Successfully
+UMD_INIT: Created system session System persona
+UMD_INIT: Creating Default Persona
+UMD_INIT: Creating new persona with ID:199
+UMD_INIT: Allocating kernel persona for System/Default PersonaID:199
+UMD_INIT: Allocated kernel persona with ID: 199, Type: 6, Name: 9595A9A9-9897-4AB0-9801-C7636C86371F, UID: 4294967295
+UMD_INIT: PersonaID:199 registered with Kernel
+UMD_INIT: Created persona 199 for user FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF
+UMD_INIT: PRINTING ALL 2 Entries of PERSONASESSIONa
+UMD_INIT: 0 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 99;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "C9B38175-2495-4127-8082-41476B9CF387";
+    UserPersonaUserODUUID = "FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF";
+}
+UMD_INIT: 1 PersonaSession is {
+    UserPersonaID = 199;
+    UserPersonaNickName = Default;
+    UserPersonaType = 5;
+    UserPersonaUniqueString = "9595A9A9-9897-4AB0-9801-C7636C86371F";
+    UserPersonaUserODUUID = "FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF";
+}
+UMD_INIT: Created Default Persona Successfully
+UMD_INIT: Created system session Default persona
+NRB-DIAG: rw done block=128 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=136 count=32 status=0x0 actual=16384
+NRB-DIAG: rw done block=168 count=32 status=0x0 actual=16384
+NRB-DIAG: rw done block=70272 count=16 status=0x0 actual=8192
+NRB-DIAG: rw done block=70856 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=54584 count=32 status=0x0 actual=16384
+NRB-DIAG: rw done block=70680 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=200 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70688 count=8 status=0x0 actual=4096
+UMD_INIT: PersonaID:99 is already loaded to kernel, skipping..
+UMD_INIT: PersonaID:199 is already loaded to kernel, skipping..
+UMD_INIT: userToBoot is 501
+UMD_INIT: Not in Enhanced APFS Mode..
+UMD_INIT: Loading foreground user 501...
+UMD_INIT: Regular mode Setup for user:501: Num Sessions:1, CurrentsessionID:-1
+UMD_INIT: Set Foreground ID + multiuser in commpage successfully
+UMD_INIT: Local enrolled User, Mounting the home dir..
+UMD_INIT: Skipping the registration of the exclaves writable storage
+UMD_INIT: No personas for user 2D246205-962E-4E21-B2B9-0C2ACDD24093 found, creating new set of default personas
+UMD_INIT: Creating new persona with ID:1000
+UMD_INIT: Allocated kernel persona with ID: 1000, Type: 5, Name: 7618E1A9-0832-4804-9701-BA6F218BE189, UID: 501
+UMD_INIT: Not an Enerprise Persona so skipping creating APFS volume
+UMD_INIT: Created persona 1000 for user <private>
+UMD_INIT: PRINTING ALL 1 Entries of PERSONASESSIONa
+UMD_INIT: 0 PersonaSession is {
+    UserPersonaID = 1000;
+    UserPersonaNickName = Personal;
+    UserPersonaType = 0;
+    UserPersonaUniqueString = "7618E1A9-0832-4804-9701-BA6F218BE189";
+    UserPersonaUserODUUID = "2D246205-962E-4E21-B2B9-0C2ACDD24093";
+}
+UMD_INIT: PRINTING ALL 2 Entries of PERSONASESSIONa
+UMD_INIT: 0 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 99;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "C9B38175-2495-4127-8082-41476B9CF387";
+    UserPersonaUserODUUID = "FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF";
+}
+UMD_INIT: 1 PersonaSession is {
+    UserPersonaID = 199;
+    UserPersonaNickName = Default;
+    UserPersonaType = 5;
+    UserPersonaUniqueString = "9595A9A9-9897-4AB0-9801-C7636C86371F";
+    UserPersonaUserODUUID = "FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF";
+}
+UMD_INIT: Created Personal Persona Successfully
+UMD_INIT: Creating System Persona
+UMD_INIT: Creating new persona with ID:100
+UMD_INIT: Setup Default Bundles for System
+UMD_INIT: Allocating kernel persona for System/Default PersonaID:100
+UMD_INIT: Allocated kernel persona with ID: 100, Type: 4, Name: 52B78E67-F295-4741-9E81-5D7AC8B0A741, UID: 501
+UMD_INIT: PersonaID:100 registered with Kernel
+UMD_INIT: Created persona 100 for user <private>
+UMD_INIT: PRINTING ALL 2 Entries of PERSONASESSIONa
+UMD_INIT: 0 PersonaSession is {
+    UserPersonaID = 1000;
+    UserPersonaNickName = Personal;
+    UserPersonaType = 0;
+    UserPersonaUniqueString = "7618E1A9-0832-4804-9701-BA6F218BE189";
+    UserPersonaUserODUUID = "2D246205-962E-4E21-B2B9-0C2ACDD24093";
+}
+UMD_INIT: 1 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 100;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "52B78E67-F295-4741-9E81-5D7AC8B0A741";
+    UserPersonaUserODUUID = "2D246205-962E-4E21-B2B9-0C2ACDD24093";
+}
+UMD_INIT: PRINTING ALL 2 Entries of PERSONASESSIONa
+UMD_INIT: 0 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 99;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "C9B38175-2495-4127-8082-41476B9CF387";
+    UserPersonaUserODUUID = "FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF";
+}
+UMD_INIT: 1 PersonaSession is {
+    UserPersonaID = 199;
+    UserPersonaNickName = Default;
+    UserPersonaType = 5;
+    UserPersonaUniqueString = "9595A9A9-9897-4AB0-9801-C7636C86371F";
+    UserPersonaUserODUUID = "FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF";
+}
+UMD_INIT: Created System Persona Successfully
+UMD_INIT: Creating Default Persona
+UMD_INIT: Creating new persona with ID:200
+UMD_INIT: Allocating kernel persona for System/Default PersonaID:200
+UMD_INIT: Allocated kernel persona with ID: 200, Type: 6, Name: 430173EE-212B-4D71-8EFD-05771672F83A, UID: 501
+UMD_INIT: PersonaID:200 registered with Kernel
+UMD_INIT: Created persona 200 for user <private>
+UMD_INIT: PRINTING ALL 3 Entries of PERSONASESSIONa
+UMD_INIT: 0 PersonaSession is {
+    UserPersonaID = 1000;
+    UserPersonaNickName = Personal;
+    UserPersonaType = 0;
+    UserPersonaUniqueString = "7618E1A9-0832-4804-9701-BA6F218BE189";
+    UserPersonaUserODUUID = "2D246205-962E-4E21-B2B9-0C2ACDD24093";
+}
+UMD_INIT: 1 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 100;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "52B78E67-F295-4741-9E81-5D7AC8B0A741";
+    UserPersonaUserODUUID = "2D246205-962E-4E21-B2B9-0C2ACDD24093";
+}
+UMD_INIT: 2 PersonaSession is {
+    UserPersonaID = 200;
+    UserPersonaNickName = Default;
+    UserPersonaType = 5;
+    UserPersonaUniqueString = "430173EE-212B-4D71-8EFD-05771672F83A";
+    UserPersonaUserODUUID = "2D246205-962E-4E21-B2B9-0C2ACDD24093";
+}
+UMD_INIT: PRINTING ALL 2 Entries of PERSONASESSIONa
+UMD_INIT: 0 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 99;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "C9B38175-2495-4127-8082-41476B9CF387";
+    UserPersonaUserODUUID = "FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF";
+}
+UMD_INIT: 1 PersonaSession is {
+    UserPersonaID = 199;
+    UserPersonaNickName = Default;
+    UserPersonaType = 5;
+    UserPersonaUniqueString = "9595A9A9-9897-4AB0-9801-C7636C86371F";
+    UserPersonaUserODUUID = "FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF";
+}
+UMD_INIT: Created Default Persona Successfully
+UMD_INIT: Creating Universal Persona
+UMD_INIT: Setup Default Bundles for Universal
+UMD_INIT: Created universal persona for user <private>
+UMD_INIT: PRINTING ALL 4 Entries of PERSONASESSIONa
+UMD_INIT: 0 PersonaSession is {
+    UserPersonaID = 1000;
+    UserPersonaNickName = Personal;
+    UserPersonaType = 0;
+    UserPersonaUniqueString = "7618E1A9-0832-4804-9701-BA6F218BE189";
+    UserPersonaUserODUUID = "2D246205-962E-4E21-B2B9-0C2ACDD24093";
+}
+UMD_INIT: 1 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 100;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "52B78E67-F295-4741-9E81-5D7AC8B0A741";
+    UserPersonaUserODUUID = "2D246205-962E-4E21-B2B9-0C2ACDD24093";
+}
+UMD_INIT: 2 PersonaSession is {
+    UserPersonaID = 200;
+    UserPersonaNickName = Default;
+    UserPersonaType = 5;
+    UserPersonaUniqueString = "430173EE-212B-4D71-8EFD-05771672F83A";
+    UserPersonaUserODUUID = "2D246205-962E-4E21-B2B9-0C2ACDD24093";
+}
+UMD_INIT: 3 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.mobilecal"
+    );
+    UserPersonaNickName = Universal;
+    UserPersonaType = 4;
+    UserPersonaUserODUUID = "2D246205-962E-4E21-B2B9-0C2ACDD24093";
+}
+UMD_INIT: PRINTING ALL 2 Entries of PERSONASESSIONa
+UMD_INIT: 0 PersonaSession is {
+    UserPersonaBundleIDS =     (
+        "com.apple.mobilenotes",
+        "com.apple.Preferences",
+        "com.apple.siri",
+        "com.apple.mobilemail",
+        "com.apple.DocumentsApp",
+        "com.apple.CloudKit.ShareBear"
+    );
+    UserPersonaID = 99;
+    UserPersonaNickName = System;
+    UserPersonaType = 3;
+    UserPersonaUniqueString = "C9B38175-2495-4127-8082-41476B9CF387";
+    UserPersonaUserODUUID = "FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF";
+}
+UMD_INIT: 1 PersonaSession is {
+    UserPersonaID = 199;
+    UserPersonaNickName = Default;
+    UserPersonaType = 5;
+    UserPersonaUniqueString = "9595A9A9-9897-4AB0-9801-C7636C86371F";
+    UserPersonaUserODUUID = "FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF";
+}
+UMD_INIT: Created Universal Persona Successfully
+NRB-DIAG: rw done block=208 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=216 count=32 status=0x0 actual=16384
+NRB-DIAG: rw done block=248 count=32 status=0x0 actual=16384
+NRB-DIAG: rw done block=70288 count=16 status=0x0 actual=8192
+NRB-DIAG: rw done block=70864 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=54616 count=32 status=0x0 actual=16384
+NRB-DIAG: rw done block=70696 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=280 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70704 count=8 status=0x0 actual=4096
+UMD_INIT: PersonaID:1000 is already loaded to kernel, skipping..
+UMD_INIT: PersonaID:100 is already loaded to kernel, skipping..
+UMD_INIT: PersonaID:200 is already loaded to kernel, skipping..
+UMD_INIT: setup kernel personas
+UMD_INIT: DONE EARLYBOOT SETUP
+****** DONE EARLYBOOT SETUP ****
+****** DONE UMD_INIT ****
+NRB-DIAG: rw done block=16 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=1288 count=32 status=0x0 actual=16384
+com.apple.xpc.launchd|2026-11-29 19:01:05.483801 (dirs_cleaner) <Notice>: Doing boot task
+Couldn't build index for com.apple.dirs_cleaner: Not eligible for acceleration
+Couldn't build index for com.apple.init_featureflags: Not eligible for acceleration
+MMC-DIAG: bulk reads=29696 blocks=5959890
+MMC-DIAG: bulk reads=30720 blocks=5969002

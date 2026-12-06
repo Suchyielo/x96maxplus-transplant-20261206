@@ -1,0 +1,65 @@
+探针 A2 —— 加 `bootm prep` 后复查 /chosen 说明
+日期：2026-11-29
+执行：lingling 上的本地 AI agent（老板配合：插拔线）
+原则：只装载、不启动。未发 `bootm go`、未发无子命令 `bootm`、未发 booti/go/reset；未写介质、未改 env。
+
+一、结论（一句话）
+**`bootm prep` 之后，最终 FDT 的 /chosen 里出现了 `linux,initrd-start` / `linux,initrd-end`，数值与本遍 prep 阶段重新装载的 ramdisk 完全一致。** 也就是说：完整 bootm 流程的 /chosen 交接成立，探针 A 的保留意见被证实，F0012 的旧判断（Amlogic bootm 不写 /chosen）应予更正。
+
+二、本遍关键数值
+- fdt 阶段（`bootm fdt`）：`Loading Ramdisk to d3cb6000, end d3e4c436`；`Loading Device Tree to 000000001ffe5000, end 000000001ffff2dd`
+- prep 阶段（`bootm prep`）：**`Loading Ramdisk to d3b1f000, end d3cb5436`**；**`Loading Device Tree to 000000001ffc7000, end 000000001ffe42dd`**
+- 注意：prep 会**重新装载 ramdisk 并再次搬移 FDT**，所以 fdt 阶段的地址不是最终地址；最终以 prep 阶段为准。
+
+三、prep 前 /chosen（全文）
+```
+g12a_u212_v1#fdt addr 000000001ffe5000
+g12a_u212_v1#fdt print /chosen
+libfdt fdt_path_offset() returned FDT_ERR_NOTFOUND
+```
+（与探针 A 一致：fdt 阶段之后 /chosen 节点还不存在。）
+
+四、`bootm prep` 输出要点（原文）
+```
+g12a_u212_v1#bootm prep
+   Loading Ramdisk to d3b1f000, end d3cb5436 ... OK
+   Loading Device Tree to 000000001ffc7000, end 000000001ffe42dd ... OK
+```
+- 无任何报错，没有触发 cmdline/bdt 补发，一次通过。
+- 输出里有新的 `Loading Device Tree to` 行 → 用新地址 `000000001ffc7000` 复查。
+- 提到 initrd 的行：即上面 `Loading Ramdisk to d3b1f000, end d3cb5436 ... OK`。
+
+五、prep 后 /chosen（全文，原文照抄）
+```
+g12a_u212_v1#fdt addr 000000001ffc7000
+g12a_u212_v1#fdt print /chosen
+chosen {
+	linux,initrd-end = <0x00000000 0xd3cb5436>;
+	linux,initrd-start = <0x00000000 0xd3b1f000>;
+	bootargs = "init=/init console=ttyS0,115200 no_console_suspend earlyprintk=aml-uart,0xff803000 ramoops.pstore_en=1 ramoops.record_size=0x8000 ramoops.console_size=0x4000 otg_device=0 reboot_mode_android=normal logo=osd0,loaded,0x3d800000 vout=2160p60hz,enable panel_type=lcd_1 lcd_ctrl=0x00000000 hdmitx=0x2f,rgb,8bit hdmimode=2160p60hz frac_rate_policy=1 hdmi_read_edid=1 cvbsmode=576cvbs osd_reverse=0 video_reverse=0 irq_check_en=0 androidboot.selinux=permissive androidboot.firstboot=0 jtag=disable androidboot.hardware=amlogic androidboot.serialno=1234567890 mac=90:0e:b3:22:8b:95 androidboot.mac=90:0e:b3:22:8b:95 androidboot.dynamic_partitions=false androidboot.boot_devices=ffe07000.emmc androidboot.dtbo_idx=0 hdr_policy=1 console=ttyS0,115200 earlycon=aml-uart,0xff803000 loglevel=7 ignore_loglevel use_uvm=1";
+};
+```
+- `linux,initrd-start = 0xd3b1f000`、`linux,initrd-end = 0xd3cb5436` —— 与 prep 阶段 `Loading Ramdisk to d3b1f000, end d3cb5436` **逐字节对得上**。
+- 顺带：prep 还写入了完整的 `bootargs`（含 serialno / mac / androidboot.*）。
+
+六、对判读的直接影响
+1. **Q1 定案**：`linux,initrd-start/end` 由 `bootm prep`（OS_PREP，`fdt_initrd()`）写入 /chosen，值等于 prep 阶段 ramdisk 落点。交接触点就是 /chosen，UniXNU 的 UEFI 可以按原设计从 /chosen 取 ramdisk。
+2. **给设计的一条重要提醒**：不要用 `bootm fdt` 那一步打印的 ramdisk 地址（本遍是 d3cb6000）做假设——prep 会重新装载到另一个地址（本遍 d3b1f000），FDT 也会再搬一次（1ffe5000 → 1ffc7000）。**唯一权威值是 prep 之后 /chosen 里的值**，或者 prep 输出的那两行。
+3. 这也解释了之前“内核 Freeing initrd memory: 1624K”的来源（1624K ≈ 0x196436，正好 d3cb5436 − d3b1f000）。
+
+七、时长与发热
+- 通电约 1 分钟（15:03:17 上电 → 约 15:04:0x 断电，命令在 15:03:30 全部跑完）。
+- 老板确认：发热正常，无异常，无异味。
+
+八、合规自查（对照任务书第 3 节）
+- 未发 `bootm go`、未发无子命令 `bootm`、未发 booti/go/reset。
+- bootm 子命令只用了白名单：start、loados、ramdisk、fdt、prep（未触发 cmdline/bdt 补发）。
+- fdt 只用 addr 与 print（print 只带 /chosen）。
+- 未写介质、未改 env、未动文件/接线，3.3V 未接。
+- 全程逐条发送：每条等提示符回来再发下一条（meta 时间戳可见，每条 0.4–0.7 秒）。
+
+九、交付物
+- `serial-20261129-probeA2.log` —— 原始串口日志（12,390 字节，未删改）
+- `serial-20261129-probeA2-meta.log` —— 每条命令的发送/完成时间与解析
+- `probe-a2.ps1` —— 本轮脚本（白名单 + deny-list 自检；prep 报错时才允许 cmdline/bdt 补发一次）
+- 本文件 —— 说明

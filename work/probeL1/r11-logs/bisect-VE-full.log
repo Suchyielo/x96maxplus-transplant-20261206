@@ -1,0 +1,248 @@
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:39:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOTypes.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/system.h:36:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/thread.h:98:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/vm/vm_kern.h:629:2: error: missing field 'kmg_type_hash' initializer [-Werror,-Wmissing-designated-field-initializers]
+  629 |         };
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/vm/vm_kern.h:698:2: error: missing field 'kmg_type_hash' initializer [-Werror,-Wmissing-designated-field-initializers]
+  698 |         };
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:36:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:980:2: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+  980 |         IOOverrideTypedOperators(T);
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:946:2: note: expanded from macro 'IOOverrideTypedOperators'
+  946 |         __IOOverrideTypedOperators(type)
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:865:17: note: expanded from macro '__IOOverrideTypedOperators'
+  865 |                 return IOMallocType(type);                        \
+      |                        ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:330:9: note: expanded from macro 'IOMallocType'
+  330 |         static _KALLOC_TYPE_DEFINE(kt_view_var, type,       \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:36:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:980:2: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:946:2: note: expanded from macro 'IOOverrideTypedOperators'
+  946 |         __IOOverrideTypedOperators(type)
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:869:10: note: expanded from macro '__IOOverrideTypedOperators'
+  869 |                 IOFreeType(mem, type);                            \
+      |                 ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:336:9: note: expanded from macro 'IOFreeType'
+  336 |         static _KALLOC_TYPE_DEFINE(kt_view_var, type,       \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:36:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:985:2: error: missing field 'kt_stats' initializer [-Werror,-Wmissing-designated-field-initializers]
+  985 |         IOOverrideTypedOperatorsSupportingArrayOperators(T);
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:949:2: note: expanded from macro 'IOOverrideTypedOperatorsSupportingArrayOperators'
+  949 |         __IOOverrideTypedArrayOperators(type);                     \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:875:2: note: expanded from macro '__IOOverrideTypedArrayOperators'
+  875 |         __IOTypedOperatorNewArrayImpl(type, count)   \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:828:17: note: expanded from macro '__IOTypedOperatorNewArrayImpl'
+  828 |                 static KALLOC_TYPE_VAR_DEFINE(kt_view_var,                 \
+      |                        ^
+note: (skipping 3 expansions in backtrace; use -fmacro-backtrace-limit=0 to see all)
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/bsd/sys/cdefs.h:116:26: note: expanded from macro '__CONCAT'
+  116 | #define __CONCAT(x, y)   x ## y
+      |                          ^
+<scratch space>:758:1: note: expanded from here
+  758 | KALLOC_TYPE_VAR_DEFINE_4
+      | ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1577:2: note: expanded from macro 'KALLOC_TYPE_VAR_DEFINE_4'
+ 1577 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:36:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:985:2: error: missing field 'kt_stats' initializer [-Werror,-Wmissing-designated-field-initializers]
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:949:2: note: expanded from macro 'IOOverrideTypedOperatorsSupportingArrayOperators'
+  949 |         __IOOverrideTypedArrayOperators(type);                     \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:877:2: note: expanded from macro '__IOOverrideTypedArrayOperators'
+  877 |         __IOTypedOperatorDeleteArrayImpl(type, ptr)  \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:847:17: note: expanded from macro '__IOTypedOperatorDeleteArrayImpl'
+  847 |                 static KALLOC_TYPE_VAR_DEFINE(kt_view_var,            \
+      |                        ^
+note: (skipping 3 expansions in backtrace; use -fmacro-backtrace-limit=0 to see all)
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/bsd/sys/cdefs.h:116:26: note: expanded from macro '__CONCAT'
+  116 | #define __CONCAT(x, y)   x ## y
+      |                          ^
+<scratch space>:13:1: note: expanded from here
+   13 | KALLOC_TYPE_VAR_DEFINE_4
+      | ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1577:2: note: expanded from macro 'KALLOC_TYPE_VAR_DEFINE_4'
+ 1577 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:36:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:985:2: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:950:2: note: expanded from macro 'IOOverrideTypedOperatorsSupportingArrayOperators'
+  950 |         __IOOverrideTypedOperators(type)
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:865:17: note: expanded from macro '__IOOverrideTypedOperators'
+  865 |                 return IOMallocType(type);                        \
+      |                        ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:330:9: note: expanded from macro 'IOMallocType'
+  330 |         static _KALLOC_TYPE_DEFINE(kt_view_var, type,       \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:36:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:985:2: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:950:2: note: expanded from macro 'IOOverrideTypedOperatorsSupportingArrayOperators'
+  950 |         __IOOverrideTypedOperators(type)
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:869:10: note: expanded from macro '__IOOverrideTypedOperators'
+  869 |                 IOFreeType(mem, type);                            \
+      |                 ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:336:9: note: expanded from macro 'IOFreeType'
+  336 |         static _KALLOC_TYPE_DEFINE(kt_view_var, type,       \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:471:10: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+  471 |                 data = IOMallocType(T);
+      |                        ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:330:9: note: expanded from macro 'IOMallocType'
+  330 |         static _KALLOC_TYPE_DEFINE(kt_view_var, type,       \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:486:2: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+  486 |         IOFreeType(data, T);
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:336:9: note: expanded from macro 'IOFreeType'
+  336 |         static _KALLOC_TYPE_DEFINE(kt_view_var, type,       \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:29:10: fatal error: 'IOKit/storage/IOBlockStorageDevice.h' file not found
+   29 | #include <IOKit/storage/IOBlockStorageDevice.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+clang-24: /var/tmp/unixnu-toolchain-_x10q_sn/llvm-project/clang/lib/AST/RecordLayoutBuilder.cpp:3439: const ASTRecordLayout &clang::ASTContext::getASTRecordLayout(const RecordDecl *) const: Assertion `!D->isInvalidDecl() && "Cannot get layout of invalid decl!"' failed.
+PLEASE submit a bug report to https://github.com/llvm/llvm-project/issues/ and include the crash backtrace and dumped files.
+Stack dump:
+0.	Program arguments: /opt/unixnu-linux/llvm/bin/clang-24 -xc++ /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp -o /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/meson-mmc/MesonMmc.o --target=arm64-apple-ios17.0 -mllvm -disable-atexit-based-global-dtor-lowering --driver-mode=g++ -c -std=gnu++2b -fsized-deallocation -fapple-kext -g -nostdlibinc -ferror-limit=10000 -fno-builtin -fno-common -ftrivial-auto-var-init=zero -fsigned-bitfields -fmerge-all-constants -fc++-static-destructors=none -fsanitize-minimal-runtime -fsanitize-ignorelist=/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/san/kasan-blacklist-arm64 -fsanitize=signed-integer-overflow -D ARM64_BOARD_CONFIG_BCM2837 -arch arm64 -D arm64 -D ARM64 -D __ARM64__ -D LP64 -D PAGE_SIZE_FIXED -D VM_KERNEL_LINK_ADDRESS=0xfffffff007004000 -U ARM_LARGE_MEMORY -momit-leaf-frame-pointer -fno-strict-aliasing -D __API__=v4 -mkernel -D IOASSERT=1 -O2 -mios-version-min=17.0 -D XNU_TARGET_OS_IOS -D XNU_PLATFORM_iPhoneOS -D APPLE -D KERNEL -D KERNEL_PRIVATE -D XNU_KERNEL_PRIVATE -D PRIVATE -D __MACHO__=1 -D volatile=__volatile -D XNU_KERN_EVENT_DATA_IS_VLA -D CURRENT_MACHINE_CONFIG_LC=bcm2837 -D INET -D MACH -D IF_FAKE -D IF_HEADLESS -D IF_REDIRECT -D AH_ALL_CRYPTO -D PF -D DUMMYNET -D TRAFFIC_MGT -D MULTICAST -D MULTIPATH -D MPTCP -D PSYNCH -D FLOW_DIVERT -D NECP -D CONTENT_FILTER -D PACKET_MANGLER -D SKYWALK -D CONFIG_NEXUS_USER_PIPE -D CONFIG_NEXUS_KERNEL_PIPE -D CONFIG_NEXUS_MONITOR -D CONFIG_NEXUS_FLOWSWITCH -D CONFIG_NEXUS_NETIF -D KCTL_TEST -D SOCKETS -D CONFIG_FSE -D CONFIG_IMAGEBOOT -D FIFO -D FDESC -D DEVFS -D ROUTEFS -D BINDFS -D FS_COMPRESSION -D NAMEDSTREAMS -D CONFIG_MNT_ROOTSNAP -D CONFIG_UNION_MOUNTS -D NFSSERVER -D CONFIG_NETBOOT -D IPSEC -D IPSEC_ESP -D CRYPTO_SHA2 -D ZLIB -D IF_BRIDGE -D CONFIG_KN_HASHSIZE=48 -D CONFIG_NC_HASH=2048 -D CONFIG_VFS_NAMES=3072 -D CONFIG_MAX_CLUSTERS=4 -D CONFIG_MIN_NBUF=80 -D CONFIG_MIN_NIOBUF=64 -D "CONFIG_NMBCLUSTERS=((1024 * 256) / MCLBYTES)" -D CONFIG_TCBHASHSIZE=128 -D CONFIG_AIO_MAX=20 -D CONFIG_AIO_PROCESS_MAX=8 -D CONFIG_AIO_THREAD_COUNT=2 -D CONFIG_MAXVIFS=16 -D CONFIG_MFCTBLSIZ=128 -D CONFIG_MSG_BSIZE_REL=16384 -D CONFIG_MSG_BSIZE_DEV=131072 -D CONFIG_MSG_BSIZE=CONFIG_MSG_BSIZE_DEV -D CONFIG_IPC_TABLE_ENTRIES_SIZE_MAX=3145728 -D CONFIG_IPC_TABLE_REQUEST_SIZE_MAX=1048576 -D CONFIG_IPC_KERNEL_MAP_SIZE=32 -D CONFIG_EMBEDDED -D CONFIG_PMAP_PPL -D NOS_ARM_ASM -D NOS_ARM_PMAP -D CONFIG_DYNAMIC_CODE_SIGNING -D CONFIG_ENFORCE_LIBRARY_VALIDATION -D CONFIG_CODE_DECRYPTION -D CONFIG_PROTECT -D CONFIG_MEMORYSTATUS -D CONFIG_JETSAM -D CONFIG_FREEZE -D CHECK_CS_VALIDATION_BITMAP -D CONFIG_PHANTOM_CACHE -D VM_PRESSURE_EVENTS -D CONFIG_SECLUDED_MEMORY -D CONFIG_IOSCHED -D CONFIG_IO_ACCOUNTING -D IMPORTANCE_INHERITANCE -D IMPORTANCE_TRACE -D CONFIG_TELEMETRY -D CONFIG_PROC_UUID_POLICY -D CONFIG_ECC_LOGGING -D CONFIG_COREDUMP -D CONFIG_VNGUARD -D IOKITSTATS -D IOTRACKING -D CONFIG_SLEEP -D CONFIG_MAX_THREADS=500 -D NO_KEXTD -D NO_KERNEL_HID -D LIBKERNCPP -D CONFIG_BLOCKS -D CONFIG_KEC_FIPS -D CONFIG_PERSONAS -D CONFIG_MACF -D CONFIG_MACF_SOCKET_SUBSET -D CONFIG_SETUID -D CONFIG_SECURE_BSD_ROOT -D CONFIG_KAS_INFO -D CONFIG_ZLEAKS -D KPERF -D CONFIG_IOTRACE -D PGO -D DEVELOPMENT -D MACH_BSD -D IOKIT -D CONFIG_THREAD_MAX=1536 -D CONFIG_TASK_MAX=512 -D CONFIG_ZONE_MAP_MIN=120586240 -D CONFIG_VC_PROGRESS_WHITE -D CONFIG_SCHED_TRADITIONAL -D CONFIG_SCHED_MULTIQ -D CONFIG_SCHED_TIMESHARE_CORE -D CONFIG_CLUTCH -D CONFIG_PROB_GZALLOC -D CONFIG_SCHED_DEFERRED_AST -D MACH_KDP -D CONFIG_SERIAL_KDP -D CONFIG_KDP_INTERACTIVE_DEBUGGING -D CONFIG_TASKWATCH -D CONFIG_XNUPOST -D PROC_REF_DEBUG -D CONFIG_ATM -D CONFIG_COALITIONS -D CONFIG_SYSDIAGNOSE -D SERIAL_CONSOLE -D VIDEO_CONSOLE -D CONFIG_REQUIRES_U32_MUNGING -D CONFIG_MACH_BRIDGE_RECV_TIME -D CONFIG_QUIESCE_COUNTER -D CONFIG_SERVICE_PORT_INFO -D CONFIG_EXT_PANICLOG -D ALTERNATE_DEBUGGER -D CONFIG_VNODES=1024 -D CONFIG_FREEZE_SUSPENDED_MIN=4 -D CONFIG_MACH_APPROXIMATE_TIME -D CONFIG_KERNEL_INTEGRITY -D CONFIG_UBSAN_MINIMAL -D XNU_NATIVE_PAN=1 -D XNU_SOURCE_CORECRYPTO14=1 -D XNU_BOOT_PROGRESS=0 -include meta_features.h -D DRIVER_PRIVATE -D IOKIT_KERNEL_PRIVATE -D DRIVERKIT_PRIVATE=1 -D IOMATCHDEBUG=1 -D IOALLOCDEBUG=1 -D PRIVATE_WIFI_ONLY=1 -I . -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/iokit -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/bsd -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/pexpert -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libsa -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/security -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/san -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/EXTERNAL_HEADERS -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/fakeroot/usr/local/include/kernel -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/fakeroot/usr/local/include -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/fakeroot//System/Library/Frameworks/Kernel.framework/Versions/A/PrivateHeaders/platform --target=arm64-apple-ios17.0.0 -Wall -Wextra -Werror -Wno-unused-parameter -Wno-c99-designator -Wno-reorder-init-list -Wno-deprecated-enum-enum-conversion -Wno-unnecessary-virtual-specifier -I /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/osfmk
+1.	/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:553:1 <Spelling=/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:765:36>: current parser token '&'
+ #0 0x000062d6c790073b llvm::sys::PrintStackTrace(llvm::raw_ostream&, int) (/opt/unixnu-linux/llvm/bin/clang-24+0x1bbb73b)
+ #1 0x000062d6c78fd711 llvm::sys::RunSignalHandlers() (/opt/unixnu-linux/llvm/bin/clang-24+0x1bb8711)
+ #2 0x000062d6c78ff2c4 llvm::sys::CleanupOnSignal(unsigned long) (/opt/unixnu-linux/llvm/bin/clang-24+0x1bba2c4)
+ #3 0x000062d6c78632e8 CrashRecoverySignalHandler(int) CrashRecoveryContext.cpp:0:0
+ #4 0x0000759d1b245330 (/lib/x86_64-linux-gnu/libc.so.6+0x45330)
+ #5 0x0000759d1b29ebec pthread_kill (/lib/x86_64-linux-gnu/libc.so.6+0x9ebec)
+ #6 0x0000759d1b24527e raise (/lib/x86_64-linux-gnu/libc.so.6+0x4527e)
+ #7 0x0000759d1b2288ff abort (/lib/x86_64-linux-gnu/libc.so.6+0x288ff)
+ #8 0x0000759d1b22881b (/lib/x86_64-linux-gnu/libc.so.6+0x2881b)
+ #9 0x0000759d1b23b517 (/lib/x86_64-linux-gnu/libc.so.6+0x3b517)
+#10 0x000062d6cab31fcc clang::ASTContext::getASTRecordLayout(clang::RecordDecl const*) const (/opt/unixnu-linux/llvm/bin/clang-24+0x4decfcc)
+#11 0x000062d6cac4e248 (anonymous namespace)::XnuGranuleComputer::visitRecord(clang::RecordDecl const*, unsigned long, bool) XnuTypeSignature.cpp:0:0
+#12 0x000062d6cac4db7e clang::computeXnuTypeGranules(clang::ASTContext const&, clang::QualType, llvm::SmallVectorImpl<unsigned char>&) (/opt/unixnu-linux/llvm/bin/clang-24+0x4f08b7e)
+#13 0x000062d6cac4e01a clang::getXnuTypeSummary(clang::ASTContext const&, clang::QualType) (/opt/unixnu-linux/llvm/bin/clang-24+0x4f0901a)
+#14 0x000062d6ca242bed clang::Sema::BuildTypeTrait(clang::TypeTrait, clang::SourceLocation, llvm::ArrayRef<clang::TypeSourceInfo*>, clang::SourceLocation) (/opt/unixnu-linux/llvm/bin/clang-24+0x44fdbed)
+#15 0x000062d6ca246c6b clang::Sema::ActOnTypeTrait(clang::TypeTrait, clang::SourceLocation, llvm::ArrayRef<clang::OpaquePtr<clang::QualType>>, clang::SourceLocation) (/opt/unixnu-linux/llvm/bin/clang-24+0x4501c6b)
+#16 0x000062d6c97cd60e clang::Parser::ParseTypeTrait() (/opt/unixnu-linux/llvm/bin/clang-24+0x3a8860e)
+#17 0x000062d6c97af6e3 clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a6a6e3)
+#18 0x000062d6c97abab9 clang::Parser::ParseAssignmentExpression(clang::TypoCorrectionTypeBehavior) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a66ab9)
+#19 0x000062d6c97b5b05 clang::Parser::ParseParenExpression(clang::ParenParseOption&, bool, clang::ParenExprKind, clang::TypoCorrectionTypeBehavior, clang::OpaquePtr<clang::QualType>&, clang::SourceLocation&) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a70b05)
+#20 0x000062d6c97b1840 clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a6c840)
+#21 0x000062d6c97abab9 clang::Parser::ParseAssignmentExpression(clang::TypoCorrectionTypeBehavior) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a66ab9)
+#22 0x000062d6c97b5b05 clang::Parser::ParseParenExpression(clang::ParenParseOption&, bool, clang::ParenExprKind, clang::TypoCorrectionTypeBehavior, clang::OpaquePtr<clang::QualType>&, clang::SourceLocation&) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a70b05)
+#23 0x000062d6c97b1840 clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a6c840)
+#24 0x000062d6c97abab9 clang::Parser::ParseAssignmentExpression(clang::TypoCorrectionTypeBehavior) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a66ab9)
+#25 0x000062d6c97b5b05 clang::Parser::ParseParenExpression(clang::ParenParseOption&, bool, clang::ParenExprKind, clang::TypoCorrectionTypeBehavior, clang::OpaquePtr<clang::QualType>&, clang::SourceLocation&) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a70b05)
+#26 0x000062d6c97b1840 clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a6c840)
+#27 0x000062d6c97abab9 clang::Parser::ParseAssignmentExpression(clang::TypoCorrectionTypeBehavior) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a66ab9)
+#28 0x000062d6c97b5b05 clang::Parser::ParseParenExpression(clang::ParenParseOption&, bool, clang::ParenExprKind, clang::TypoCorrectionTypeBehavior, clang::OpaquePtr<clang::QualType>&, clang::SourceLocation&) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a70b05)
+#29 0x000062d6c97b1840 clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a6c840)
+#30 0x000062d6c97abab9 clang::Parser::ParseAssignmentExpression(clang::TypoCorrectionTypeBehavior) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a66ab9)
+#31 0x000062d6c97b5b05 clang::Parser::ParseParenExpression(clang::ParenParseOption&, bool, clang::ParenExprKind, clang::TypoCorrectionTypeBehavior, clang::OpaquePtr<clang::QualType>&, clang::SourceLocation&) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a70b05)
+#32 0x000062d6c97b1840 clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a6c840)
+#33 0x000062d6c97ac3d2 clang::Parser::ParseRHSOfBinaryExpression(clang::ActionResult<clang::Expr*, true>, clang::prec::Level) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a673d2)
+#34 0x000062d6c97abaf4 clang::Parser::ParseAssignmentExpression(clang::TypoCorrectionTypeBehavior) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a66af4)
+#35 0x000062d6c97b5b05 clang::Parser::ParseParenExpression(clang::ParenParseOption&, bool, clang::ParenExprKind, clang::TypoCorrectionTypeBehavior, clang::OpaquePtr<clang::QualType>&, clang::SourceLocation&) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a70b05)
+#36 0x000062d6c97b1840 clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a6c840)
+#37 0x000062d6c97abab9 clang::Parser::ParseAssignmentExpression(clang::TypoCorrectionTypeBehavior) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a66ab9)
+#38 0x000062d6c97ab9b9 clang::Parser::ParseExpression(clang::TypoCorrectionTypeBehavior) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a669b9)
+#39 0x000062d6c97c6936 clang::Parser::ParseCXXCasts() (/opt/unixnu-linux/llvm/bin/clang-24+0x3a81936)
+#40 0x000062d6c97b0032 clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a6b032)
+#41 0x000062d6c97abab9 clang::Parser::ParseAssignmentExpression(clang::TypoCorrectionTypeBehavior) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a66ab9)
+#42 0x000062d6c97d232b clang::Parser::ParseInitializerWithPotentialDesignator(clang::Parser::DesignatorCompletionInfo) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a8d32b)
+#43 0x000062d6c97d2bce clang::Parser::ParseBraceInitializer() (/opt/unixnu-linux/llvm/bin/clang-24+0x3a8dbce)
+#44 0x000062d6c97d2c09 clang::Parser::ParseBraceInitializer() (/opt/unixnu-linux/llvm/bin/clang-24+0x3a8dc09)
+#45 0x000062d6c9774def clang::Parser::ParseDeclarationAfterDeclaratorAndAttributes(clang::Declarator&, clang::Parser::ParsedTemplateInfo const&, clang::Parser::ForRangeInit*) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a2fdef)
+#46 0x000062d6c977237f clang::Parser::ParseDeclGroup(clang::ParsingDeclSpec&, clang::DeclaratorContext, clang::ParsedAttributes&, clang::Parser::ParsedTemplateInfo&, clang::SourceLocation*, clang::Parser::ForRangeInit*) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a2d37f)
+#47 0x000062d6c974bf99 clang::Parser::ParseDeclOrFunctionDefInternal(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec&, clang::AccessSpecifier) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a06f99)
+#48 0x000062d6c974b890 clang::Parser::ParseDeclarationOrFunctionDefinition(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*, clang::AccessSpecifier) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a06890)
+#49 0x000062d6c974a99f clang::Parser::ParseExternalDeclaration(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a0599f)
+#50 0x000062d6c9748d03 clang::Parser::ParseTopLevelDecl(clang::OpaquePtr<clang::DeclGroupRef>&, clang::Sema::ModuleImportState&) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a03d03)
+#51 0x000062d6c973bafe clang::ParseAST(clang::Sema&, bool, bool) (/opt/unixnu-linux/llvm/bin/clang-24+0x39f6afe)
+#52 0x000062d6c8573d86 clang::FrontendAction::Execute() (/opt/unixnu-linux/llvm/bin/clang-24+0x282ed86)
+#53 0x000062d6c84e94b7 clang::CompilerInstance::ExecuteAction(clang::FrontendAction&) (/opt/unixnu-linux/llvm/bin/clang-24+0x27a44b7)
+#54 0x000062d6c8635d7b clang::ExecuteCompilerInvocation(clang::CompilerInstance*) (/opt/unixnu-linux/llvm/bin/clang-24+0x28f0d7b)
+#55 0x000062d6c6574d0e cc1_main(llvm::ArrayRef<char const*>, char const*, void*) (/opt/unixnu-linux/llvm/bin/clang-24+0x82fd0e)
+#56 0x000062d6c6570eb1 ExecuteCC1Tool(llvm::SmallVectorImpl<char const*>&, llvm::ToolContext const&, llvm::IntrusiveRefCntPtr<llvm::vfs::FileSystem>) driver.cpp:0:0
+#57 0x000062d6c65731cd int llvm::function_ref<int (llvm::SmallVectorImpl<char const*>&)>::callback_fn<clang_main(int, char**, llvm::ToolContext const&)::$_0>(long, llvm::SmallVectorImpl<char const*>&) driver.cpp:0:0
+#58 0x000062d6c832c4f9 void llvm::function_ref<void ()>::callback_fn<clang::driver::CC1Command::Execute(llvm::ArrayRef<std::optional<llvm::StringRef>>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>*, bool*) const::$_0>(long) Job.cpp:0:0
+#59 0x000062d6c7862ff6 llvm::CrashRecoveryContext::RunSafely(llvm::function_ref<void ()>) (/opt/unixnu-linux/llvm/bin/clang-24+0x1b1dff6)
+#60 0x000062d6c832b924 clang::driver::CC1Command::Execute(llvm::ArrayRef<std::optional<llvm::StringRef>>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>*, bool*) const (/opt/unixnu-linux/llvm/bin/clang-24+0x25e6924)
+#61 0x000062d6c82ebcb7 clang::driver::Compilation::ExecuteCommand(clang::driver::Command const&, clang::driver::Command const*&, bool) const (/opt/unixnu-linux/llvm/bin/clang-24+0x25a6cb7)
+#62 0x000062d6c82ecae8 clang::driver::Compilation::ExecuteJobs(clang::driver::JobList const&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&, bool) const (/opt/unixnu-linux/llvm/bin/clang-24+0x25a7ae8)
+#63 0x000062d6c830b898 clang::driver::Driver::ExecuteCompilation(clang::driver::Compilation&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&) (/opt/unixnu-linux/llvm/bin/clang-24+0x25c6898)
+#64 0x000062d6c657075c clang_main(int, char**, llvm::ToolContext const&) (/opt/unixnu-linux/llvm/bin/clang-24+0x82b75c)
+#65 0x000062d6c657fead main (/opt/unixnu-linux/llvm/bin/clang-24+0x83aead)
+#66 0x0000759d1b22a1ca (/lib/x86_64-linux-gnu/libc.so.6+0x2a1ca)
+#67 0x0000759d1b22a28b __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28b)
+#68 0x000062d6c656e9d5 _start (/opt/unixnu-linux/llvm/bin/clang-24+0x8299d5)
+clang-24: error: clang frontend command failed due to signal (use -v to see invocation)
+clang version 24.0.0git (/var/tmp/unixnu-toolchain-_x10q_sn/llvm-project/clang 58c46bae21181fb4240cf964461bea738d96d50e)
+Target: arm64-apple-ios17.0.0
+Thread model: posix
+InstalledDir: /opt/unixnu-linux/llvm/bin
+Build config: +assertions
+clang-24: note: diagnostic msg: Error generating preprocessed source(s).

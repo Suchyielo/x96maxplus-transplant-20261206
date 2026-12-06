@@ -1,0 +1,29 @@
+/unixnu-linux/llvm/bin/clang-24+0x3a06890)
+#49 0x00006008c91b699f clang::Parser::ParseExternalDeclaration(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a0599f)
+#50 0x00006008c91b4d03 clang::Parser::ParseTopLevelDecl(clang::OpaquePtr<clang::DeclGroupRef>&, clang::Sema::ModuleImportState&) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a03d03)
+#51 0x00006008c91a7afe clang::ParseAST(clang::Sema&, bool, bool) (/opt/unixnu-linux/llvm/bin/clang-24+0x39f6afe)
+#52 0x00006008c7fdfd86 clang::FrontendAction::Execute() (/opt/unixnu-linux/llvm/bin/clang-24+0x282ed86)
+#53 0x00006008c7f554b7 clang::CompilerInstance::ExecuteAction(clang::FrontendAction&) (/opt/unixnu-linux/llvm/bin/clang-24+0x27a44b7)
+#54 0x00006008c80a1d7b clang::ExecuteCompilerInvocation(clang::CompilerInstance*) (/opt/unixnu-linux/llvm/bin/clang-24+0x28f0d7b)
+#55 0x00006008c5fe0d0e cc1_main(llvm::ArrayRef<char const*>, char const*, void*) (/opt/unixnu-linux/llvm/bin/clang-24+0x82fd0e)
+#56 0x00006008c5fdceb1 ExecuteCC1Tool(llvm::SmallVectorImpl<char const*>&, llvm::ToolContext const&, llvm::IntrusiveRefCntPtr<llvm::vfs::FileSystem>) driver.cpp:0:0
+#57 0x00006008c5fdf1cd int llvm::function_ref<int (llvm::SmallVectorImpl<char const*>&)>::callback_fn<clang_main(int, char**, llvm::ToolContext const&)::$_0>(long, llvm::SmallVectorImpl<char const*>&) driver.cpp:0:0
+#58 0x00006008c7d984f9 void llvm::function_ref<void ()>::callback_fn<clang::driver::CC1Command::Execute(llvm::ArrayRef<std::optional<llvm::StringRef>>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>*, bool*) const::$_0>(long) Job.cpp:0:0
+#59 0x00006008c72ceff6 llvm::CrashRecoveryContext::RunSafely(llvm::function_ref<void ()>) (/opt/unixnu-linux/llvm/bin/clang-24+0x1b1dff6)
+#60 0x00006008c7d97924 clang::driver::CC1Command::Execute(llvm::ArrayRef<std::optional<llvm::StringRef>>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>*, bool*) const (/opt/unixnu-linux/llvm/bin/clang-24+0x25e6924)
+#61 0x00006008c7d57cb7 clang::driver::Compilation::ExecuteCommand(clang::driver::Command const&, clang::driver::Command const*&, bool) const (/opt/unixnu-linux/llvm/bin/clang-24+0x25a6cb7)
+#62 0x00006008c7d58ae8 clang::driver::Compilation::ExecuteJobs(clang::driver::JobList const&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&, bool) const (/opt/unixnu-linux/llvm/bin/clang-24+0x25a7ae8)
+#63 0x00006008c7d77898 clang::driver::Driver::ExecuteCompilation(clang::driver::Compilation&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&) (/opt/unixnu-linux/llvm/bin/clang-24+0x25c6898)
+#64 0x00006008c5fdc75c clang_main(int, char**, llvm::ToolContext const&) (/opt/unixnu-linux/llvm/bin/clang-24+0x82b75c)
+#65 0x00006008c5febead main (/opt/unixnu-linux/llvm/bin/clang-24+0x83aead)
+#66 0x0000718aa282a1ca (/lib/x86_64-linux-gnu/libc.so.6+0x2a1ca)
+#67 0x0000718aa282a28b __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28b)
+#68 0x00006008c5fda9d5 _start (/opt/unixnu-linux/llvm/bin/clang-24+0x8299d5)
+clang-24: error: clang frontend command failed due to signal (use -v to see invocation)
+clang version 24.0.0git (/var/tmp/unixnu-toolchain-_x10q_sn/llvm-project/clang 58c46bae21181fb4240cf964461bea738d96d50e)
+Target: arm64-apple-ios17.0.0
+Thread model: posix
+InstalledDir: /opt/unixnu-linux/llvm/bin
+Build config: +assertions
+clang-24: note: diagnostic msg: Error generating preprocessed source(s).
+

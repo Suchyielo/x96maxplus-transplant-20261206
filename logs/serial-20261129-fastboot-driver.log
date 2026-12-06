@@ -1,0 +1,1089 @@
+SM1:BL:511f6b:81ca2f;FEAT:A0F83180:20282000;POC:F;RCY:0;EMMC:0;READ:0;0.0;CHK:0;
+bl2_stage_init 0x01
+bl2_stage_init 0x81
+hw id: 0x0001 - pwm id 0x00
+bl2_stage_init 0xc0
+bl2_stage_init 0x02
+
+L0:00000000
+L1:00000703
+L2:00008067
+L3:15000020
+S1:00000000
+B2:20282000
+B1:a0f83180
+
+TE: 141606
+
+BL2 Built : 15:21:48, Aug 28 2019. g12a g1bf2b53 - luan.yuan@droid15-sz
+
+Board ID = 1
+Set cpu clk to 24M
+Set clk81 to 24M
+Use GP1_pll as DSU clk.
+DSU clk: 1200 Mhz
+CPU clk: 1200 MHz
+Set clk81 to 166.6M
+eMMC boot @ 0
+sw8 s
+DDR driver_vesion: LPDDR4_PHY_V_0_1_18 build time: Aug 28 2019 15:21:45
+board id: 1
+Load FIP HDR from eMMC, src: 0x00010200, des: 0xfffd0000, size: 0x00004000, part: 0
+fw parse done
+Load ddrfw from eMMC, src: 0x00060200, des: 0xfffd0000, size: 0x0000c000, part: 0
+Load ddrfw from eMMC, src: 0x00038200, des: 0xfffd0000, size: 0x00004000, part: 0
+PIEI prepare done
+fastboot data load
+00000000
+emmc switch 1 ok
+ddr saved addr:00016000
+Load ddr parameter from eMMC, src: 0x02c00000, des: 0xfffd0000, size: 0x00001000, part: 0
+00000000
+emmc switch 0 ok
+fastboot data verify
+verify result: 265
+Cfg max: 5, cur: 1. Board id: 255. Force loop cfg
+DDR4 probe
+ddr clk to 912MHz
+Load ddrfw from eMMC, src: 0x00014200, des: 0xfffd0000, size: 0x0000c000, part: 0
+
+dmc_version 0001
+Check phy result
+INFO : End of initialization
+INFO : End of read enable training
+INFO : End of fine write leveling
+INFO : ERROR : Training has failed!
+1D training failed
+Cfg max: 5, cur: 2. Board id: 255. Force loop cfg
+DDR3 probe
+ddr clk to 792MHz
+Load ddrfw from eMMC, src: 0x0002c200, des: 0xfffd0000, size: 0x0000c000, part: 0
+
+dmc_version 0001
+Check phy result
+INFO : End of initialization
+INFO : End of read enable training
+INFO : End of fine write leveling
+INFO : End of read dq deskew training
+INFO : End of MPR read delay center optimization
+INFO : End of Write leveling coarse delay
+INFO : End of write delay center optimization
+INFO : End of read delay center optimization
+INFO : End of max read latency training
+INFO : Training has run successfully!
+1D training succeed
+aml_ddr_fw_vesion: LPDDR4_PHY_V_0_1_18 build time: Aug 28 2019 13:53:31
+auto size-- 65535DDR cs0 size: 4096MB
+DDR cs1 size: 0MB
+DMC_DDR_CTRL: 0000002dDDR size: 3928MB
+cs0 DataBus test pass
+cs0 AddrBus test pass
+
+100bdlr_step_size ps== 409
+result report
+boot times 0Enable ddr reg access
+00000000
+emmc switch 3 ok
+Authentication key not yet programmed
+get rpmb counter error 0x00000007
+00000000
+emmc switch 0 ok
+Load FIP HDR from eMMC, src: 0x00010200, des: 0x01700000, size: 0x00004000, part: 0
+Load BL3X from eMMC, src: 0x00078200, des: 0x01768000, size: 0x000c8000, part: 0
+bl2z: ptr: 05129330, size: 00001e40
+0.0;M3 CHK:0;cm4_sp_mode 0
+MVN_1=0x00000000
+MVN_2=0x00000000
+[Image: g12a_v1.1.3390-6ac5299 2019-09-26 14:09:46 luan.yuan@droid15-sz]
+OPS=0x10
+ring efuse init
+2b 0c 10 00 01 21 06 00 00 08 35 38 57 4b 52 50 
+[0.017354 Inits done]
+secure task start!
+high task start!
+low task start!
+run into bl31
+NOTICE:  BL31: v1.3(release):4fc40b1
+NOTICE:  BL31: Built : 15:57:33, May 22 2019
+NOTICE:  BL31: G12A normal boot!
+NOTICE:  BL31: BL33 decompress pass
+ERROR:   Error initializing runtime service opteed_fast
+
+
+U-Boot 2015.01 (Aug 17 2020 - 19:26:30)
+
+DRAM:  3.8 GiB
+Relocation Offset is: d6e5e000
+spi_post_bind(spifc): req_seq = 0
+register usb cfg[0][1] = 00000000d7f3ec88
+NAND:  get_sys_clk_rate_mtd() 290, clock setting 200!
+NAND device id: 0 ff ff ff ff ff 
+No NAND device found!!!
+nand init failed: -6
+get_sys_clk_rate_mtd() 290, clock setting 200!
+NAND device id: 0 ff ff ff ff ff 
+No NAND device found!!!
+nand init failed: -6
+MMC:   aml_priv->desc_buf = 0x00000000d3e4ea70
+aml_priv->desc_buf = 0x00000000d3e50db0
+SDIO Port B: 0, SDIO Port C: 1
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 400000
+emmc/sd response timeout, cmd8, status=0x1ff2800
+emmc/sd response timeout, cmd55, status=0x1ff2800
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 40000000
+aml_sd_retry_refix[983]:delay = 0x0,gadjust =0x162000
+[mmc_startup] mmc refix success
+init_part() 297: PART_TYPE_AML
+[mmc_init] mmc init success
+      Amlogic multi-dtb tool
+      GZIP format, decompress...
+      Multi dtb detected
+      Multi dtb tool version: v2 .
+      Support 4 dtbs.
+        aml_dt soc: sm1 platform: ac213 variant: 4g
+        dtb 0 soc: g12a   plat: u212   vari: 2g
+        dtb 1 soc: g12a   plat: u212   vari: 4g
+        dtb 2 soc: sm1   plat: ac213   vari: 2g
+        dtb 3 soc: sm1   plat: ac213   vari: 4g
+      Find match dtb: 3
+start dts,buffer=00000000d3e53620,dt_addr=00000000d3e53620
+get_partition_from_dts() 91: ret 0
+      Amlogic multi-dtb tool
+      Single dtb detected
+get_partition_from_dts: not find /partitions node FDT_ERR_NOTFOUND.
+get_ptbl_from_dtb()-272: get partition table from dts faild
+mmc_device_init()-1254: get partition table from dtb failed
+init_part() 297: PART_TYPE_AML
+eMMC/TSD partition table have been checked OK!
+crc32_s:0x1577dad == storage crc_pattern:0x1577dad!!!
+crc32_s:0xee152b83 == storage crc_pattern:0xee152b83!!!
+crc32_s:0x79f50f07 == storage crc_pattern:0x79f50f07!!!
+mmc env offset: 0x4d400000 
+In:    serial
+Out:   serial
+Err:   serial
+reboot_mode=cold_boot
+[store]To run cmd[emmc dtb_read 0x1000000 0x40000]
+_verify_dtb_checksum()-3477: calc 23b4a1bc, store 23b4a1bc
+_verify_dtb_checksum()-3477: calc 23b4a1bc, store 23b4a1bc
+dtb_read()-3694: total valid 2
+update_old_dtb()-3675: do nothing
+      Amlogic multi-dtb tool
+      GZIP format, decompress...
+      Multi dtb detected
+      Multi dtb tool version: v2 .
+      Support 4 dtbs.
+        aml_dt soc: sm1 platform: ac213 variant: 4g
+        dtb 0 soc: g12a   plat: u212   vari: 2g
+        dtb 1 soc: g12a   plat: u212   vari: 4g
+        dtb 2 soc: sm1   plat: ac213   vari: 2g
+        dtb 3 soc: sm1   plat: ac213   vari: 4g
+      Find match dtb: 3
+amlkey_init() enter!
+[EFUSE_MSG]keynum is 4
+vpu: clk_level in dts: 7
+vpu: vpu_power_on
+vpu: set clk: 666667000Hz, readback: 666666667Hz(0x100)
+vpu: vpu_module_init_config
+vpp: vpp_init
+vpp: vpp osd2 matrix rgb2yuv..............
+cvbs: cpuid:0x2b
+Net:   [KM]Error:f[keymanage_dts_get_key_device]L105:eth_exphy_para key name is not exist
+[KM]Error:f[_get_km_ops_by_name]L248:key eth_exphy_para not know device 4
+[KM]Error:f[key_unify_read]L312:key[eth_exphy_para] no cfg in dts
+dwmac.ff3f0000 Waiting for PHY auto negotiation to complete.... done
+The Best Window is index 44
+[KM]Error:f[keymanage_dts_get_key_device]L105:eth_exphy_para key name is not exist
+[KM]Error:f[_get_km_ops_by_name]L248:key eth_exphy_para not know device 4
+[KM]Error:f[key_unify_write]L279:key[eth_exphy_para] no cfg in dts
+libfdt fdt_setprop(): FDT_ERR_NOSPACE
+dwmac.ff3f0000amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+
+CONFIG_AVB2: null 
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+wipe_data=successful
+wipe_cache=successful
+upgrade_step=2
+reboot_mode:::: cold_boot
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+hpd_state=1
+edid preferred_mode is <NULL>[0]
+hdr mode is 1
+dv  mode is ver:0  len: 0
+hdr10+ mode is 0
+[OSD]load fb addr from dts:/meson-fb
+[OSD]load fb addr from dts:/fb
+[OSD]set initrd_high: 0xdf800000
+[OSD]fb_addr for logo: 0xdf800000
+[OSD]load fb addr from dts:/meson-fb
+[OSD]load fb addr from dts:/fb
+[OSD]fb_addr for logo: 0xdf800000
+[OSD]VPP_OFIFO_SIZE:0xfff01fff
+[CANVAS]canvas init
+[CANVAS]addr=0xdf800000 width=3840, height=2160
+[OSD]osd_hw.free_dst_data: 0,3839,0,2159
+[OSD]osd1_update_disp_freescale_enable
+cvbs: outputmode[2160p60hz] is invalid
+vpp: vpp_matrix_update: 2
+set hdmitx VIC = 97
+config HPLL = 5940000 frac_rate = 1
+HPLL: 0x3b3a04f7
+HPLL: 0x1b3a04f7
+HPLLv1: 0xdb3a04f7
+config HPLL done
+j = 10  vid_clk_div = 1
+hdmitx: set enc for VIC: 97
+hdmitx phy setting done
+enc_vpu_bridge_reset[1245]
+rx version is 2.0  div=40
+vpp: Rx hdr_info.hdr_sup_eotf_smpte_st_2084 = 1
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+gpio: pin GPIOAO_3 (gpio 3) value is 1
+channel error
+SARADC channel(2) is 0x3fb.
+saradc - saradc sub-system
+
+Usage:
+saradc saradc open <channel>	- open a SARADC channel
+saradc close	- close the SARADC
+saradc getval	- get the value in current channel
+saradc test	- test the SARADC by channel-7
+saradc get_in_range <min> <max>	- return 0 if current value in the range of current channel
+
+Command: bcb uboot-command 
+Start read misc partition datas!
+BCB hasn't any datas,exit!
+InUsbBurn
+[MSG]sof
+Set Addr 17
+Get DT cfg
+Get DT cfg
+Get DT cfg
+Try connect time out 701, 700, 4065
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+Hit Enter or space or Ctrl+C key to stop autoboot -- :  1  0 
+g12a_u212_v1#
+g12a_u212_v1#
+g12a_u212_v1#fastboot
+g_dnl_register: g_dnl_driver.name = usb_dnl_fastboot
+
+USB RESET
+SPEED ENUM
+sof timeout, reset usb phy tuning
+
+USB RESET
+SPEED ENUM
+
+USB RESET
+SPEED ENUM
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:version-baseband
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:version-bootloader
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:version
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:hw-revision
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:max-download-size
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:serialno
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:product
+DEVICE_PRODUCT: franklin
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:off-mode-charge
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:variant
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:battery-soc-ok
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:battery-voltage
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:partition-type:boot
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:partition-size:boot
+partition is boot
+size:0000000001000000
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:partition-type:system
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:partition-size:system
+partition is system
+size:0000000050000000
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:partition-type:vendor
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:partition-size:vendor
+partition is vendor
+size:0000000046000000
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:partition-type:odm
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:partition-size:odm
+partition is odm
+size:0000000008000000
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:partition-type:data
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:partition-size:data
+partition is data
+size:0000000622600000
+reserve 0x4000 for fde data
+data size :00000006225fc000
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:erase-block-size
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:logical-block-size
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:secure
+lock state: 10001000
+info->version_major = 1
+info->version_minor = 0
+info->lock_state = 1
+info->lock_critical_state = 0
+info->lock_bootloader = 0
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+cb_getvar: all
+getvar_num: 25
+[MSG]all cmd:unlocked
+lock state: 10001000
+info->version_major = 1
+info->version_minor = 0
+info->lock_state = 1
+info->lock_critical_state = 0
+info->lock_bootloader = 0
+Booting kernel..
+pll tsensor avg: 0x1f72, u_efuse: 0x8059
+temp1: 33
+ddr tsensor avg: 0x1f62, u_efuse: 0x1c
+temp2: 34
+device cool done
+CONFIG_SYSTEM_AS_ROOT: systemroot 
+system_mode: 1
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+CONFIG_AVB2: null 
+active_slot: normal
+avb2: 0
+ee_gate_off ...
+avb2: 0
+## Booting Android Image at 0x01080000 ...
+reloc_addr =d43d3690
+copy done
+Kernel command line: androidboot.dynamic_partitions=false androidboot.boot_devices=ffe07000.emmc androidboot.dtbo_idx=0 hdr_policy=1 console=ttyS0,115200 earlycon=aml-uart,0xff803000 loglevel=7 ignore_loglevel
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+active_slot is normal
+load dtb from 0x1000000 ......
+      Amlogic multi-dtb tool
+      Single dtb detected
+find 1 dtbos
+dtbos to be applied: 0
+Apply dtbo 0
+   Uncompressing Kernel Image ... OK
+   kernel loaded at 0x01080000, end = 0x027cc020
+   Loading Ramdisk to d3cb5000, end d3e4b436 ... OK
+   Loading Device Tree to 000000001ffe8000, end 000000001ffffd98 ... OK
+
+Starting kernel ...
+
+uboot time: 201146538 us
+[    0.000000@0]d Booting Linux on physical CPU 0x0
+[    0.000000@0]d Linux version 4.9.337-gf90a00481e81 (root@fe210a916e2c) (Android (12701618, +pgo, +bolt, +lto, +mlgo, based on r536225) clang version 19.0.1 (https://android.googlesource.com/toolchain/llvm-project b3a530ec6537146650e42be89f1089e9a3588460)) #1 SMP PREEMPT Wed Nov 18 05:09:29 UTC 2026
+[    0.000000@0]d Boot CPU: AArch64 Processor [411fd050]
+[    0.000000@0]d earlycon: aml-uart0 at MMIO 0x00000000ff803000 (options '')
+[    0.000000@0]d bootconsole [aml-uart0] enabled
+[    0.000000@0]d debug: ignoring loglevel setting.
+[    0.000000@0]d 	07400000 - 07500000,     1024 KB, ramoops@0x07400000
+[    0.000000@0]d __reserved_mem_alloc_size, start:0x0000000005000000, end:0x0000000005400000, len:4 MiB
+[    0.000000@0]d 	05000000 - 05400000,     4096 KB, linux,secmon
+[    0.000000@0]d __reserved_mem_alloc_size, start:0x00000000df800000, end:0x00000000e0000000, len:8 MiB
+[    0.000000@0]d 	df800000 - e0000000,     8192 KB, linux,meson-fb
+[    0.000000@0]d __reserved_mem_alloc_size, start:0x0000000030000000, end:0x0000000080000000, len:1280 MiB
+[    0.000000@0]d 	78000000 - 80000000,   131072 KB, linux,ion-dev
+[    0.000000@0]d 	ee000000 - f0800000,    40960 KB, linux,di_cma
+[    0.000000@0]d Reserved memory: created DMA memory pool at 0x00000000f0900000, size 0 MiB
+[    0.000000@0]d 	f0900000 - f0900000,        0 KB, linux,ppmgr
+[    0.000000@0]d __reserved_mem_alloc_size, start:0x0000000030000000, end:0x0000000080000000, len:1280 MiB
+[    0.000000@0]d 	64c00000 - 78000000,   315392 KB, linux,codec_mm_cma
+[    0.000000@0]d 	f0900000 - f0900000,        0 KB, linux,codec_mm_reserved
+[    0.000000@0]d 	ea000000 - ee000000,    65536 KB, linux,vdin0_cma
+[    0.000000@0]d 	e6000000 - ea000000,    65536 KB, linux,vdin1_cma
+[    0.000000@0]d 	e4000000 - e6000000,    32768 KB, linux,vm0_cma
+[    0.000000@0]d cma: Reserved 8 MiB at 0x00000000e3800000
+[    0.000000@0]d On node 0 totalpages: 985088
+[    0.000000@0]d   DMA zone: 15392 pages used for memmap
+[    0.000000@0]d   DMA zone: 0 pages reserved
+[    0.000000@0]d   DMA zone: 985088 pages, LIFO batch:31
+[    0.000000@0]d psci: probing for conduit method from DT.
+[    0.000000@0]d psci: PSCIv1.0 detected in firmware.
+[    0.000000@0]d psci: Using standard PSCI v0.2 function IDs
+[    0.000000@0]d psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000@0]d psci: SMC Calling Convention v1.1
+[    0.000000@0]d percpu: Embedded 25 pages/cpu s65048 r8192 d29160 u102400
+[    0.000000@0]d pcpu-alloc: s65048 r8192 d29160 u102400 alloc=25*4096
+[    0.000000@0]d pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000@0]d Detected VIPT I-cache on CPU0
+[    0.000000@0]d Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 969696
+[    0.000000@0]d Kernel command line: init=/init console=ttyS0,115200 no_console_suspend earlyprintk=aml-uart,0xff803000 ramoops.pstore_en=1 ramoops.record_size=0x8000 ramoops.console_size=0x4000 otg_device=0 reboot_mode_android=normal logo=osd0,loaded,0x3d800000 vout=2160p60hz,enable panel_type=lcd_1 lcd_ctrl=0x00000000 hdmitx=0x2f,rgb,8bit hdmimode=2160p60hz frac_rate_policy=1 hdmi_read_edid=1 cvbsmode=576cvbs osd_reverse=0 video_reverse=0 irq_check_en=0 androidboot.selinux=permissive androidboot.firstboot=0 jtag=disable androidboot.hardware=amlogic androidboot.serialno=1234567890 mac=90:0e:b3:22:8b:95 androidboot.mac=90:0e:b3:22:8b:95 ro rootwait skip_initramfs androidboot.dynamic_partitions=false androidboot.boot_devices=ffe07000.emmc androidboot.dtbo_idx=0 hdr_policy=1 console=ttyS0,115200 earlycon=aml-uart,0xff803000 loglevel=7 ignore_loglevel
+[    0.000000@0]d fb: osd0
+[    0.000000@0]d fb: loaded
+[    0.000000@0]d fb: 0x3d800000
+[    0.000000@0]d vout: 2160p60hz
+[    0.000000@0]d vout: enable: 1
+[    0.000000@0]d lcd: panel_type: lcd_1
+[    0.000000@0]d lcd: lcd_ctrl: 0x00000000
+[    0.000000@0]d vpp_axis_reverse: bootargs is 0
+[    0.000000@0]d DI: di_read_canvas_reverse: bootargs is 0.
+[    0.000000@0]d vdin_get_video_reverse: bootargs is 0.
+[    0.000000@0]d phlock_phase_config: bootargs is 0.
+[    0.000000@0]d am_vecm: boot hdr_policy: 1
+[    0.000000@0]d PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000@0]d Dentry cache hash table entries: 524288 (order: 10, 4194304 bytes)
+[    0.000000@0]d Inode-cache hash table entries: 262144 (order: 9, 2097152 bytes)
+[    0.000000@0]d Memory: 3170072K/3940352K available (12542K kernel code, 1778K rwdata, 4860K rodata, 4608K init, 1361K bss, 98536K reserved, 671744K cma-reserved)
+[    0.000000@0]d Virtual kernel memory layout:
+[    0.000000@0]d     modules : 0xffffff8000000000 - 0xffffff8008000000   (   128 MB)
+[    0.000000@0]d     vmalloc : 0xffffff8008000000 - 0xffffffbebfff0000   (   250 GB)
+[    0.000000@0]d       .text : 0xffffff8009080000 - 0xffffff8009cc0000   ( 12544 KB)
+[    0.000000@0]d     .rodata : 0xffffff8009cc0000 - 0xffffff800a190000   (  4928 KB)
+[    0.000000@0]d       .init : 0xffffff800a190000 - 0xffffff800a610000   (  4608 KB)
+[    0.000000@0]d       .data : 0xffffff800a610000 - 0xffffff800a7cc800   (  1778 KB)
+[    0.000000@0]d        .bss : 0xffffff800a7cc800 - 0xffffff800a920dd8   (  1362 KB)
+[    0.000000@0]d     fixed   : 0xffffffbefe7fd000 - 0xffffffbefec00000   (  4108 KB)
+[    0.000000@0]d     PCI I/O : 0xffffffbefee00000 - 0xffffffbeffe00000   (    16 MB)
+[    0.000000@0]d     vmemmap : 0xffffffbf00000000 - 0xffffffc000000000   (     4 GB maximum)
+[    0.000000@0]d               0xffffffbf00004000 - 0xffffffbf03c24000   (    60 MB actual)
+[    0.000000@0]d     memory  : 0xffffffc000100000 - 0xffffffc0f0900000   (  3848 MB)
+[    0.000000@0]d SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000@0]d Preemptible hierarchical RCU implementation.
+[    0.000000@0]d 	Build-time adjustment of leaf fanout to 64.
+[    0.000000@0]d 	RCU restricting CPUs from NR_CPUS=8 to nr_cpu_ids=4.
+[    0.000000@0]d RCU: Adjusting geometry for rcu_fanout_leaf=64, nr_cpu_ids=4
+[    0.000000@0]d NR_IRQS:64 nr_irqs:64 0
+[    0.000000@0]d irq_meson_gpio: 100 to 8 gpio interrupt mux initialized
+[    0.000000@0]d g12a_aoclkc_init: register ao clk ok!
+[    0.000000@0]d Meson chip version = RevC (2B:C - 10:0)
+[    0.000000@0]d meson_g12a_sdemmc_init: register amlogic sdemmc clk
+[    0.000000@0]d meson_g12a_sdemmc_init: register amlogic sdemmc clk
+[    0.000000@0]d meson_g12a_gpu_init: register meson gpu clk
+[    0.000000@0]d meson_g12a_media_init: register meson media clk
+[    0.000000@0]d meson_g12a_misc_init: register amlogic g12a misc clks
+[    0.000000@0]d meson_g12a_misc_init: done.
+[    0.000000@0]d g12a_clkc_init initialization complete
+[    0.000000@0]d faied to get clkin0
+[    0.000000@0]d arm_arch_timer: Architected cp15 timer(s) running at 24.00MHz (phys).
+[    0.000000@0]d clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+[    0.000004@0]d sched_clock: 56 bits at 24MHz, resolution 41ns, wraps every 4398046511097ns
+[    0.008806@0]- Console: colour dummy device 80x25
+[    0.013062@0]- Calibrating delay loop (skipped), value calculated using timer frequency.. 48.00 BogoMIPS (lpj=96000)
+[    0.023623@0]- pid_max: default: 32768 minimum: 301
+[    0.028579@0]- thread_stack_cache_init, vmap:        (ptrval), bitmap:        (ptrval), cache page:1a0
+[    0.037903@0]- thread_stack_cache_init, allocation vm area:        (ptrval), addr:        (ptrval), size:20001000
+[    0.048222@0]- cpu 0, vmap_stack:[ffffffc0f0829c20-ffffffc0f082dc10]
+[    0.054607@0]- cpu 0, irq_stack: [ffffffc0f0820060-ffffffc0f0824050]
+[    0.060991@0]- cpu 1, vmap_stack:[ffffffc0f0842c20-ffffffc0f0846c10]
+[    0.067378@0]- cpu 1, irq_stack: [ffffffc0f0839060-ffffffc0f083d050]
+[    0.073766@0]- cpu 2, vmap_stack:[ffffffc0f085bc20-ffffffc0f085fc10]
+[    0.080155@0]- cpu 2, irq_stack: [ffffffc0f0852060-ffffffc0f0856050]
+[    0.086541@0]- cpu 3, vmap_stack:[ffffffc0f0874c20-ffffffc0f0878c10]
+[    0.092928@0]- cpu 3, irq_stack: [ffffffc0f086b060-ffffffc0f086f050]
+[    0.099378@0]- Security Framework initialized
+[    0.103700@0]- SELinux:  Initializing.
+[    0.107481@0]- SELinux:  Starting in permissive mode
+[    0.112497@0]- Mount-cache hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.119450@0]- Mountpoint-cache hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.127658@0]- ftrace: allocating 39631 entries in 155 pages
+[    0.229860@0]- sched-energy: CPU device node has no sched-energy-costs
+[    0.230757@0]- CPU0: update cpu_capacity 1024
+[    0.247229@0]- ASID allocator initialised with 65536 entries
+[    0.281365@0]- secmon: can't fine clear_range
+[    0.328017@1]d Detected VIPT I-cache on CPU1
+[    0.328068@1]d CPU1: update cpu_capacity 1024
+[    0.328072@1]d CPU1: Booted secondary processor [411fd050]
+[    0.360084@2]d Detected VIPT I-cache on CPU2
+[    0.360121@2]d CPU2: update cpu_capacity 1024
+[    0.360124@2]d CPU2: Booted secondary processor [411fd050]
+[    0.392189@3]d Detected VIPT I-cache on CPU3
+[    0.392221@3]d CPU3: update cpu_capacity 1024
+[    0.392224@3]d CPU3: Booted secondary processor [411fd050]
+[    0.392332@0]- Brought up 4 CPUs
+[    0.432425@0]- SMP: Total of 4 processors activated.
+[    0.437422@0]- CPU features: detected feature: Privileged Access Never
+[    0.443983@0]- CPU features: detected feature: User Access Override
+[    0.450285@0]- CPU features: detected feature: Virtualization Host Extensions
+[    0.457457@0]- CPU features: detected feature: 32-bit EL0 Support
+[    0.463793@0]- CPU: All CPU(s) started at EL2
+[    0.467978@0]d alternatives: patching kernel code
+[    0.474689@1]- addr:        (ptrval) is in kernel, size fix 4096->10, data:mode=0755
+[    0.480675@0]- devtmpfs: initialized
+[    0.506728@0]- clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.511184@0]- futex hash table entries: 1024 (order: 4, 65536 bytes)
+[    0.517748@0]- pinctrl core: initialized pinctrl subsystem
+[    0.524311@0]- NET: Registered protocol family 16
+[    0.529062@0]- schedtune: init normalization constants...
+[    0.533286@0]- schedtune: no energy model data
+[    0.537733@0]- schedtune: disabled!
+[    0.561815@0]- cpuidle: using governor menu
+[    0.561970@0]- register canvas platform driver
+[    0.564853@0]- register rdma platform driver
+[    0.570391@0]- hw-breakpoint: found 6 breakpoint and 2 watchpoint registers.
+[    0.576709@0]- DMA: preallocated 256 KiB pool for atomic allocations
+[    0.582829@0]- clkmsr: clkmsr: driver init
+[    0.586711@0]- codec_mm_module_init
+[    0.590231@0]- media_configs_system_init
+[    0.594484@0]- aml_watch_point_probe, in, wp:2
+[    0.599104@0]- pstore: using zlib compression
+[    0.603722@0]- console [pstore-1] enabled
+[    0.607006@0]- pstore: Registered ramoops as persistent store backend
+[    0.613478@0]- ramoops: attached 0x100000@0x7400000, ecc: 0/0
+[    0.621930@0]- meson_mhu: mhu ffffffc0de562410 to scp done 0x1
+[    0.625367@0]- aml_iomap: amlogic iomap probe done
+[    0.630646@0]- vpu: driver version: v20200616(10-sm1)
+[    0.635018@0]- vpu: load vpu_clk: 666666667Hz(7)
+[    0.639879@0]- vpu: error: vpu_clktree_init: vpu_clk
+[    0.644636@0]- vpu: clktree_init
+[    0.647918@0]- vpu: vpu_probe OK
+[    0.655982@0]- clkmsr: msr_clk_reg0=        (ptrval),msr_clk_reg2=        (ptrval)
+[    0.658712@0]- clkmsr: msr_ring_reg0=        (ptrval)
+[    0.663806@0]- clkmsr: failed to create debugfs directory
+[    0.673149@0]- audio_clocks: audio_clocks_probe done
+[    0.679933@0]- aml_vdac_config_probe: cpu_id:6, name:meson-sm1-vdac
+[    0.680823@0]- aml_vdac_probe: ok
+[    0.684141@0]- canvas_probe reg=        (ptrval),size=2000
+[    0.689446@0]- canvas maped reg_base =        (ptrval)
+[    0.697038@0]- rdma_probe,cpu_type:0, ver:0, len:8,rdma_table_size:65536
+[    0.701607@0]- rdma_register, rdma_table_addr         (ptrval) rdma_table_addr_phy e3840000 reg_buf         (ptrval)
+[    0.711920@0]- rdma_register success, handle 1 table_size 65536
+[    0.717868@0]- set_rdma_handle video rdma handle = 1.
+[    0.722972@0]- classs created ok
+[    0.726170@0]- classs file created ok
+[    0.731514@0]- aml_snd_reg_map[0], reg:ff661000, size:400
+[    0.735302@0]- aml_snd_reg_map[1], reg:ff660000, size:1000
+[    0.740802@0]- aml_snd_reg_map[2], reg:ff661400, size:400
+[    0.746231@0]- aml_snd_reg_map[3], reg:ff662000, size:1000
+[    0.751736@0]- aml_snd_reg_map[4], reg:ffd01000, size:1000
+[    0.757247@0]- aml_snd_reg_map[5], reg:ff661800, size:400
+[    0.762671@0]- aml_snd_reg_map[6], reg:ff663800, size:30
+[    0.768009@0]- aml_snd_reg_map[7], reg:ff663c00, size:20
+[    0.773347@0]- aml_snd_reg_map[8], reg:ff663e00, size:10
+[    0.778668@0]- amlogic auge_snd_iomap probe done
+[    0.786323@0]- cvbs_out: cvbsout_probe, cpu_id:6,name:meson-sm1-cvbsout
+[    0.790163@0]- cvbs_out: clk path:0x0
+[    0.793628@0]- cvbs_out: find performance_pal config
+[    0.798651@0]- cvbs_out: register cvbs module server ok
+[    0.803875@0]- cvbs_out: register cvbs module vout2 server ok
+[    0.809646@0]- cvbs_out: chrdev devno 264241152 for disp
+[    0.815212@0]- cvbs_out: create cdev cvbs
+[    0.819019@0]- cvbs_out: cvbsout_probe OK
+[    0.823893@0]- codec_mm codec_mm: assigned reserved memory node linux,codec_mm_cma
+[    0.830787@0]- codec_mm codec_mm: assigned reserved memory node linux,codec_mm_cma
+[    0.838267@0]- codec_mm_probe ok
+[    0.845543@0]- earc_platform_probe
+[    0.845999@0]- EARC ff660000.audiobus:earc: Check whether support eARC TX
+[    0.851763@0]- EARC ff660000.audiobus:earc: Check whether support eARC TX
+[    0.858579@0]- EARC ff660000.audiobus:earc: Check whether support eARC TX
+[    0.865387@0]- EARC ff660000.audiobus:earc: Check whether support eARC TX
+[    0.872218@0]- EARC ff660000.audiobus:earc: platform get irq earc_rx failed
+[    1.142148@0]- SCSI subsystem initialized
+[    1.142474@0]- usbcore: registered new interface driver usbfs
+[    1.146403@0]- usbcore: registered new interface driver hub
+[    1.151967@0]- usbcore: registered new device driver usb
+[    1.157441@0]- Linux video capture interface: v2.00
+[    1.162257@0]- pps_core: LinuxPPS API ver. 1 registered
+[    1.167402@0]- pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    1.176881@0]- PTP clock support registered
+[    1.181706@0]- secmon: reserve_mem_size:0x300000
+[    1.185778@0]- secmon secmon: assigned reserved memory node linux,secmon
+[    1.192773@0]- secmon: get page:        (ptrval), 5000
+[    1.197600@0]- secmon: share in base: 0xffffffc0050fe000, share out base: 0xffffffc0050ff000
+[    1.206067@0]- secmon: phy_in_base: 0x50fe000, phy_out_base: 0x50ff000
+[    1.214945@0]- fb: osd_init_module
+[    1.216563@0]- fb: viu vsync irq: 44
+[    1.219656@0]- fb: viu2 vsync irq: 52
+[    1.223300@0]- fb: rdma irq: 51
+[    1.226803@0]- fb: osd_rdma_init: rdma_table p=0xe3850000,op=0xe3850000 , v=0x        (ptrval)
+[    1.235175@0]- rdma_register, rdma_table_addr         (ptrval) rdma_table_addr_phy e3851000 reg_buf         (ptrval)
+[    1.245710@0]- rdma_register success, handle 2 table_size 4096
+[    1.251623@0]- fb: osd_rdma_init:osd rdma handle = 2.
+[    1.256791@0]- fb: mem_size: 0x800000
+[    1.260299@0]- fb: mem_size: 0x1980000
+[    1.264077@0]- fb: mem_size: 0x100000
+[    1.267758@0]- fb: mem_size: 0x100000
+[    1.271423@0]- fb: mem_size: 0x800000
+[    1.275158@0]- meson-fb fb: assigned reserved memory node linux,meson-fb
+[    1.281863@0]- fb: reserved memory base:0x00000000df800000, size:800000
+[    1.288755@0]- fb: init fbdev bpp is:32
+[    1.293978@0]- fb: set osd0 reverse as NONE
+[    1.298094@0]- fb: osd probe OK
+[    1.300667@0]- hdmitx: system: Ver: 20201030
+[    1.304124@0]- hdmitx: system: hpd irq = 37, viu1_vsync = -6
+[    1.310434@0]- hdmitx: hw: alread display in uboot 0x61
+[    1.314992@0]- hdmitx: hw: avmute set to 1
+[    1.447405@0]d hdmitx: edid: EDID Parser:
+[    1.447455@0]d hdmitx: edid: find IEEEOUT
+[    1.449781@0]d hdmitx: edid: check sum valid
+[    1.454065@0]d hdmitx: edid: check sum valid
+[    1.458386@0]- hdmitx: edid: check sum valid
+[    1.462653@0]- hdmitx: edid: check sum valid
+[    1.466954@0]- hdmitx: edid: blk0 raw data
+[    1.471088@0]- hdmitx: edid: 
+[    1.471088@0]- 00ffffffffffff0021631224000000000e22010380351d782e4b25ad523fab27
+[    1.471088@0]- 115054a54b009500b3000101010101010101010101016a5e00a0a0a029503020
+[    1.471088@0]- 35000f282100001e000000fc00583431510a2020202020202020000000fd0030
+[    1.471088@0]- 901ef23c000a202020202020000000ff003030303030303030303030303001b4
+[    1.471088@0]- 
+[    1.471088@0]- 
+[    1.506940@0]- hdmitx: edid: blk1 raw data
+[    1.511072@0]- hdmitx: edid: 
+[    1.511072@0]- 020334f14990040301123f611f13230907078301000067030c002000387867d8
+[    1.511072@0]- 5dc401788003e6060701625000e305e301e2007f6fc200a0a0a0555030203500
+[    1.511072@0]- 0f282100001e17e900eea0a02950304045000f282100001e0000000000000000
+[    1.511072@0]- 000000000000000000000000000000000000000000000000000000000000005b
+[    1.511072@0]- 
+[    1.511072@0]- 
+[    1.547663@0]- hdmitx: system: fmt_attr rgb,8bit
+[    1.552073@1]- hdmitx: system: can't request viu1_vsync irq
+[    1.552435@0]- lcd: driver version: 20191025(8-sm1)
+[    1.552571@0]- lcd: detect mode: tablet, fr_auto_policy: 0, key_valid: 0
+[    1.552712@0]- lcd: error: lcd_clktree_probe_g12a: clk dsi_meas
+[    1.552844@0]- lcd: lcd_clktree_probe
+[    1.552849@0]- lcd: status: 0, init_flag: 0
+[    1.552859@0]- lcd: lcd_get_config from dts
+[    1.552872@0]- lcd: no range_setting
+[    1.552937@0]- lcd: P070ACB_FT, mipi, 8bit, 600x1024
+[    1.552949@0]- lcd: pixel_clk = 49.434MHz, bit_rate = 395.472MHz
+[    1.553328@0]- fb: current vmode=invalid, cmd: 0x20000
+[    1.553333@0]- lcd: lcd_probe ok
+[    1.555021@0]- hdmitx: hdmitx_set_current_vmode[5153]
+[    1.555026@0]- hdmitx: system: recalc before 2160p60hz 60 1, frac 0
+[    1.555032@0]- hdmitx: system: recalc after 2160p60hz 2997 50, frac 1
+[    1.555034@0]- hdmitx: alread display in uboot
+[    1.555038@0]- hdmitx: system: update rx hdr info 7
+[    1.555041@0]- vout: init mode 2160p60hz set ok
+[    1.555046@0]- fb: current vmode=2160p60hz, cmd: 0x60000
+[    1.555051@0]- vout: aml_vout_probe OK
+[    1.555929@0]- chip type:0x2b
+[    1.555987@0]- can't find sec_base, set bytes_per_cycle to 16
+[    1.556543@0]- can't get dts memory
+[    1.556550@0]- NO valid ramdump args:0 0
+[    1.556572@0]- ramdump_probe, set sticky to 8000
+[    1.557221@0]- Advanced Linux Sound Architecture Driver Initialized.
+[    1.557815@0]- Bluetooth: Core ver 2.22
+[    1.557850@0]- NET: Registered protocol family 31
+[    1.557854@0]- Bluetooth: HCI device and connection manager initialized
+[    1.557865@0]- Bluetooth: HCI socket layer initialized
+[    1.557874@0]- Bluetooth: L2CAP socket layer initialized
+[    1.557884@0]- Bluetooth: SCO socket layer initialized
+[    1.562118@0]- clocksource: Switched to clocksource arch_sys_counter
+[    1.643874@2]- VFS: Disk quotas dquot_6.6.0
+[    1.643983@2]- VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    1.660716@3]- dtv_dmd:[amldtvdemod..]aml_dtvdemod_init.
+[    1.662181@3]- NET: Registered protocol family 2
+[    1.662378@3]- IP idents hash table entries: 65536 (order: 7, 524288 bytes)
+[    1.682604@3]- TCP established hash table entries: 32768 (order: 6, 262144 bytes)
+[    1.682800@3]- TCP bind hash table entries: 32768 (order: 7, 524288 bytes)
+[    1.683485@3]- TCP: Hash tables configured (established 32768 bind 32768)
+[    1.683623@3]- UDP hash table entries: 2048 (order: 4, 65536 bytes)
+[    1.683678@3]- UDP-Lite hash table entries: 2048 (order: 4, 65536 bytes)
+[    1.684031@3]- NET: Registered protocol family 1
+[    1.684076@3]- PCI: CLS 0 bytes, default 64
+[    1.692160@3]- Freeing initrd memory: 1624K
+[    1.694563@3]- meson-mmc: mmc driver version: 3.02, 2017-05-15: New Emmc Host Controller
+[    1.695285@3]d ------------[ cut here ]------------
+[    1.695315@3]d WARNING: CPU: 3 PID: 1 at drivers/amlogic/mmc/aml_sd_emmc.c:1359 aml_emmc_clktree_init+0x31c/0x334
+[    1.695324@3]d Modules linked in:
+[    1.695326@3]d 
+[    1.695336@3]d CPU: 3 PID: 1 Comm: swapper/0 Not tainted 4.9.337 #1
+[    1.695339@3]d Hardware name: Amlogic (DT)
+[    1.695343@3]d task:         (ptrval) task.stack:         (ptrval)
+[    1.695349@3]d PC is at aml_emmc_clktree_init+0x31c/0x334
+[    1.695353@3]d LR is at aml_emmc_clktree_init+0x200/0x334
+[    1.695359@3]d R20 : ffffff8020003a78, PFN:  192
+[    1.695363@3]d R22 : ffffff800a6a0a20, PFN: 26a0
+[    1.695366@3]d R23 : ffffff800a8a0000, PFN: 28a0
+[    1.695368@3]d R25 : ffffff800a7d0000, PFN: 27d0
+[    1.695371@3]d R29 : ffffff8020003ad0, PFN:  192
+[    1.695374@3]d pc : [<ffffff80099af250>] lr : [<ffffff80099af134>] pstate: 20c00149
+[    1.695377@3]d sp : ffffff8020003a60
+[    1.695383@3]d x29: ffffff8020003ad0 x28: ffffff800a257968 
+[    1.695389@3]d x27: 00000000024080c0 x26: 0000000000000000 
+[    1.695394@3]d x25: ffffff800a7d0000 x24: 0000000000000000 
+[    1.695400@3]d x23: ffffff800a8a0000 x22: ffffff800a6a0a20 
+[    1.695406@3]d x21: ffffffc0de1078a0 x20: ffffff8020003a78 
+[    1.695411@3]d x19: ffffffc0de107800 x18: ffffffc0002300c0 
+[    1.695416@3]d x17: 00000000000fc800 x16: 0000000000000000 
+[    1.695422@3]d x15: 0000000000000000 x14: 0000000000000000 
+[    1.695427@3]d x13: 0000000000

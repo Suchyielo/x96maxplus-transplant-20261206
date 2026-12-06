@@ -1,0 +1,8 @@
+[14:15:56.186] ROUND driver-round2: OPEN COM5 115200 8N1 no-flow DTR/RTS off; raw=D:\caogao\serial-20261129-fastboot-driver.log; duration=260s
+[14:15:56.201] READY: waiting for power-on. CR on 'Hit Enter'; then exactly one 'fastboot' at prompt.
+[14:16:17.698] SENT CR on 'Hit Enter' (autoboot window)
+[14:16:17.877] SENT extra CR
+[14:16:18.068] SENT extra CR
+[14:16:18.458] PROMPT DETECTED: g12a_u212_v1#
+[14:16:18.616] SENT U-BOOT COMMAND: fastboot (only command this round)
+[14:20:16.160] CLOSE round driver-round2: 44144 bytes captured, fastbootSent=True, phase=fastboot

@@ -1,0 +1,66 @@
+A. scripts
+  PASS cfgload md5 55eac14fb9284fa201f570247b5dc5ef
+  PASS cfgload uImage magic/type 
+  PASS cfgload header crc 
+  PASS cfgload data crc 
+  PASS cfgload amlogic prefix 
+  PASS cfgload banner 
+  PASS uxcfg2 md5 8934170de2d480d456de77dc0ad118e1
+  PASS uxcfg2 uImage magic/type 
+  PASS uxcfg2 header crc 
+  PASS uxcfg2 data crc 
+  PASS uxcfg2 amlogic prefix 
+  PASS uxcfg2 banner 
+B. dtb
+  PASS uxdtb md5 b3d56cc0c9603ee3d9dcde5f1e5dc7cc
+  PASS uxdtb FDT magic 
+C. boot image header
+  PASS magic 
+  PASS field kernel_addr == build reference 0x1080000 vs 0x1080000
+  PASS field ramdisk_addr == build reference 0xfff88000 vs 0xfff88000
+  PASS field second_addr == build reference 0x0 vs 0x0
+  PASS field tags_addr == build reference 0xfef88100 vs 0xfef88100
+  PASS field page_size == build reference 0x800 vs 0x800
+  PASS field header_version == build reference 0x0 vs 0x0
+  PASS field os_version == build reference 0x0 vs 0x0
+  PASS field kernel_size == build reference 0x5cd18 vs 0x5cd18
+  PASS field second_size == build reference 0x0 vs 0x0
+  PASS kernel_addr proven 
+  PASS image size <= device-proven ceiling 54908928 (E0060/F0051: bootm move malloc) 54908928
+  PASS ramdisk_size == payload size 54525952 vs 54525952
+D. kernel segment
+  PASS payload size == shim + FD 8388800
+  PASS shim FD_BASE slot 
+  PASS shim image_size 
+  PASS ARM64 magic 
+  PASS _FVH in FD 
+  PASS DarwinBoot NOT in FD 
+E. ramdisk segment / FAT payload (pyfatfs, independent)
+  PASS ramdisk segment == payload.img 
+  PASS pyfatfs /EFI/UniXNU/unixnu.toml sha256 5fc68885c4cb2a61
+  PASS pyfatfs /EFI/UniXNU/Payloads/DarwinBoot.efi sha256 d8475353cc506a0a
+  PASS pyfatfs /EFI/UniXNU/Payloads/kernel.macho sha256 3f1a634511cb74b2
+  PASS pyfatfs /EFI/UniXNU/Payloads/kernel.macho.adt sha256 82eb7743ef38e91e
+  PASS pyfatfs /EFI/UniXNU/Payloads/kernel.macho.trustcache sha256 7416ca4f83771466
+  PASS pyfatfs /EFI/UniXNU/Payloads/data.img sha256 34f6360c518eab4d
+  PASS toml has [[driver]] DarwinBoot 
+  PASS toml xnu entry 
+  PASS toml xnu entry: no dtb (DarwinBoot contract) + initrd = Payloads/data.img (WP12) 
+F. DarwinBoot contract transcriptions
+  PASS kernel Mach-O header (arm64, EXECUTE/FILESET) 
+  PASS kernel load commands walk 15 segments
+  PASS kernel entry in exec segment 
+  PASS kernel span fits window span 67371008
+  PASS ADT walks to exact EOF 13000 == 13000
+  PASS ADT memory-map has TrustCache slot (16 zero bytes) 
+  PASS ADT memory-map has RAMDisk slot (16 zero bytes, WP12) and no PackedRAMDisk 
+  PASS ADT memory-map has no GpuAddon/RootPolicies slot 
+  PASS trustcache container passes ValidTrustCaches shape count=2
+  PASS DarwinBoot.efi is AArch64 EFI boot driver 
+  PASS DarwinBoot.efi carries the EL2->EL1 eret handoff (E0042 patch) 
+  PASS DarwinBoot.efi carries the EL1 vector-stub instrumentation (E0044) 
+  PASS DarwinBoot.efi carries the neutral HCR_EL2 write (E0046/F0037) 
+  PASS layer-1 geometry gate: image end below secmon 0x5000000 with >=1MiB margin (E0041) end 0x44dd800
+  PASS total image size == header+kernel+ramdisk pages 54908928 vs 54908928
+
+58 passed, 0 failed

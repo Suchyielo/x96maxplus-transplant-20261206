@@ -1,0 +1,781 @@
+SM1:BL:511f6b:81ca2f;FEAT:A0F83180:20282000;POC:F;RCY:0;EMMC:0;READ:0;0.0;CHK:0;
+bl2_stage_init 0x01
+bl2_stage_init 0x81
+hw id: 0x0001 - pwm id 0x00
+bl2_stage_init 0xc0
+bl2_stage_init 0x02
+
+L0:00000000
+L1:00000703
+L2:00008067
+L3:15000020
+S1:00000000
+B2:20282000
+B1:a0f83180
+
+TE: 152488
+
+BL2 Built : 15:21:48, Aug 28 2019. g12a g1bf2b53 - luan.yuan@droid15-sz
+
+Board ID = 1
+Set cpu clk to 24M
+Set clk81 to 24M
+Use GP1_pll as DSU clk.
+DSU clk: 1200 Mhz
+CPU clk: 1200 MHz
+Set clk81 to 166.6M
+eMMC boot @ 0
+sw8 s
+DDR driver_vesion: LPDDR4_PHY_V_0_1_18 build time: Aug 28 2019 15:21:45
+board id: 1
+Load FIP HDR from eMMC, src: 0x00010200, des: 0xfffd0000, size: 0x00004000, part: 0
+fw parse done
+Load ddrfw from eMMC, src: 0x00060200, des: 0xfffd0000, size: 0x0000c000, part: 0
+Load ddrfw from eMMC, src: 0x00038200, des: 0xfffd0000, size: 0x00004000, part: 0
+PIEI prepare done
+fastboot data load
+00000000
+emmc switch 1 ok
+ddr saved addr:00016000
+Load ddr parameter from eMMC, src: 0x02c00000, des: 0xfffd0000, size: 0x00001000, part: 0
+00000000
+emmc switch 0 ok
+fastboot data verify
+verify result: 265
+Cfg max: 5, cur: 1. Board id: 255. Force loop cfg
+DDR4 probe
+ddr clk to 912MHz
+Load ddrfw from eMMC, src: 0x00014200, des: 0xfffd0000, size: 0x0000c000, part: 0
+
+dmc_version 0001
+Check phy result
+INFO : End of initialization
+INFO : End of read enable training
+INFO : End of fine write leveling
+INFO : ERROR : Training has failed!
+1D training failed
+Cfg max: 5, cur: 2. Board id: 255. Force loop cfg
+DDR3 probe
+ddr clk to 792MHz
+Load ddrfw from eMMC, src: 0x0002c200, des: 0xfffd0000, size: 0x0000c000, part: 0
+
+dmc_version 0001
+Check phy result
+INFO : End of initialization
+INFO : End of read enable training
+INFO : End of fine write leveling
+INFO : End of read dq deskew training
+INFO : End of MPR read delay center optimization
+INFO : End of Write leveling coarse delay
+INFO : End of write delay center optimization
+INFO : End of read delay center optimization
+INFO : End of max read latency training
+INFO : Training has run successfully!
+1D training succeed
+aml_ddr_fw_vesion: LPDDR4_PHY_V_0_1_18 build time: Aug 28 2019 13:53:31
+auto size-- 65535DDR cs0 size: 4096MB
+DDR cs1 size: 0MB
+DMC_DDR_CTRL: 0000002dDDR size: 3928MB
+cs0 DataBus test pass
+cs0 AddrBus test pass
+
+100bdlr_step_size ps== 407
+result report
+boot times 0Enable ddr reg access
+00000000
+emmc switch 3 ok
+Authentication key not yet programmed
+get rpmb counter error 0x00000007
+00000000
+emmc switch 0 ok
+Load FIP HDR from eMMC, src: 0x00010200, des: 0x01700000, size: 0x00004000, part: 0
+Load BL3X from eMMC, src: 0x00078200, des: 0x01768000, size: 0x000c8000, part: 0
+bl2z: ptr: 05129330, size: 00001e40
+0.0;M3 CHK:0;cm4_sp_mode 0
+MVN_1=0x00000000
+MVN_2=0x00000000
+[Image: g12a_v1.1.3390-6ac5299 2019-09-26 14:09:46 luan.yuan@droid15-sz]
+OPS=0x10
+ring efuse init
+2b 0c 10 00 01 21 06 00 00 08 35 38 57 4b 52 50 
+[0.017319 Inits done]
+secure task start!
+high task start!
+low task start!
+run into bl31
+NOTICE:  BL31: v1.3(release):4fc40b1
+NOTICE:  BL31: Built : 15:57:33, May 22 2019
+NOTICE:  BL31: G12A normal boot!
+NOTICE:  BL31: BL33 decompress pass
+ERROR:   Error initializing runtime service opteed_fast
+
+
+U-Boot 2015.01 (Aug 17 2020 - 19:26:30)
+
+DRAM:  3.8 GiB
+Relocation Offset is: d6e5e000
+spi_post_bind(spifc): req_seq = 0
+register usb cfg[0][1] = 00000000d7f3ec88
+NAND:  get_sys_clk_rate_mtd() 290, clock setting 200!
+NAND device id: 0 ff ff ff ff ff 
+No NAND device found!!!
+nand init failed: -6
+get_sys_clk_rate_mtd() 290, clock setting 200!
+NAND device id: 0 ff ff ff ff ff 
+No NAND device found!!!
+nand init failed: -6
+MMC:   aml_priv->desc_buf = 0x00000000d3e4ea70
+aml_priv->desc_buf = 0x00000000d3e50db0
+SDIO Port B: 0, SDIO Port C: 1
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 400000
+emmc/sd response timeout, cmd8, status=0x1ff2800
+emmc/sd response timeout, cmd55, status=0x1ff2800
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 40000000
+aml_sd_retry_refix[983]:delay = 0x0,gadjust =0x162000
+[mmc_startup] mmc refix success
+init_part() 297: PART_TYPE_AML
+[mmc_init] mmc init success
+      Amlogic multi-dtb tool
+      GZIP format, decompress...
+      Multi dtb detected
+      Multi dtb tool version: v2 .
+      Support 4 dtbs.
+        aml_dt soc: sm1 platform: ac213 variant: 4g
+        dtb 0 soc: g12a   plat: u212   vari: 2g
+        dtb 1 soc: g12a   plat: u212   vari: 4g
+        dtb 2 soc: sm1   plat: ac213   vari: 2g
+        dtb 3 soc: sm1   plat: ac213   vari: 4g
+      Find match dtb: 3
+start dts,buffer=00000000d3e53620,dt_addr=00000000d3e53620
+get_partition_from_dts() 91: ret 0
+      Amlogic multi-dtb tool
+      Single dtb detected
+get_partition_from_dts: not find /partitions node FDT_ERR_NOTFOUND.
+get_ptbl_from_dtb()-272: get partition table from dts faild
+mmc_device_init()-1254: get partition table from dtb failed
+init_part() 297: PART_TYPE_AML
+eMMC/TSD partition table have been checked OK!
+crc32_s:0x1577dad == storage crc_pattern:0x1577dad!!!
+crc32_s:0xee152b83 == storage crc_pattern:0xee152b83!!!
+crc32_s:0x79f50f07 == storage crc_pattern:0x79f50f07!!!
+mmc env offset: 0x4d400000 
+In:    serial
+Out:   serial
+Err:   serial
+reboot_mode=cold_boot
+[store]To run cmd[emmc dtb_read 0x1000000 0x40000]
+_verify_dtb_checksum()-3477: calc 23b4a1bc, store 23b4a1bc
+_verify_dtb_checksum()-3477: calc 23b4a1bc, store 23b4a1bc
+dtb_read()-3694: total valid 2
+update_old_dtb()-3675: do nothing
+      Amlogic multi-dtb tool
+      GZIP format, decompress...
+      Multi dtb detected
+      Multi dtb tool version: v2 .
+      Support 4 dtbs.
+        aml_dt soc: sm1 platform: ac213 variant: 4g
+        dtb 0 soc: g12a   plat: u212   vari: 2g
+        dtb 1 soc: g12a   plat: u212   vari: 4g
+        dtb 2 soc: sm1   plat: ac213   vari: 2g
+        dtb 3 soc: sm1   plat: ac213   vari: 4g
+      Find match dtb: 3
+amlkey_init() enter!
+[EFUSE_MSG]keynum is 4
+vpu: clk_level in dts: 7
+vpu: vpu_power_on
+vpu: set clk: 666667000Hz, readback: 666666667Hz(0x100)
+vpu: vpu_module_init_config
+vpp: vpp_init
+vpp: vpp osd2 matrix rgb2yuv..............
+cvbs: cpuid:0x2b
+Net:   [KM]Error:f[keymanage_dts_get_key_device]L105:eth_exphy_para key name is not exist
+[KM]Error:f[_get_km_ops_by_name]L248:key eth_exphy_para not know device 4
+[KM]Error:f[key_unify_read]L312:key[eth_exphy_para] no cfg in dts
+dwmac.ff3f0000 Waiting for PHY auto negotiation to complete.... done
+The Best Window is index 44
+[KM]Error:f[keymanage_dts_get_key_device]L105:eth_exphy_para key name is not exist
+[KM]Error:f[_get_km_ops_by_name]L248:key eth_exphy_para not know device 4
+[KM]Error:f[key_unify_write]L279:key[eth_exphy_para] no cfg in dts
+libfdt fdt_setprop(): FDT_ERR_NOSPACE
+dwmac.ff3f0000amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+
+CONFIG_AVB2: null 
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+wipe_data=successful
+wipe_cache=successful
+upgrade_step=2
+reboot_mode:::: cold_boot
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+hpd_state=1
+edid preferred_mode is <NULL>[0]
+hdr mode is 1
+dv  mode is ver:0  len: 0
+hdr10+ mode is 0
+[OSD]load fb addr from dts:/meson-fb
+[OSD]load fb addr from dts:/fb
+[OSD]set initrd_high: 0xdf800000
+[OSD]fb_addr for logo: 0xdf800000
+[OSD]load fb addr from dts:/meson-fb
+[OSD]load fb addr from dts:/fb
+[OSD]fb_addr for logo: 0xdf800000
+[OSD]VPP_OFIFO_SIZE:0xfff01fff
+[CANVAS]canvas init
+[CANVAS]addr=0xdf800000 width=3840, height=2160
+[OSD]osd_hw.free_dst_data: 0,3839,0,2159
+[OSD]osd1_update_disp_freescale_enable
+cvbs: outputmode[2160p60hz] is invalid
+vpp: vpp_matrix_update: 2
+set hdmitx VIC = 97
+config HPLL = 5940000 frac_rate = 1
+HPLL: 0x3b3a04f7
+HPLL: 0x1b3a04f7
+HPLLv1: 0xdb3a04f7
+config HPLL done
+j = 10  vid_clk_div = 1
+hdmitx: set enc for VIC: 97
+hdmitx phy setting done
+enc_vpu_bridge_reset[1245]
+rx version is 2.0  div=40
+vpp: Rx hdr_info.hdr_sup_eotf_smpte_st_2084 = 1
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+gpio: pin GPIOAO_3 (gpio 3) value is 1
+SARADC channel(2) is 0x1.
+saradc - saradc sub-system
+
+Usage:
+saradc saradc open <channel>	- open a SARADC channel
+saradc close	- close the SARADC
+saradc getval	- get the value in current channel
+saradc test	- test the SARADC by channel-7
+saradc get_in_range <min> <max>	- return 0 if current value in the range of current channel
+
+Command: bcb uboot-command 
+Start read misc partition datas!
+BCB hasn't any datas,exit!
+InUsbBurn
+[MSG]sof
+Set Addr 6
+Get DT cfg
+Get DT cfg
+Get DT cfg
+Try connect time out 701, 700, 4078
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+Hit Enter or space or Ctrl+C key to stop autoboot -- :  1  0 
+card in
+co-phase 0x2, tx-dly 0, clock 400000
+co-phase 0x2, tx-dly 0, clock 400000
+co-phase 0x2, tx-dly 0, clock 400000
+co-phase 0x2, tx-dly 0, clock 400000
+co-phase 0x2, tx-dly 0, clock 40000000
+aml_sd_retry_refix[983]:delay = 0x0,gadjust =0x172000
+[mmc_startup] mmc refix success
+init_part() 274: PART_TYPE_EFI
+[mmc_init] mmc init success
+Device: SDIO Port B
+Manufacturer ID: 6f
+OEM: 303
+Name: SDABC 
+Tran Speed: 50000000
+Rd Block Len: 512
+SD version 3.0
+High Capacity: Yes
+Capacity: 29.1 GiB
+mmc clock: 40000000
+Bus Width: 4-bit
+reading cfgload
+286 bytes read in 2 ms (139.6 KiB/s)
+## Executing script at 01080000
+=== UX SD STAGE1 (devnr=0 partnr=1) ===
+reading uxcfg2
+351 bytes read in 2 ms (170.9 KiB/s)
+ux stage2 loaded
+## Executing script at 04000000
+=== UX STAGE2 ===
+reading uxdtb.img
+94504 bytes read in 7 ms (12.9 MiB/s)
+ux dtb ok
+reading uxboot.img
+57006080 bytes read in 3095 ms (17.6 MiB/s)
+ux image ok
+avb2: 0
+ee_gate_off ...
+avb2: 0
+## Booting Android Image at 0x01080000 ...
+reloc_addr =d43d3690
+copy done
+No androidboot.dtbo_idx configuredStart read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+active_slot is normal
+load dtb from 0x1000000 ......
+      Amlogic multi-dtb tool
+      Single dtb detected
+find 1 dtbos
+No androidboot.dtbo_idx configured
+And no dtbos will be applied
+   Uncompressing Kernel Image ... OK
+   kernel loaded at 0x01080000, end = 0x018800c0
+   Loading Ramdisk to d084b000, end d3e4b000 ... OK
+   Loading Device Tree to 000000001ffe5000, end 000000001ffff2dd ... OK
+
+Starting kernel ...
+
+uboot time: 10146695 us
+
+Project Silicium for Amlogic X96max+
+Firmware Version 4.0 Build at 06:49:24 on Nov 30 2026
+
+MMU InMMU: 25 regions
+MMU: map valid
+MMU: HOBs built, enabling
+MMU: enabled
+SEC: memory HOBs done
+SEC: platform HOBs done (Success)
+SEC: HOB list ok, 59 entries
+SEC: constructor debug
+SEC: constructor guided-section
+SEC: constructor mmu
+SEC: constructor lzma
+SEC: constructors done
+SEC: HOB list ok, 63 entries
+SEC: FV decompressed (Success)
+SEC: loading DXE core
+Loading DxeCore at 0x006FCE5000 EntryPoint=0x006FCE6A90
+HOBLIST address in DXE = 0x6FB1F018
+Memory Allocation 0x00000007 0x7300000 - 0x73FFFFF
+Memory Allocation 0x00000007 0x7500000 - 0x1FFE4FFF
+Memory Allocation 0x00000007 0x1FFFE000 - 0x3D7FFFFF
+Memory Allocation 0x00000007 0x3E000000 - 0x3FFFFFFF
+Memory Allocation 0x00000004 0x40000000 - 0x407FFFFF
+Memory Allocation 0x00000004 0x40800000 - 0x4080FFFF
+Memory Allocation 0x00000004 0x40810000 - 0x4084FFFF
+Memory Allocation 0x00000007 0x40850000 - 0x5FFFFFFF
+Memory Allocation 0x00000007 0x60000000 - 0x6FFFFFFF
+Memory Allocation 0x00000007 0x70000000 - 0x7F7FFFFF
+Memory Allocation 0x00000007 0x80000000 - 0xD084AFFF
+Memory Allocation 0x00000007 0xD3E4B000 - 0xD7FFFFFF
+Memory Allocation 0x00000004 0x6FFFF000 - 0x6FFFFFFF
+Memory Allocation 0x00000004 0x6FFFE000 - 0x6FFFEFFF
+Memory Allocation 0x00000004 0x6FFFD000 - 0x6FFFDFFF
+Memory Allocation 0x00000004 0x6FFFC000 - 0x6FFFCFFF
+Memory Allocation 0x00000004 0x6FFFB000 - 0x6FFFBFFF
+Memory Allocation 0x00000004 0x6FFFA000 - 0x6FFFAFFF
+Memory Allocation 0x00000004 0x6FFF9000 - 0x6FFF9FFF
+Memory Allocation 0x00000004 0x6FFF8000 - 0x6FFF8FFF
+Memory Allocation 0x00000004 0x6FFF7000 - 0x6FFF7FFF
+Memory Allocation 0x00000004 0x6FFF6000 - 0x6FFF6FFF
+Memory Allocation 0x00000004 0x6FFF5000 - 0x6FFF5FFF
+Memory Allocation 0x00000004 0x6FFF4000 - 0x6FFF4FFF
+Memory Allocation 0x00000004 0x6FFF3000 - 0x6FFF3FFF
+Memory Allocation 0x00000004 0x6FFF2000 - 0x6FFF2FFF
+Memory Allocation 0x00000004 0x6FFF1000 - 0x6FFF1FFF
+Memory Allocation 0x00000004 0x40810000 - 0x4084FFFF
+Memory Allocation 0x00000004 0x6FFE1000 - 0x6FFF0FFF
+Memory Allocation 0x00000004 0x6FE79000 - 0x6FFE0FFF
+Memory Allocation 0x00000004 0x6FD12000 - 0x6FE78FFF
+Memory Allocation 0x00000003 0x6FCE5000 - 0x6FD11FFF
+Memory Allocation 0x00000003 0x6FCE5000 - 0x6FD11FFF
+FV Hob            0x40000000 - 0x407FFFFF
+FV Hob            0x6FD12000 - 0x6FE77FFF
+FV2 Hob           0x6FD12000 - 0x6FE77FFF
+                  00000000-0000-0000-0000-000000000000 - 9E21FD93-9C72-4C15-8C4B-E77F1DB2D792
+FV3 Hob           0x6FD12000 - 0x6FE77FFF - 0x0 - 0x1
+                  00000000-0000-0000-0000-000000000000 - 9E21FD93-9C72-4C15-8C4B-E77F1DB2D792
+Loading driver at 0x0006F9C1000 EntryPoint=0x0006F9C2050 PcdDxe.efi
+Loading driver at 0x0006FB50000 EntryPoint=0x0006FB602C4 ReportStatusCodeRouterRuntimeDxe.efi
+Loading driver at 0x0006F970000 EntryPoint=0x0006F980050 StatusCodeHandlerRuntimeDxe.efi
+Loading driver at 0x0006F900000 EntryPoint=0x0006F91089C RuntimeDxe.efi
+Loading driver at 0x0006F8D8000 EntryPoint=0x0006F8D9E34 ArmCpuDxe.efi
+Loading driver at 0x0006F8CE000 EntryPoint=0x0006F8CF908 ArmGicDxe.efi
+Loading driver at 0x0006F8E7000 EntryPoint=0x0006F8E8210 MetronomeDxe.efi
+Loading driver at 0x0006F8C3000 EntryPoint=0x0006F8C47B0 ArmTimerDxe.efi
+Loading driver at 0x0006F860000 EntryPoint=0x0006F8700F0 ResetSystemRuntimeDxe.efi
+Loading driver at 0x0006F843000 EntryPoint=0x0006F844050 DiskIoDxe.efi
+Loading driver at 0x0006F831000 EntryPoint=0x0006F832050 PartitionDxe.efi
+Loading driver at 0x0006F83C000 EntryPoint=0x0006F83D050 EnglishDxe.efi
+Loading driver at 0x0006F817000 EntryPoint=0x0006F8181DC Fat.efi
+Loading driver at 0x0006F790000 EntryPoint=0x0006F7A02C4 VariableRuntimeDxe.efi
+Loading driver at 0x0006F82A000 EntryPoint=0x0006F82B050 WatchdogTimer.efi
+Loading driver at 0x0006F803000 EntryPoint=0x0006F804050 SecurityStubDxe.efi
+Loading driver at 0x0006F730000 EntryPoint=0x0006F740050 EmbeddedMonotonicCounter.efi
+Loading driver at 0x0006F6D0000 EntryPoint=0x0006F6E0210 RealTimeClock.efi
+InitializeRealTimeClock: using default timezone/daylight settings
+Loading driver at 0x0006F810000 EntryPoint=0x0006F811050 PrintDxe.efi
+Loading driver at 0x0006F6B1000 EntryPoint=0x0006F6B2050 DevicePathDxe.efi
+Loading driver at 0x0006F660000 EntryPoint=0x0006F67093C CapsuleRuntimeDxe.efi
+Loading driver at 0x0006F614000 EntryPoint=0x0006F615050 HiiDatabase.efi
+Loading driver at 0x0006F559000 EntryPoint=0x0006F55A89C BdsDxe.efi
+Loading driver at 0x0006F6C9000 EntryPoint=0x0006F6CA050 SimpleTextInOutSerial.efi
+Loading driver at 0x0006F648000 EntryPoint=0x0006F649050 ConPlatformDxe.efi
+Loading driver at 0x0006F634000 EntryPoint=0x0006F635050 ConSplitterDxe.efi
+Loading driver at 0x0006F640000 EntryPoint=0x0006F641050 UniXNURamDiskDxe.efi
+UNIXNURAMDISK: device tree at 0x1FFE5000, 98432 bytes
+UNIXNURAMDISK: initrd block device 0xD084B000 size 0x3600000 Success
+Installed Fat filesystem on 6F829798
+Loading driver at 0x0006F5FC000 EntryPoint=0x0006F5FD050 SmbiosDxe.efi
+Loading driver at 0x0006F5F4000 EntryPoint=0x0006F5F5934 SmBiosTableDxe.efi
+Loading driver at 0x0006F5ED000 EntryPoint=0x0006F5EE050 UniXNUDxe.efi
+Loading driver at 0x0006F0BB000 EntryPoint=0x0006F0BC050 SetupBrowser.efi
+[Bds]BootManagerMenu FFS section can not be found, skip its boot option registration
+CreateFvBootOption: Failed to Read EFI Application Section from q! Status = Not Found
+RegisterFvBootOption: Failed to Create a New FV Boot Option! Status = Not Found
+CreateFvBootOption: Failed to Read EFI Application Section from q! Status = Not Found
+RegisterFvBootOption: Failed to Create a New FV Boot Option! Status = Not Found
+CreateFvBootOption: Failed to Read EFI Application Section from —hÌÎ”	L£wKí^nœ¹™‹²{»aÕš]! Status = Not Found
+RegisterFvBootOption: Failed to Create a New FV Boot Option! Status = Not Found
+PostGopSetup: Failed to Locate GOP Protocol! Status = Not Found
+DisplayBootGraphic - Failed to find GOP on ConsoleOutHandle. Unsupported
+DisplayBootGraphic - Failed to find GOP globally. Not Found
+PlatformBootManagerAfterConsole: Failed to Display Boot Logo! Status = Not Found
+SetupKeypad: Failed to Locate STI Device Path! Status = Not Found
+[Bds]BootManagerMenu FFS section can not be found, skip its boot option registration
+SecurityLock::LockType: SOFTWARE_LOCK, Module: CBD2E4D5-7068-4FF5-B462-9822B4AD8D60, Function: LockVariablePolicy, Output: VariablePolicy Lock
+[Bds]Booting UniXNU
+Loading driver at 0x0006F081000 EntryPoint=0x0006F082050 UniXNU.efi
+UNIXNU: UniXNU 0.1.0 starting as firmware boot option, firmware Project Silicium rev 0x10000
+UNIXNU: config: loaded \EFI\UniXNU\unixnu.toml
+UNIXNU: config: 3 entries, 1 drivers, 0 dt patches, 0 acpi tables, 0 slices, 0 kits loaded, 0 skipped
+Loading driver at 0x0006F0A1000 EntryPoint=0x0006F0A3970 DarwinBoot.efi
+DARWINBOOT: loader v2 installed EL2
+UNIXNU: driver \EFI\UniXNU\Payloads\DarwinBoot.efi (config): started
+UNIXNU: ui: text console 80x25
+UNIXNU: menu: shown 3 entries, default 0 'xnu-tvos', timeout 5000 ms, input yes, rotate 0 ms
+[Bds] Connect ConIn failed - Not Found!!!
+UNIXNU: menu: timeout, booting default 0
+UNIXNU: boot: entry 'xnu-tvos' (tvOS 17.6.1 (21M80) A10X userland, 16 MiB dense Data seed)
+UNIXNU: xnu: handing off 0 staged kext(s) to loader
+DARWINBOOT: ARM64 va=0xFFFFFFF004328000 pa=0x7728000 args=0xB878000 entry=0xA820488 owned=0x10000000
+DARWINBOOT: video base=0x0 display=0 row=0 width=0 height=0 depth=0
+DARWINBOOT: command line: -v debug=0x14e serial=3 meson-mmc=3 meson-mmc-root=1 armcpu-quiesce-keep=1 pmgr=2 panic_on_crash_disabled=1 amfi_get_out_of_my_way=1 -apfs_shared_datavolume fbdf=2
+DARWINBOOT: inputs validated; exiting boot services
+DARWINBOOT: hand-off to the kernel
+
+kernel   va 0xFFFFFFF004328000  pa 0x7728000
+entry    pa 0xA820488
+args     pa 0xB878000  window 0x10000000 bytes
+video    base 0x0  0x0  row 0 bytes  0 bpp
+entry words 140006F5 00000000 00000000 00000000
+CurrentEL 2  SCTLR_EL1 0x30D00800  TCR_EL1 0x0
+HCR_EL2 0x8800003A (firmware value; DarwinEnter replaces it with RW-only in the EL2 path, E0046/F0037)
+ID_AA64MMFR0_EL1 0x101122  (PARange 2, 4 KiB granule supported)
+ID_AA64PFR0_EL1  0x10112222
+
+Exiting boot services. A green bar across the top
+marks the loader handoff before the kernel branch.
+SecurityLock::LockType: SOFTWARE_LOCK, Module: 42857F0A-13F2-4B21-8A23-53D3F714B840, Function: LockCapsuleInterface, Output: Lock Capsule Interface
+
+DBENTER
+
+DBE2 HCR=0000000080000002 SPSR=00000000000003c5 ELR=000000000a820488
+Darwin Kernel Version 23.6.0: Fri Dec  4 21:30:22 CST 2026; root:ios-obj/DEVELOPMENT_ARM64_BCM2837
+pmap_startup() init/release time: 6908 microsec
+pmap_startup() delayed init/release of 0 pages
+vm_page_bootstrap: 47628 free pages, 17908 wired pages, (up to 0 of which are delayed free)
+VM boostrap: 51 maps, 153 entries and 128 holes available
+Maximum number of VM swap files: 5
+gIOKitPageableFixed1    : 0xfffffff02f800000 - 0xfffffff035800000 (96M)
+gIOKitPageableFixed0    : 0xfffffff035800000 - 0xfffffff03b800000 (96M)
+mb                      : 0xfffffff03b800000 - 0xfffffff03f800000 (64M)
+zone_meta               : 0xfffffff03f800000 - 0xfffffff0458de000 (96M)
+kmem_ptr_range_meta     : 0xfffffff0458de000 - 0xfffffff0459e4000 (1048K)
+io_submap               : 0xfffffff0459e4000 - 0xfffffff0461e4000 (8M)
+gIOKitPageableFixed2    : 0xfffffff0461e4000 - 0xfffffff04c1e4000 (96M)
+kmem_ptr_range          : 0xfffffff04c1e4000 - 0xfffffff1a8bc4000 (5G)
+bufferhdr               : 0xfffffff1a8bc4000 - 0xfffffff1a8c51000 (564K)
+kmem_data_range         : 0xfffffff1a8c51000 - 0xfffffff5b8ec7000 (16G)
+ipc_kernel_map          : 0xfffffff5b8ec7000 - 0xfffffff5baec7000 (32M)
+ipc_kernel_copy_map     : 0xfffffff5baec7000 - 0xfffffff5bb6c7000 (8M)
+zones                   : 0xfffffff5bb6c7000 - 0xfffffffbbb6c7000 (24G)
+bsd_pageable            : 0xfffffffbbb6c7000 - 0xfffffffbbbf49000 (8M)
+kmem_sprayqtn_range     : 0xfffffffbbbf49000 - 0xfffffffbc1ded000 (94M)
+gIOKitPageableFixed3    : 0xfffffffbc1ded000 - 0xfffffffbc7ded000 (96M)
+compressor              : 0xfffffffbc7ded000 - 0xfffffffbffdfc000 (896M)
+kmem_large_ranges[1]    : 0 - 0 (0B)
+kmem_large_ranges[2]    : 0 - 0 (0B)
+kmem_large_ranges[3]    : 0 - 0 (0B)
+kmem_large_ranges[4]    : 0xfffffffbbcb1d800 - 0xfffffffbc1ded000 (82M)
+kmem_large_ranges[5]    : 0xfffffff22ac9fc00 - 0xfffffff5b8ec7000 (14G)
+"vm_compressor_mode" is 8
+mapping deprecated VM_PAGER_FREEZER_DEFAULT to VM_PAGER_FREEZER_COMPRESSOR_NO_SWAP
+Unable to find vm tag  for btlog
+zone_init: pgzalloc  0xfffffff5bb6c7000:0xfffffff5bb726000 (380K) [47 slots]
+zone_init: map VM    0xfffffff5bb726000:0xfffffff6a1d7e000 (3686M)
+zone_init: map RO    0xfffffff6a1d7e000:0xfffffff6eea46000 (1228M)
+zone_init: map GEN0  0xfffffff6eea46000:0xfffffff7d509e000 (3686M)
+zone_init: map GEN1  0xfffffff7d509e000:0xfffffff8bb6f6000 (3686M)
+zone_init: map GEN2  0xfffffff8bb6f6000:0xfffffff9a1d4e000 (3686M)
+zone_init: map GEN3  0xfffffff9a1d4e000:0xfffffffa883a6000 (3686M)
+zone_init: map DATA  0xfffffffa883a6000:0xfffffffbbb6c7000 (4915M)
+zone_init: metadata  0xfffffff03f810000:0xfffffff045810000 (96M)
+zone_init: metabits  0xfffffff045810000:0xfffffff0458ce000 (760K)
+zone_init: extra     0:0 (0B)
+VM bootstrap done: 39 maps, 112 entries and 116 holes left
+Log queues configured: slot count: 32, per-slot size: 32768, total size: 1048576
+OSLog stream configured: stream: 8192 bytes, cache: 2112 bytes
+OSLog stream verification: 0
+Firehose configured: 16 chunks, 8 io pages
+Long logs support configured: size: 16384
+standard timeslicing quantum is 10000 us
+standard background quantum is 2500 us
+mig_table_max_displ = 54 mach_kobj_count = 372
+kdp_core zlib memory 0x7000
+Serial requested, consistent debug disabled or debug boot arg not present, configuring debugging over serial
+iBoot version: 
+iBoot Stage 2 version: 
+IONVRAM.cpp:initImageFormat:1433 - NVRAM size is 8192 bytes
+IONVRAM.cpp:getNVRAMProperties:1244 - _bankSize=0x2000, _bankCount=0x1, _currentBank=0
+IONVRAMCHRPHandler.cpp:unserializeImage:479 - NVRAM : commonPartitionOffset - 0x30, commonPartitionSize - 0x800, systemPartitionOffset - 0xffffffff, systemPartitionSize - 0
+lockdown_mode: lockdown mode in nvram is off
+Darwin Image4 Validator Version 6.3.0: Fri Jul  5 17:35:04 PDT 2024; root:AppleImage4-257.140.2~230/AppleImage4/RELEASE_ARM64
+calling mpo_policy_init for AppleImage4
+Security policy loaded: AppleImage4 hooks (AppleImage4)
+AppleImage4: no legacy blob present
+AppleImage4: magazine[pdmg]: failed to read nonce slot data: 2
+AppleImage4: magazine[cptx]: failed to read nonce slot data: 2
+AppleImage4: magazine[dvdi]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1bt]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1ab]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1gn]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1sm]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1ep]: failed to read nonce slot data: 2
+AppleImage4: root power domain not yet available: 19
+calling mpo_policy_init for AMFI
+Security policy loaded: Apple Mobile File Integrity (AMFI)
+calling mpo_policy_init for Sandbox
+Security policy loaded: Seatbelt sandbox policy (Sandbox)
+attempting to load 1 external trust cache modules
+loaded external trust cache module: 0
+completed loading external trust cache modules
+No POST boot-arg set.
+Copyright (c) 1982, 1986, 1989, 1991, 1993
+	The Regents of the University of California. All rights reserved.
+
+MAC Framework successfully initialized
+using 969 buffer headers and 969 cluster IO buffer headers
+PMGR-BRIDGE: ApplePMGR load 0x00000000
+PMGR-BRIDGE: sStalled 0
+PMGR-BRIDGE: pre-existing class 0xfffffff007aebf68
+OSMetaClass: preModLoad() wasn't called for class ShengPlatformPower (runtime internal error).
+PMGR-BRIDGE: static init done, className 0xfffffff00713da52 classSize 0x4b8a8
+PMGR-BRIDGE: className now 'ShengPlatformPower' (0xfffffff8bb5e8760)
+PMGR-BRIDGE: constructing provider
+PMGR-BRIDGE: provider 0xfffffff04c7c4000 description 0xfffffff7d50a7bb0
+PMGR-BRIDGE: original AON read 0xffffffff write 0xffffffff read 0xffffffff
+PMGR-BRIDGE: published, matching lookup 0xfffffff6eea54800 (nub 0xfffffff6eea54800, same)
+ktriage_register_subsystem_strings: set subsystem 8 strings
+mbinit: done [64 MB total pool size, (64/0) split]
+dlil_init: Waiting for all the create dlil kernel threads to get scheduled at least once.
+AMFI: PMGRAON latched to: ffffffff
+AMFI: developer mode is force enabled on this platform
+dlil_init: All the created dlil kernel threads have been scheduled at least once. Proceeding.
+ifnet_attach: All kernel threads created for interface lo0 have been scheduled at least once. Proceeding.
+skip attaching fsw to lo0 using legacy TX modelIOCPUInterruptController: not registry member at registerService()
+AppleARMBootPerf: Error: profile handoff region not found (1)
+AppleARMBootPerf: Error: failed to publish profile data (1)
+AppleARMSFRManifest: Starting
+AppleARMSFRManifest: Error: Failed to open reg-entry /chosen/secure-boot-hashes
+AppleARMSFRManifest: Found HASH property
+AppleARMSFRManifest: Error: Failed to find entry /chosen/secure-boot-hashes
+AppleARMSFRManifest: Error: Failed to find matching hash entries
+AppleARMSFRManifest: Error: Failed to locate manifest information
+AppleARMSFRManifest: Error: Failed to find entry /chosen/iBoot
+AppleARMSFRManifest: Error: Failed to publish sfr manifest
+virtual bool CoreAnalyticsHub::start(IOService *)::139:CoreAnalyticsHub start
+Registered CoreAnalyticsHub functions with xnu.virtual bool CoreAnalyticsHub::start(IOService *)::218:CoreAnalyticsHub start completed
+com.apple.AppleFSCompressionTypeZlib kmod start
+apfs_module_start:3232: load: com.apple.filesystems.apfs, v2236.140.6, apfs-2236.140.6, 2024/07/05
+ktriage_register_subsystem_strings: set subsystem 7 strings
+Couldn't alloc class "NativeAES"
+NRB-DIAG: start entered
+NRB-DIAG: packed=0xfffffff7d4fe4ab0 len=16 range=0 len=0
+NRB-DIAG: phys=0xb87d000 bytes=0x1180c0 gPhysBase=0x7728000 gPhysSize=0x10000000 packed=1
+NRB-DIAG: registering, capacity=4194304 blocks
+NRB-DIAG: registered
+MMC-DIAG: start mode=3
+NRB-DIAG: reportMediaState call 0 online=1
+NRB-DIAG: reportBlockSize called
+NRB-DIAG: reportMaxValidBlock called
+NRB-DIAG: rw call 0 block=0 count=1 dir=1
+NRB-DIAG: rw done block=0 count=1 status=0x0 actual=512
+NRB-DIAG: rw call 1 block=0 count=1 dir=1
+NRB-DIAG: rw done block=0 count=1 status=0x0 actual=512
+NRB-DIAG: rw call 2 block=0 count=3 dir=1
+NRB-DIAG: rw done block=0 count=3 status=0x0 actual=1536
+NRB-DIAG: rw call 3 block=0 count=1 dir=1
+NRB-DIAG: rw done block=0 count=1 status=0x0 actual=512
+NRB-DIAG: rw call 4 block=1 count=1 dir=1
+NRB-DIAG: rw done block=1 count=1 status=0x0 actual=512
+NRB-DIAG: rw call 5 block=0 count=8 dir=1
+NRB-DIAG: rw done block=0 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 6 block=0 count=8 dir=1
+NRB-DIAG: rw done block=0 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 7 block=0 count=8 dir=1
+NRB-DIAG: rw done block=0 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 8 block=8 count=8 dir=1
+NRB-DIAG: rw done block=8 count=8 status=0x0 actual=4096
+dev_init:303: disk0 device accelerated crypto: 0 (compiled @ Jul  5 2024 17:40:30)
+dev_init:306: disk0 device_handle block size 4096 block count 524288 features 0 internal 
+NRB-DIAG: rw call 9 block=0 count=8 dir=1
+NRB-DIAG: rw done block=0 count=8 status=0x0 actual=4096
+nx_mount:1275: disk0 initializing cache w/hash_size 1024 and cache size 2500
+NRB-DIAG: rw call 10 block=70648 count=8 dir=1
+NRB-DIAG: rw done block=70648 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 11 block=70656 count=8 dir=1
+NRB-DIAG: rw done block=70656 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 12 block=70664 count=8 dir=1
+NRB-DIAG: rw done block=70664 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 13 block=70672 count=8 dir=1
+NRB-DIAG: rw done block=70672 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 14 block=70680 count=8 dir=1
+NRB-DIAG: rw done block=70680 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 15 block=70688 count=8 dir=1
+NRB-DIAG: rw done block=70688 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 16 block=70696 count=8 dir=1
+NRB-DIAG: rw done block=70696 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 17 block=70704 count=8 dir=1
+NRB-DIAG: rw done block=70704 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 18 block=70712 count=8 dir=1
+NRB-DIAG: rw done block=70712 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 19 block=70720 count=8 dir=1
+NRB-DIAG: rw done block=70720 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 20 block=70728 count=8 dir=1
+NRB-DIAG: rw done block=70728 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 21 block=70736 count=8 dir=1
+NRB-DIAG: rw done block=70736 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 22 block=70744 count=8 dir=1
+NRB-DIAG: rw done block=70744 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 23 block=70752 count=8 dir=1
+NRB-DIAG: rw done block=70752 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 24 block=70760 count=8 dir=1
+NRB-DIAG: rw done block=70760 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 25 block=70768 count=8 dir=1
+NRB-DIAG: rw done block=70768 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 26 block=70776 count=8 dir=1
+NRB-DIAG: rw done block=70776 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 27 block=70784 count=8 dir=1
+NRB-DIAG: rw done block=70784 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 28 block=70792 count=8 dir=1
+NRB-DIAG: rw done block=70792 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 29 block=70800 count=8 dir=1
+NRB-DIAG: rw done block=70800 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 30 block=70808 count=8 dir=1
+NRB-DIAG: rw done block=70808 count=8 status=0x0 actual=4096
+NRB-DIAG: rw call 31 block=70816 count=8 dir=1
+NRB-DIAG: rw done block=70816 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70824 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70832 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70656 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70648 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=70648 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=54528 count=8 status=0x0 actual=4096
+MMC-DIAG: snapshot clock=0x10000259 cfg=0x4791 status=0x1ff2000 irqen=0x0 start=0x0
+MMC-DIAG: dma ready phys=0xc185000 bytes=262144
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd17 issued arg=0x1 cfg=0x9104c800 dat=0xc185000
+MMC-DIAG: poll exit spin=6277 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=1 n=1 ok resp=0x900
+MMC-DIAG: layout uncached head=45 46 49 20 50 41 52 54 00 00 01 00 5c 00 00 00 tail510=00 00
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x2 cfg=0x9204ca20 dat=0xc185000
+MMC-DIAG: poll exit spin=4988 status=0x1ff2000
+NRB-DIAG: rw done block=54536 count=8 status=0x0 actual=4096
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+NRB-DIAG: rw done block=54544 count=8 status=0x0 actual=4096
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=2 n=32 ok resp=0x900
+MMC-DIAG: userdata partition lba 247808..18573311 (8948 MiB)
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3c800 cfg=0x9204ca08 dat=0xc185000
+MMC-DIAG: poll exit spin=2061 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+NRB-DIAG: rw done block=3000 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=3008 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2992 count=8 status=0x0 actual=4096
+NRB-DIAG: rw done block=2816 count=8 status=0x0 actual=4096
+nx_mount:1617: disk0 checkpoint search: largest xid 7, best xid 7 @ 1
+nx_mount:1644: disk0 stable checkpoint indices: desc 0 data 0
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=247808 n=8 ok resp=0x900
+MMC-DIAG: window 0 "OS" offset=1048576 size=6757023744
+MMC-DIAG: warm layout ok blocks=61081567 (inherited state)
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3d000 cfg=0x9204ca80 dat=0xc185000
+MMC-DIAG: poll exit spin=17790 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=249856 n=128 ok resp=0x900
+MMC-DIAG: window "OS" head fnv1a64=0x5582912c4f874c6d
+com.apple.AppleFSCompressionTypeZlib load succeeded
+owner: AppleKeyStore stand-in registered (software keys, no SEP)
+Setting up notifier for CoreAnalyticsHub
+MMC-DIAG: root window publish delayed 1500 ms for AppleAPFS init
+MMC-DIAG: published window "OS" lba=249856 bytes=6757023744
+MMC-DIAG: Data volume per-transfer logging stopped after the root publish
+MMC-DIAG: fbdf head: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+MMC-DIAG: fbdf painted 256 B at 0xdf800000
+MMC-IO: op#1 blk=0 count=1 len=512 dir=1 media=6757023744 blk=512 online=1 ready=1
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd17 issued arg=0x3d000 cfg=0x9104c800 dat=0xc185000
+MMC-DIAG: poll exit spin=6275 status=0x1ff2000
+MMC-DIAG: gic try iidr=0202143b ispend0=00000000 hppir=000003ff cpuctl=00000001>1:00000001 2:00000000 3:00000001 dctl=00000001>1:00000001 2:00000000 3:00000001 igr=00000000 ispend1=80000100 final=00000001,00000001 t0=621 t1=621
+MMC-DIAG: bulk phase begin (per-command diagnostics off) abs=761790631 cntv=761790636 tval=5356 tmr=622 tl=1 daif=200 ctl=1 g=00000000,080000ff,00000001,0000fc67,00000000,000000f0,00000001,00000000 live=080000ff,f0,01 lk=1
+MMC-DIAG: watchdog thread not armed (meson-mmc-wd=0)
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-IO: op#2 blk=0 count=1 len=512 dir=1 media=6757023744 blk=512 online=1 ready=1
+MMC-IO: op#3 blk=0 count=3 len=1536 dir=1 media=6757023744 blk=512 online=1 ready=1
+MMC-IO: op#4 blk=0 count=1 len=512 dir=1 media=6757023744 blk=512 online=1 ready=1
+MMC-IO: op#5 blk=1 count=1 len=512 dir=1 media=6757023744 blk=512 online=1 ready=1
+MMC-IO: op#6 blk=0 count=8 len=4096 dir=1 media=6757023744 blk=512 online=1 ready=1
+MMC-IO: op#7 blk=0 count=8 len=4096 dir=1 media=6757023744 blk=512 online=1 ready=1
+MMC-IO: op#8 blk=0 count=8 len=4096 dir=1 media=6757023744 blk=512 online=1 ready=1
+MMC-IO: op#9 blk=8 count=8 len=4096 dir=1 media=6757023744 blk=512 online=1 ready=1
+!BSD
+Waiting on <dict ID="0"><key>IOProviderClass</key><string ID="1">IOMedia</string><key>IOPropertyMatch</key><dict ID="2"><key>UUID</key><string ID="3">06945799-35B5-420B-ACAC-90F697E9F674</string></dict></dict>
+ 

@@ -1,0 +1,129 @@
+unixnu: on Linux the kernel step uses the toolchain of scripts/linux/setup-toolchain.py; --skip-setup and seed-data-grow need macOS hdiutil
+== submodules /root/unixnu-build/UniXNU
+== tree /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree
+== kernel preflight: 7 selected components - archive inputs present
+== kernel: XNU
+== kernel: prepare XNU d8b80295118e
++ git clone --quiet --shared --no-checkout /root/unixnu-build/UniXNU/out/feeds/xnu-b7545ced /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work
+== kernel: patch apple-only-cpu-tunables.patch
+== kernel: patch architectural-timer-entry.patch
+== kernel: patch armvirt-platform-personality.patch
+== kernel: patch cxx-flag-dependencies.patch
+== kernel: patch disabled-deferred-reclaim.patch
+== kernel: patch external-archive-dependencies.patch
+== kernel: patch kernel-sdk-root.patch
+== kernel: patch local-availability.patch
+== kernel: patch mockfs-intermediate-lookup.patch
+== kernel: patch mockfs-memory-device-width.patch
+== kernel: patch mockfs-statfs.patch
+== kernel: patch mockfs-test-file.patch
+== kernel: patch mockfs-typed-allocation.patch
+== kernel: patch native-4k-bootstrap-capacity.patch
+== kernel: patch native-4k-signature-hash-cache.patch
+== kernel: patch native-4k-user-abi.patch
+== kernel: patch native-aes-personality.patch
+== kernel: patch native-arm-pan.patch
+== kernel: patch native-dt-panic-region.patch
+== kernel: patch native-lookup-trace.patch
+== kernel: patch native-priv-work-interval.patch
+== kernel: patch native-quiet-managed-page-report.patch
+== kernel: patch native-text-fixup.patch
+== kernel: patch native-trust-cache-runtime.patch
+== kernel: patch native-union-getattrlistbulk.patch
+== kernel: patch native-union-lower-directory.patch
+== kernel: patch native-work-interval-soft-fail.patch
+== kernel: patch native-work-interval-trace.patch
+== kernel: patch native-work-interval-instance.patch
+== kernel: patch non-apple-cache-monitor.patch
+== kernel: patch non-apple-iommu-bootstrap.patch
+== kernel: patch non-apple-pmap-field.patch
+== kernel: patch null-root-media.patch
+== kernel: patch offline-component-load-probes.patch
+== kernel: patch offline-legacy-start.patch
+== kernel: patch offline-native-gpu-broker.patch
+== kernel: patch offline-owner-boot-manifest.patch
+== kernel: patch offline-owner-cache-carrier.patch
+== kernel: patch offline-owner-root-binding-audit.patch
+== kernel: patch offline-owner-root-crypto-probe.patch
+== kernel: patch offline-owner-systemos-mount.patch
+== kernel: patch offline-owner-z-air-init.patch
+== kernel: patch offline-pgz-alignment-probe.patch
+== kernel: patch pgz-aligned-validation.patch
+== kernel: patch public-entitlements-header.patch
+== kernel: patch published-freezer-condition.patch
+== kernel: patch source-corecrypto14-bootstrap.patch
+== kernel: patch source-machine-layer.patch
+== kernel: patch source-pthread-bootstrap.patch
+== kernel: patch zzw-native-adreno-sandbox-grant.patch
+== kernel: patch zzwb-native-sandbox-grant-set-properties.patch
+== kernel: patch zzx-pmap-sync-64bit-pa.patch
+== kernel: patch zzy-native-gpu-addon-mount.patch
+== kernel: patch zzy-staged-system-apps.patch
+== kernel: patch zzyb-native-cryptex-os-view.patch
+== kernel: patch zzyc-owner-skip-launch-constraints.patch
+== kernel: patch sheng-platform-power.patch
+== kernel: patch sm1-platform-sleep-hook.patch
+== kernel: patch sm1-meson-uart-console.patch
+== kernel: patch sm1-storage-provider-stubs.patch
+== kernel: patch zzz-boot-progress.patch
+== kernel: patch xnu-10063.141.1-security-init.patch
+== kernel: patch xnu-10063.141.1-sparse-index.patch
+== kernel: patch meson-mmc-personality.patch
++ python3 /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/scripts/prepare-xnu-source.py
+Restored 26 omitted public headers from Apple; blob hashes verified
+== kernel: prepare storage headers
++ python3 /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/scripts/prepare-storage-headers.py
+== kernel: archive-01-build-corecrypto-14
++ python3 /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/scripts/build-corecrypto-14.py
+== kernel: archive-02-build-corecrypto-14
++ python3 /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/scripts/build-corecrypto-14.py --namespace
+== kernel: component-ArmDTPlatform
++ python3 /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/scripts/build-arm-driver.py ArmDTPlatform
+== kernel: component-ArmCpu
++ python3 /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/scripts/build-arm-driver.py ArmCpu
+== kernel: component-SoftwareAES
++ python3 /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/scripts/build-arm-driver.py SoftwareAES
+== kernel: archive-06-build-software-aes-bindings
++ python3 /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/scripts/build-software-aes-bindings.py
+== kernel: archive-07-build-mockfs-fixture
++ python3 /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/scripts/build-mockfs-fixture.py
+== kernel: archive-08-build-libpthread-kernel
++ python3 /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/scripts/build-libpthread-kernel.py
+== kernel: component-RamBlock
++ python3 /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/scripts/build-arm-driver.py RamBlock
+== kernel: archive-10-build-virtio-mmio-bindings
++ python3 /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/scripts/build-virtio-mmio-bindings.py --component RamBlock --directory build/ram-block
+== kernel: component-MesonMmc
++ python3 /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/scripts/build-arm-driver.py MesonMmc
+/unixnu-linux/llvm/bin/clang-24+0x3a06890)
+#49 0x00006008c91b699f clang::Parser::ParseExternalDeclaration(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a0599f)
+#50 0x00006008c91b4d03 clang::Parser::ParseTopLevelDecl(clang::OpaquePtr<clang::DeclGroupRef>&, clang::Sema::ModuleImportState&) (/opt/unixnu-linux/llvm/bin/clang-24+0x3a03d03)
+#51 0x00006008c91a7afe clang::ParseAST(clang::Sema&, bool, bool) (/opt/unixnu-linux/llvm/bin/clang-24+0x39f6afe)
+#52 0x00006008c7fdfd86 clang::FrontendAction::Execute() (/opt/unixnu-linux/llvm/bin/clang-24+0x282ed86)
+#53 0x00006008c7f554b7 clang::CompilerInstance::ExecuteAction(clang::FrontendAction&) (/opt/unixnu-linux/llvm/bin/clang-24+0x27a44b7)
+#54 0x00006008c80a1d7b clang::ExecuteCompilerInvocation(clang::CompilerInstance*) (/opt/unixnu-linux/llvm/bin/clang-24+0x28f0d7b)
+#55 0x00006008c5fe0d0e cc1_main(llvm::ArrayRef<char const*>, char const*, void*) (/opt/unixnu-linux/llvm/bin/clang-24+0x82fd0e)
+#56 0x00006008c5fdceb1 ExecuteCC1Tool(llvm::SmallVectorImpl<char const*>&, llvm::ToolContext const&, llvm::IntrusiveRefCntPtr<llvm::vfs::FileSystem>) driver.cpp:0:0
+#57 0x00006008c5fdf1cd int llvm::function_ref<int (llvm::SmallVectorImpl<char const*>&)>::callback_fn<clang_main(int, char**, llvm::ToolContext const&)::$_0>(long, llvm::SmallVectorImpl<char const*>&) driver.cpp:0:0
+#58 0x00006008c7d984f9 void llvm::function_ref<void ()>::callback_fn<clang::driver::CC1Command::Execute(llvm::ArrayRef<std::optional<llvm::StringRef>>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>*, bool*) const::$_0>(long) Job.cpp:0:0
+#59 0x00006008c72ceff6 llvm::CrashRecoveryContext::RunSafely(llvm::function_ref<void ()>) (/opt/unixnu-linux/llvm/bin/clang-24+0x1b1dff6)
+#60 0x00006008c7d97924 clang::driver::CC1Command::Execute(llvm::ArrayRef<std::optional<llvm::StringRef>>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>*, bool*) const (/opt/unixnu-linux/llvm/bin/clang-24+0x25e6924)
+#61 0x00006008c7d57cb7 clang::driver::Compilation::ExecuteCommand(clang::driver::Command const&, clang::driver::Command const*&, bool) const (/opt/unixnu-linux/llvm/bin/clang-24+0x25a6cb7)
+#62 0x00006008c7d58ae8 clang::driver::Compilation::ExecuteJobs(clang::driver::JobList const&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&, bool) const (/opt/unixnu-linux/llvm/bin/clang-24+0x25a7ae8)
+#63 0x00006008c7d77898 clang::driver::Driver::ExecuteCompilation(clang::driver::Compilation&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&) (/opt/unixnu-linux/llvm/bin/clang-24+0x25c6898)
+#64 0x00006008c5fdc75c clang_main(int, char**, llvm::ToolContext const&) (/opt/unixnu-linux/llvm/bin/clang-24+0x82b75c)
+#65 0x00006008c5febead main (/opt/unixnu-linux/llvm/bin/clang-24+0x83aead)
+#66 0x0000718aa282a1ca (/lib/x86_64-linux-gnu/libc.so.6+0x2a1ca)
+#67 0x0000718aa282a28b __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28b)
+#68 0x00006008c5fda9d5 _start (/opt/unixnu-linux/llvm/bin/clang-24+0x8299d5)
+clang-24: error: clang frontend command failed due to signal (use -v to see invocation)
+clang version 24.0.0git (/var/tmp/unixnu-toolchain-_x10q_sn/llvm-project/clang 58c46bae21181fb4240cf964461bea738d96d50e)
+Target: arm64-apple-ios17.0.0
+Thread model: posix
+InstalledDir: /opt/unixnu-linux/llvm/bin
+Build config: +assertions
+clang-24: note: diagnostic msg: Error generating preprocessed source(s).
+
+unixnu: python3 failed (1); full log: /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/logs/component-MesonMmc.log
+
+rc=1

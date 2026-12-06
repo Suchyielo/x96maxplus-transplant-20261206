@@ -1,0 +1,54 @@
+X96max+ 串口阶段 B（进 U-Boot 提示符跑只读命令）—— 过程说明
+日期：2026-11-29
+执行人：lingling 上的本地 AI agent
+
+一、结果
+成功。第 1 次上电就拦截成功，未发生重试。
+串口日志中出现了 U-Boot 提示符 g12a_u212_v1#，15 条命令全部逐条执行完毕。
+
+二、时间线（本机时间）
+13:26:49  脚本打开 COM3 开始记录（此时盒子未上电）
+~13:28:00 老板冷启动上电（拔电 2 秒后插回）
+13:28:02.842  捕获到 "Hit Enter ... -- : 1"，立即发送回车（0x0D），另补发 3 个保险回车
+13:28:03.572  检测到 g12a_u212_v1# 提示符
+13:28:04.5 – 13:28:30.9  逐条执行 15 条命令（每条等提示符回来后再等约 1 秒）
+13:28:33.9  第 15 条完成，停止记录并关闭串口
+
+三、所用工具 / 参数
+- 自写脚本 uboot-phaseb.ps1（只读硬约束版）：
+  * 唯一可发送的内容 = 回车(0x0D) + 任务书第 4 节的 15 条白名单命令；脚本内不含任何 setenv/saveenv/mmc write/erase/fatwrite 等写命令。
+  * 检测到 "Hit Enter" 行即发回车；检测到提示符后自动逐条发命令，等提示符重现 + 输出静默 0.6 秒再发下一条。
+- COM3 = USB-SERIAL CH340（USB\VID_1A86&PID_7523），115200 8N1，无流控，DTR/RTS 关闭。
+- 原始日志：D:\caogao\serial-20261129-uboot-prompt.log（30,430 字节，从 SM1:BL 冷启动第一行起，未删改、未节选）
+- 决策/发送记录（旁路文件，不混入原始日志）：D:\caogao\serial-20261129-uboot-prompt-meta.log
+- 控制台回显：D:\caogao\phaseb-console.out
+
+四、15 条命令执行情况
+1. version           正常（U-Boot 2015.01，2020-08-17 构建，aarch64 gcc 4.8.3）
+2. printenv          正常，全文已采集（bootcmd / cfgloademmc / bootargs / bcb 等）
+3. bdinfo            报错：Unknown command 'bdinfo' - try 'help'（此 U-Boot 未编入 bdinfo，如实保留）
+4. mmc list          正常（SDIO Port B: 0 / Port C: 1）
+5. mmc dev 1         正常（切到 mmc1 part 0，初始化日志齐全）
+6. mmc part          正常（21 个分区全表；CE_FLASH = 分区 21，起始扇区 60022784）
+7. fatinfo mmc 1:15  正常（FAT32，卷标 CE_FLASH，容量 29820.0 MB）
+8. fatls mmc 1:15    正常（cfgload / cfgload2 / losdtb.img 94504 / losboot.img 11122688 等 22 文件 4 目录）
+9. help bootm        正常（完整 usage）
+10. help booti       正常（存在，支持 arm64 Image）
+11. help fatload     正常（完整 usage）
+12. help autoscr     正常（存在）
+13. help bootefi     报错：Unknown command 'bootefi' - try 'help' without arguments for list of all known commands
+                     （证据：本 U-Boot 无 EFI/bootefi 启动路径）
+14. help fastboot    正常，命令存在：fastboot - use USB Fastboot protocol（可走 USB 设备模式）
+15. help             正常，全命令表已采集（含 saveenv/setenv/mmc/nand 等，仅列出，未执行）
+
+五、异常情况
+- 无乱码、无复位循环、无花屏、无异味。
+- 无跳过命令，15 条全部发送并等待输出结束。
+- 提示符会话仅约 30 秒，结束时未见异常；已请老板立即断电。
+- 未做任何写操作；未改 bootdelay、环境变量、分区或启动项；3.3V 始终未接。
+- 说明：断电本身不会产生串口输出，因此日志在命令 15 之后的提示符处结束属预期。
+
+六、结论要点（供后续分析参考，不代替分析）
+- 串口可稳定拦截 autoboot（1 秒窗口足够，本地直连时延低）。
+- U-Boot 具备 fatload / autoscr / bootm / booti / fastboot；不具备 bootefi。
+- CE_FLASH（mmc 1:15，实际分区 21）为 FAT32，启动脚本链 cfgload -> cfgload2 -> losdtb.img/losboot.img 可被读取查看。

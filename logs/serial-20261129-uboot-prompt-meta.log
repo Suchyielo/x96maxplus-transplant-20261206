@@ -1,0 +1,41 @@
+[13:26:49.649] OPEN COM3 115200 8N1 no-flow DTR/RTS off; raw=D:\caogao\serial-20261129-uboot-prompt.log; duration=600s
+[13:26:49.660] READY: waiting for power-on. Will send CR on 'Hit Enter'.
+[13:26:49.682] PHASE -> arm
+[13:28:02.842] SENT CR on 'Hit Enter' (autoboot window)
+[13:28:02.845] SENT extra CR
+[13:28:03.024] SENT extra CR
+[13:28:03.196] SENT extra CR
+[13:28:03.572] PROMPT DETECTED: g12a_u212_v1# -> starting 15 read-only commands
+[13:28:03.576] PHASE -> cmdrun
+[13:28:04.586] SEND #1: version
+[13:28:05.298] DONE #1: version (prompt back, 0.7s)
+[13:28:06.309] SEND #2: printenv
+[13:28:07.777] DONE #2: printenv (prompt back, 1.5s)
+[13:28:08.789] SEND #3: bdinfo
+[13:28:09.490] DONE #3: bdinfo (prompt back, 0.7s)
+[13:28:10.491] SEND #4: mmc list
+[13:28:11.192] DONE #4: mmc list (prompt back, 0.7s)
+[13:28:12.206] SEND #5: mmc dev 1
+[13:28:13.343] DONE #5: mmc dev 1 (prompt back, 1.1s)
+[13:28:14.354] SEND #6: mmc part
+[13:28:15.057] DONE #6: mmc part (prompt back, 0.7s)
+[13:28:16.071] SEND #7: fatinfo mmc 1:15
+[13:28:16.786] DONE #7: fatinfo mmc 1:15 (prompt back, 0.7s)
+[13:28:17.798] SEND #8: fatls mmc 1:15
+[13:28:18.504] DONE #8: fatls mmc 1:15 (prompt back, 0.7s)
+[13:28:19.517] SEND #9: help bootm
+[13:28:20.247] DONE #9: help bootm (prompt back, 0.7s)
+[13:28:21.252] SEND #10: help booti
+[13:28:21.960] DONE #10: help booti (prompt back, 0.7s)
+[13:28:22.974] SEND #11: help fatload
+[13:28:23.677] DONE #11: help fatload (prompt back, 0.7s)
+[13:28:24.690] SEND #12: help autoscr
+[13:28:25.391] DONE #12: help autoscr (prompt back, 0.7s)
+[13:28:26.406] SEND #13: help bootefi
+[13:28:27.108] DONE #13: help bootefi (prompt back, 0.7s)
+[13:28:28.108] SEND #14: help fastboot
+[13:28:28.808] DONE #14: help fastboot (prompt back, 0.7s)
+[13:28:29.825] SEND #15: help
+[13:28:30.886] DONE #15: help (prompt back, 1.1s)
+[13:28:30.917] ALL 15 COMMANDS SENT. Holding 3s then closing.
+[13:28:33.930] CLOSE: 30430 bytes captured, 15 commands completed

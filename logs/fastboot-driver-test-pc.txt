@@ -1,0 +1,64 @@
+===== X96max+ fastboot driver test 2026-11-29 14:19:26 =====
+
+--- fastboot --version ---
+fastboot version 37.0.1-15733141
+Installed as D:\opoocode\X96max+\tools\platform-tools\fastboot.exe
+
+--- fastboot devices ---
+1234567890	 fastboot
+
+--- fastboot getvar all ---
+(bootloader) version-baseband:N/A
+(bootloader) version-bootloader:U-Boot 2015.01
+(bootloader) version:0.4
+(bootloader) hw-revision:EVT
+(bootloader) max-download-size:0x08000000
+(bootloader) serialno:1234567890
+(bootloader) product:franklin
+(bootloader) off-mode-charge:0
+(bootloader) variant:US
+(bootloader) battery-soc-ok:yes
+(bootloader) battery-voltage:4.2V
+(bootloader) partition-type:boot:raw
+(bootloader) partition-size:boot:0000000001000000
+(bootloader) partition-type:system:ext4
+(bootloader) partition-size:system:0000000050000000
+(bootloader) partition-type:vendor:ext4
+(bootloader) partition-size:vendor:0000000046000000
+(bootloader) partition-type:odm:ext4
+(bootloader) partition-size:odm:0000000008000000
+(bootloader) partition-type:data:ext4
+(bootloader) partition-size:data:00000006225fc000
+(bootloader) erase-block-size:2000
+(bootloader) logical-block-size:2000
+(bootloader) secure:yes
+all: unlocked:no
+Finished. Total time: 0.968s
+
+--- fastboot continue ---
+Resuming boot                                      OKAY [  0.000s]
+Finished. Total time: 0.000s
+
+===== 驱动绑定与设备状态（Zadig 2.9.788） =====
+
+Zadig 版本        : 2.9.788 (zadig-2.9.exe, D:\caogao\)
+安装方式          : Zadig 界面 Install Driver（老板手动点击；自动化脚本已先核对 USB ID）
+安装前状态        : 驱动 (NONE)，设备 Code 28 / CM_PROB_FAILED_INSTALL
+安装前界面核对    : 设备名 'USB download gadget'，USB ID = 18D1 / 0D02
+安装后状态        : Status = OK，Problem = CM_PROB_NONE
+设备类            : USBDevice
+服务              : WinUSB
+驱动提供者        : libwdi
+驱动版本          : 6.1.7600.16385
+设备实例 ID       : USB\VID_18D1&PID_0D02\1234567890
+
+--- 断电后（设备不在场）复核 ---
+驱动绑定仍保留    : Service=WinUSB, Provider=libwdi, Version=6.1.7600.16385
+（拔线后设备节点 Present=False，下次上电进 fastboot 应自动套用该驱动）
+
+--- continue 之后的串口观察（详见 serial-20261129-fastboot-driver.log） ---
+fastboot continue 返回 Resuming boot OKAY，串口可见 Starting kernel ... / Linux version 4.9.337
+内核在 [1.695s] aml_emmc_clktree_init 处打印 WARNING 并输出寄存器转储，随后串口无输出（疑似卡死）
+断电前 USB 上残留一个不响应的 18D1:0D02 节点（fastboot devices 显示 ????????????，getvar 超时）
+
+注：本轮只执行了 fastboot devices / getvar all / continue，未执行任何写、擦除、oem、boot 命令。

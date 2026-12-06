@@ -1,0 +1,111 @@
+schema_version = 2
+
+# x96maxplus device repository, v1 (2026-11-30). Modeled on the core
+# examples/device/board.toml; values come from the transplant project's
+# evidence (see ../notes in the transplant project: notes/05 hardware table,
+# notes/19 WP7/WP8, notes/21 WP9 inputs). Open items are marked TODO.
+
+[board]
+example = false
+name = "x96maxplus"
+# No upstream SoC repository exists for Amlogic SM1; the SoC layer
+# (UniXNU-s905x3-common) is ours to create. soc_source is a placeholder
+# until that repository exists (TODO: resolver behaviour without it is
+# the first exploration question).
+soc = "SM1"
+soc_source = "sm1"
+os_profile = "ipados-17.7.11-21H461"
+description = "X96max+ TV box (Amlogic S905X3 / SM1, board Q5X3_141 V4.0), 4 GiB RAM, GICv2, Meson UART console"
+kit = "x96maxplus"
+
+[components]
+# RamBlock re-added 2026-11-30 (WP12, notes/35+36): the storage-ABI audit was
+# produced from our own candidate (work/wp12/interface-audit.json; 176/190
+# slots named from the candidate symtab, all four special values matching the
+# ecosystem's recorded ones); the audit file is placed at
+# build/storage-abi/interface-audit.json in the tree before the build, and the
+# bindings recipe runs right after the component archive (see [kernel]).
+# (It was removed in WP9 round 3, E0048/F0039, when no audit existed.)
+include = ["ArmDTPlatform", "ArmCpu", "SoftwareAES", "XnuPrelink", "DarwinBoot", "RamBlock", "MesonMmc"]
+
+[kernel]
+defconfig = "x96maxplus_defconfig"
+# archives REPLACES the arch profile's list (replace-not-append, per the
+# enchilada device record in UniXNU docs): repeat the eight arch entries.
+# (2026-11-30 round 1 appended component:RamBlock here; removed again in
+# round 3 together with the component selection — see [components] note.)
+archives = [
+  "build-corecrypto-14.py",
+  "build-corecrypto-14.py --namespace",
+  "component:ArmDTPlatform",
+  "component:ArmCpu",
+  "component:SoftwareAES",
+  "build-software-aes-bindings.py",
+  "build-mockfs-fixture.py",
+  "build-libpthread-kernel.py",
+  "component:RamBlock",
+  "build-virtio-mmio-bindings.py --component RamBlock --directory build/ram-block",
+  "component:MesonMmc",
+]
+# No soc: fragments yet (no SoC repository); device series is empty in v1.
+config_fragments = ["arch:configs/common.config", "soc:configs/sm1.config", "os:configs/ipados.config"]
+patch_series = ["arch:patches/xnu/series", "soc:patches/xnu/series", "os:patches/xnu/series", "device:patches/xnu/series"]
+
+# Mirrored from the OS profile (build-kernel.md: the prelink reads
+# [kernel.prelink] from board.toml). kernelcache_sha256 pins the stock
+# iPadOS 17.7.11 slice, already extracted and verified locally.
+[kernel.prelink]
+tool = "kits/XnuPrelink/emit_prelink.py"
+kernel = "build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/mach.development.bcm2837.unstripped.noctf"
+kernelcache_sha256 = "f18b4df865405f2a287b84977d7aca745e056d656d9fc9df1662970ce2969de7"
+slide = "-0x1000000"
+early_security_init = "com.apple.driver.AppleMobileFileIntegrity=0xfffffff005ab4ae0"
+roots = ["com.apple.AppleFSCompression.AppleFSCompressionTypeZlib", "com.apple.driver.AppleARMPlatform", "com.apple.driver.AppleARMWatchdogTimer", "com.apple.driver.AppleAudioClockLibs", "com.apple.driver.AppleEffaceableStorage", "com.apple.driver.AppleIISController", "com.apple.driver.AppleM2ScalerCSCDriver", "com.apple.driver.AppleMobileFileIntegrity", "com.apple.driver.ApplePMGR", "com.apple.driver.IODARTFamily", "com.apple.filesystems.apfs", "com.apple.filesystems.hfs.kext", "com.apple.iokit.CoreAnalyticsFamily", "com.apple.iokit.IOAVFamily", "com.apple.iokit.IOAudio2Family", "com.apple.iokit.IOCECFamily", "com.apple.iokit.IOCryptoAcceleratorFamily", "com.apple.iokit.IOGPUFamily", "com.apple.iokit.IOHDCPFamily", "com.apple.iokit.IOMobileGraphicsFamily", "com.apple.iokit.IOReportFamily", "com.apple.iokit.IOSlowAdaptiveClockingFamily", "com.apple.iokit.IOStorageFamily", "com.apple.iokit.IOSurface", "com.apple.kec.Libm", "com.apple.kec.corecrypto", "com.apple.kext.AppleMatch", "com.apple.kext.CoreTrust", "com.apple.security.AppleImage4", "com.apple.security.sandbox", "com.apple.iokit.IOHIDFamily", "com.apple.iokit.IOHIDEventDriver"]
+
+[device_tree]
+source = "device:dts/board.dts"
+include_dirs = ["soc:dts", "device:dts"]
+
+[firmware]
+config = "x96maxplus"
+dsc = "Platforms/Amlogic/x96maxplusPkg/x96maxplus.dsc"
+fd = "Build/x96maxplusPkg/{target}_CLANGPDB/FV/SILICIUM_UEFI.fd"
+# Delta vs upstream: our DarwinBoot is a local fork inside the UEFI tree
+# (Platforms/Amlogic/DarwinBootPkg), not {tree}/drivers/DarwinBoot, and it
+# ships in the payload via a [[driver]] entry rather than the FD.
+packages = ["{uefi}", "{tree}/package", "{edk2}"]
+
+[firmware.defines]
+DEVICE_MODEL = "x96maxplus"
+
+[payload]
+volume = "X96MAXPLUS"
+# TODO: upstream payloads run 192 MiB, but our layer-1 boot image must end
+# below 0x5000000 (secmon), so the FAT volume has to stay near the size of
+# its contents (~52 MiB class, as in Probes E-G). Whether the unixnu
+# payload step can emit a right-sized volume is an open integration item;
+# until resolved we pack payloads with our own maker as before.
+size_mib = 64
+loader = "firmware"
+title = "UniXNU"
+kernel_args = ["-v", "debug=0x14e"]
+
+[package]
+# Layout in the transplant project: the working UniXNU checkout is not a
+# sibling of this repository; resolution is via -D and unixnu.local.toml.
+unixnu = "../UniXNU"
+
+[package.defconfig]
+"ipados-17.7.11-21H461" = "x96maxplus_defconfig"
+
+[payload.adt]
+# The OS-side chip identity (iPad7,1 / A10X), as used by the WP8 ADT
+# generator and accepted by DarwinBoot on device (Probe F, E0046).
+chip_id = "0x8011"
+unique_chip_id = "required"
+
+[root]
+os_volume_uuid = "04769D26-2CA0-4825-B443-E2E5F88300F2"
+systemos_volume_uuid = "8846FE78-2910-4297-AF97-D59BB6F8FC16"
+os_image_sha256 = "e5634d04a8ac35f024845f583394e0a35deb26a04cb0c00286a8674e25a9a4f2"
+systemos_image_sha256 = "b4908cde41d23e6bc05e6af51a2c9eeb00cf0f863a6a18b1600c96a3fd70414f"

@@ -1,0 +1,16 @@
+bootargs=init=/init console=ttyS0,115200 no_console_suspend earlyprintk=aml-uart,0xff803000 ramoops.pstore_en=1 ramoops.record_size=0x8000 ramoops.console_size=0x4000 otg_device=0 reboot_mode_android=normal logo=osd0,loaded,0x3d800000 vout=2160p60hz,enable panel_type=lcd_1 lcd_ctrl=0x00000000 hdmitx=0x2f,422,12bit hdmimode=2160p60hz frac_rate_policy=1 hdmi_read_edid=1 cvbsmode=576cvbs osd_reverse=0 video_reverse=0 irq_check_en=0 androidboot.selinux=permissive androidboot.firstboot=0 jtag=disable androidboot.hardware=amlogic androidboot.serialno=1234567890 mac=90:0e:b3:22:8b:95 androidboot.mac=90:0e:b3:22:8b:95 androidboot.rpmb_state=0
+bootcmd=if test ${bootfromnand} = 1; then setenv bootfromnand 0; saveenv; else run bootfromsd; run bootfromusb; run bootfromemmc; fi; run storeboot
+cecconfig=0x2f
+display_bpp=16
+display_color_bg=0
+display_color_fg=0xffff
+display_color_index=16
+display_height=2160
+display_layer=osd0
+display_width=3840
+fb_addr=0x3d800000
+fb_height=1080
+fb_width=1920
+hdmi_read_edid=1
+hdmimode=2160p60hz
+outputmode=2160p60hz

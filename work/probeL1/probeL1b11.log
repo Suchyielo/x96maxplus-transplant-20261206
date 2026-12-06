@@ -1,0 +1,3395 @@
+SM1:BL:511f6b:81ca2f;FEAT:A0F83180:20282000;POC:F;RCY:0;EMMC:0;READ:0;0.0;CHK:0;
+bl2_stage_init 0x01
+bl2_stage_init 0x81
+hw id: 0x0001 - pwm id 0x00
+bl2_stage_init 0xc0
+bl2_stage_init 0x02
+
+L0:00000000
+L1:00000703
+L2:00008067
+L3:15000020
+S1:00000000
+B2:20282000
+B1:a0f83180
+
+TE: 254027
+
+BL2 Built : 15:21:48, Aug 28 2019. g12a g1bf2b53 - luan.yuan@droid15-sz
+
+Board ID = 1
+Set cpu clk to 24M
+Set clk81 to 24M
+Use GP1_pll as DSU clk.
+DSU clk: 1200 Mhz
+CPU clk: 1200 MHz
+Set clk81 to 166.6M
+eMMC boot @ 0
+sw8 s
+DDR driver_vesion: LPDDR4_PHY_V_0_1_18 build time: Aug 28 2019 15:21:45
+board id: 1
+Load FIP HDR from eMMC, src: 0x00010200, des: 0xfffd0000, size: 0x00004000, part: 0
+fw parse done
+Load ddrfw from eMMC, src: 0x00060200, des: 0xfffd0000, size: 0x0000c000, part: 0
+Load ddrfw from eMMC, src: 0x00038200, des: 0xfffd0000, size: 0x00004000, part: 0
+PIEI prepare done
+fastboot data load
+00000000
+emmc switch 1 ok
+ddr saved addr:00016000
+Load ddr parameter from eMMC, src: 0x02c00000, des: 0xfffd0000, size: 0x00001000, part: 0
+00000000
+emmc switch 0 ok
+fastboot data verify
+verify result: 265
+Cfg max: 5, cur: 1. Board id: 255. Force loop cfg
+DDR4 probe
+ddr clk to 912MHz
+Load ddrfw from eMMC, src: 0x00014200, des: 0xfffd0000, size: 0x0000c000, part: 0
+
+dmc_version 0001
+Check phy result
+INFO : End of initialization
+INFO : End of read enable training
+INFO : End of fine write leveling
+INFO : ERROR : Training has failed!
+1D training failed
+Cfg max: 5, cur: 2. Board id: 255. Force loop cfg
+DDR3 probe
+ddr clk to 792MHz
+Load ddrfw from eMMC, src: 0x0002c200, des: 0xfffd0000, size: 0x0000c000, part: 0
+
+dmc_version 0001
+Check phy result
+INFO : End of initialization
+INFO : End of read enable training
+INFO : End of fine write leveling
+INFO : End of read dq deskew training
+INFO : End of MPR read delay center optimization
+INFO : End of Write leveling coarse delay
+INFO : End of write delay center optimization
+INFO : End of read delay center optimization
+INFO : End of max read latency training
+INFO : Training has run successfully!
+1D training succeed
+aml_ddr_fw_vesion: LPDDR4_PHY_V_0_1_18 build time: Aug 28 2019 13:53:31
+auto size-- 65535DDR cs0 size: 4096MB
+DDR cs1 size: 0MB
+DMC_DDR_CTRL: 0000002dDDR size: 3928MB
+cs0 DataBus test pass
+cs0 AddrBus test pass
+
+100bdlr_step_size ps== 412
+result report
+boot times 0Enable ddr reg access
+00000000
+emmc switch 3 ok
+Authentication key not yet programmed
+get rpmb counter error 0x00000007
+00000000
+emmc switch 0 ok
+Load FIP HDR from eMMC, src: 0x00010200, des: 0x01700000, size: 0x00004000, part: 0
+Load BL3X from eMMC, src: 0x00078200, des: 0x01768000, size: 0x000c8000, part: 0
+bl2z: ptr: 05129330, size: 00001e40
+0.0;M3 CHK:0;cm4_sp_mode 0
+MVN_1=0x00000000
+MVN_2=0x00000000
+[Image: g12a_v1.1.3390-6ac5299 2019-09-26 14:09:46 luan.yuan@droid15-sz]
+OPS=0x10
+ring efuse init
+2b 0c 10 00 01 21 06 00 00 08 35 38 57 4b 52 50 
+[0.017354 Inits done]
+secure task start!
+high task start!
+low task start!
+run into bl31
+NOTICE:  BL31: v1.3(release):4fc40b1
+NOTICE:  BL31: Built : 15:57:33, May 22 2019
+NOTICE:  BL31: G12A normal boot!
+NOTICE:  BL31: BL33 decompress pass
+ERROR:   Error initializing runtime service opteed_fast
+
+
+U-Boot 2015.01 (Aug 17 2020 - 19:26:30)
+
+DRAM:  3.8 GiB
+Relocation Offset is: d6e5e000
+spi_post_bind(spifc): req_seq = 0
+register usb cfg[0][1] = 00000000d7f3ec88
+NAND:  get_sys_clk_rate_mtd() 290, clock setting 200!
+NAND device id: 0 ff ff ff ff ff 
+No NAND device found!!!
+nand init failed: -6
+get_sys_clk_rate_mtd() 290, clock setting 200!
+NAND device id: 0 ff ff ff ff ff 
+No NAND device found!!!
+nand init failed: -6
+MMC:   aml_priv->desc_buf = 0x00000000d3e4ea70
+aml_priv->desc_buf = 0x00000000d3e50db0
+SDIO Port B: 0, SDIO Port C: 1
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 400000
+emmc/sd response timeout, cmd8, status=0x1ff2800
+emmc/sd response timeout, cmd55, status=0x1ff2800
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 40000000
+aml_sd_retry_refix[983]:delay = 0x0,gadjust =0x162000
+[mmc_startup] mmc refix success
+init_part() 297: PART_TYPE_AML
+[mmc_init] mmc init success
+      Amlogic multi-dtb tool
+      GZIP format, decompress...
+      Multi dtb detected
+      Multi dtb tool version: v2 .
+      Support 4 dtbs.
+        aml_dt soc: sm1 platform: ac213 variant: 4g
+        dtb 0 soc: g12a   plat: u212   vari: 2g
+        dtb 1 soc: g12a   plat: u212   vari: 4g
+        dtb 2 soc: sm1   plat: ac213   vari: 2g
+        dtb 3 soc: sm1   plat: ac213   vari: 4g
+      Find match dtb: 3
+start dts,buffer=00000000d3e53620,dt_addr=00000000d3e53620
+get_partition_from_dts() 91: ret 0
+      Amlogic multi-dtb tool
+      Single dtb detected
+get_partition_from_dts: not find /partitions node FDT_ERR_NOTFOUND.
+get_ptbl_from_dtb()-272: get partition table from dts faild
+mmc_device_init()-1254: get partition table from dtb failed
+init_part() 297: PART_TYPE_AML
+eMMC/TSD partition table have been checked OK!
+crc32_s:0x1577dad == storage crc_pattern:0x1577dad!!!
+crc32_s:0xee152b83 == storage crc_pattern:0xee152b83!!!
+crc32_s:0x79f50f07 == storage crc_pattern:0x79f50f07!!!
+mmc env offset: 0x4d400000 
+In:    serial
+Out:   serial
+Err:   serial
+reboot_mode=cold_boot
+[store]To run cmd[emmc dtb_read 0x1000000 0x40000]
+_verify_dtb_checksum()-3477: calc 23b4a1bc, store 23b4a1bc
+_verify_dtb_checksum()-3477: calc 23b4a1bc, store 23b4a1bc
+dtb_read()-3694: total valid 2
+update_old_dtb()-3675: do nothing
+      Amlogic multi-dtb tool
+      GZIP format, decompress...
+      Multi dtb detected
+      Multi dtb tool version: v2 .
+      Support 4 dtbs.
+        aml_dt soc: sm1 platform: ac213 variant: 4g
+        dtb 0 soc: g12a   plat: u212   vari: 2g
+        dtb 1 soc: g12a   plat: u212   vari: 4g
+        dtb 2 soc: sm1   plat: ac213   vari: 2g
+        dtb 3 soc: sm1   plat: ac213   vari: 4g
+      Find match dtb: 3
+amlkey_init() enter!
+[EFUSE_MSG]keynum is 4
+vpu: clk_level in dts: 7
+vpu: vpu_power_on
+vpu: set clk: 666667000Hz, readback: 666666667Hz(0x100)
+vpu: vpu_module_init_config
+vpp: vpp_init
+vpp: vpp osd2 matrix rgb2yuv..............
+cvbs: cpuid:0x2b
+Net:   [KM]Error:f[keymanage_dts_get_key_device]L105:eth_exphy_para key name is not exist
+[KM]Error:f[_get_km_ops_by_name]L248:key eth_exphy_para not know device 4
+[KM]Error:f[key_unify_read]L312:key[eth_exphy_para] no cfg in dts
+dwmac.ff3f0000 Waiting for PHY auto negotiation to complete.... done
+The Best Window is index 44
+[KM]Error:f[keymanage_dts_get_key_device]L105:eth_exphy_para key name is not exist
+[KM]Error:f[_get_km_ops_by_name]L248:key eth_exphy_para not know device 4
+[KM]Error:f[key_unify_write]L279:key[eth_exphy_para] no cfg in dts
+libfdt fdt_setprop(): FDT_ERR_NOSPACE
+dwmac.ff3f0000amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+
+CONFIG_AVB2: null 
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+wipe_data=successful
+wipe_cache=successful
+upgrade_step=2
+reboot_mode:::: cold_boot
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+hpd_state=1
+edid preferred_mode is <NULL>[0]
+hdr mode is 1
+dv  mode is ver:0  len: 0
+hdr10+ mode is 0
+[OSD]load fb addr from dts:/meson-fb
+[OSD]load fb addr from dts:/fb
+[OSD]set initrd_high: 0xdf800000
+[OSD]fb_addr for logo: 0xdf800000
+[OSD]load fb addr from dts:/meson-fb
+[OSD]load fb addr from dts:/fb
+[OSD]fb_addr for logo: 0xdf800000
+[OSD]VPP_OFIFO_SIZE:0xfff01fff
+[CANVAS]canvas init
+[CANVAS]addr=0xdf800000 width=3840, height=2160
+[OSD]osd_hw.free_dst_data: 0,3839,0,2159
+[OSD]osd1_update_disp_freescale_enable
+cvbs: outputmode[2160p60hz] is invalid
+vpp: vpp_matrix_update: 2
+set hdmitx VIC = 97
+config HPLL = 5940000 frac_rate = 1
+HPLL: 0x3b3a04f7
+HPLL: 0x1b3a04f7
+HPLLv1: 0xdb3a04f7
+config HPLL done
+j = 10  vid_clk_div = 1
+hdmitx: set enc for VIC: 97
+hdmitx phy setting done
+enc_vpu_bridge_reset[1245]
+rx version is 2.0  div=40
+vpp: Rx hdr_info.hdr_sup_eotf_smpte_st_2084 = 1
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+gpio: pin GPIOAO_3 (gpio 3) value is 1
+channel error
+SARADC channel(2) is 0x3fb.
+saradc - saradc sub-system
+
+Usage:
+saradc saradc open <channel>	- open a SARADC channel
+saradc close	- close the SARADC
+saradc getval	- get the value in current channel
+saradc test	- test the SARADC by channel-7
+saradc get_in_range <min> <max>	- return 0 if current value in the range of current channel
+
+Command: bcb uboot-command 
+Start read misc partition datas!
+BCB hasn't any datas,exit!
+InUsbBurn
+[MSG]sof
+Set Addr 12
+Get DT cfg
+Get DT cfg
+Get DT cfg
+Try connect time out 701, 700, 4089
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+Hit Enter or space or Ctrl+C key to stop autoboot -- :  1  0 
+card in
+co-phase 0x2, tx-dly 0, clock 400000
+co-phase 0x2, tx-dly 0, clock 400000
+co-phase 0x2, tx-dly 0, clock 400000
+co-phase 0x2, tx-dly 0, clock 400000
+co-phase 0x2, tx-dly 0, clock 40000000
+aml_sd_retry_refix[983]:delay = 0x0,gadjust =0x172000
+[mmc_startup] mmc refix success
+init_part() 274: PART_TYPE_EFI
+[mmc_init] mmc init success
+Device: SDIO Port B
+Manufacturer ID: 6f
+OEM: 303
+Name: SDABC 
+Tran Speed: 50000000
+Rd Block Len: 512
+SD version 3.0
+High Capacity: Yes
+Capacity: 29.1 GiB
+mmc clock: 40000000
+Bus Width: 4-bit
+reading cfgload
+286 bytes read in 2 ms (139.6 KiB/s)
+## Executing script at 01080000
+=== UX SD STAGE1 (devnr=0 partnr=1) ===
+reading uxcfg2
+351 bytes read in 2 ms (170.9 KiB/s)
+ux stage2 loaded
+## Executing script at 04000000
+=== UX STAGE2 ===
+reading uxdtb.img
+94504 bytes read in 7 ms (12.9 MiB/s)
+ux dtb ok
+reading uxboot.img
+54908928 bytes read in 3008 ms (17.4 MiB/s)
+ux image ok
+avb2: 0
+ee_gate_off ...
+avb2: 0
+## Booting Android Image at 0x01080000 ...
+reloc_addr =d43d3690
+copy done
+No androidboot.dtbo_idx configuredStart read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+active_slot is normal
+load dtb from 0x1000000 ......
+      Amlogic multi-dtb tool
+      Single dtb detected
+find 1 dtbos
+No androidboot.dtbo_idx configured
+And no dtbos will be applied
+   Uncompressing Kernel Image ... OK
+   kernel loaded at 0x01080000, end = 0x018800c0
+   Loading Ramdisk to d0a4b000, end d3e4b000 ... OK
+   Loading Device Tree to 000000001ffe5000, end 000000001ffff2dd ... OK
+
+Starting kernel ...
+
+uboot time: 10164078 us
+
+Project Silicium for Amlogic X96max+
+Firmware Version 4.0 Build at 06:49:24 on Nov 30 2026
+
+MMU InMMU: 25 regions
+MMU: map valid
+MMU: HOBs built, enabling
+MMU: enabled
+SEC: memory HOBs done
+SEC: platform HOBs done (Success)
+SEC: HOB list ok, 59 entries
+SEC: constructor debug
+SEC: constructor guided-section
+SEC: constructor mmu
+SEC: constructor lzma
+SEC: constructors done
+SEC: HOB list ok, 63 entries
+SEC: FV decompressed (Success)
+SEC: loading DXE core
+Loading DxeCore at 0x006FCE5000 EntryPoint=0x006FCE6A90
+HOBLIST address in DXE = 0x6FB1F018
+Memory Allocation 0x00000007 0x7300000 - 0x73FFFFF
+Memory Allocation 0x00000007 0x7500000 - 0x1FFE4FFF
+Memory Allocation 0x00000007 0x1FFFE000 - 0x3D7FFFFF
+Memory Allocation 0x00000007 0x3E000000 - 0x3FFFFFFF
+Memory Allocation 0x00000004 0x40000000 - 0x407FFFFF
+Memory Allocation 0x00000004 0x40800000 - 0x4080FFFF
+Memory Allocation 0x00000004 0x40810000 - 0x4084FFFF
+Memory Allocation 0x00000007 0x40850000 - 0x5FFFFFFF
+Memory Allocation 0x00000007 0x60000000 - 0x6FFFFFFF
+Memory Allocation 0x00000007 0x70000000 - 0x7F7FFFFF
+Memory Allocation 0x00000007 0x80000000 - 0xD0A4AFFF
+Memory Allocation 0x00000007 0xD3E4B000 - 0xD7FFFFFF
+Memory Allocation 0x00000004 0x6FFFF000 - 0x6FFFFFFF
+Memory Allocation 0x00000004 0x6FFFE000 - 0x6FFFEFFF
+Memory Allocation 0x00000004 0x6FFFD000 - 0x6FFFDFFF
+Memory Allocation 0x00000004 0x6FFFC000 - 0x6FFFCFFF
+Memory Allocation 0x00000004 0x6FFFB000 - 0x6FFFBFFF
+Memory Allocation 0x00000004 0x6FFFA000 - 0x6FFFAFFF
+Memory Allocation 0x00000004 0x6FFF9000 - 0x6FFF9FFF
+Memory Allocation 0x00000004 0x6FFF8000 - 0x6FFF8FFF
+Memory Allocation 0x00000004 0x6FFF7000 - 0x6FFF7FFF
+Memory Allocation 0x00000004 0x6FFF6000 - 0x6FFF6FFF
+Memory Allocation 0x00000004 0x6FFF5000 - 0x6FFF5FFF
+Memory Allocation 0x00000004 0x6FFF4000 - 0x6FFF4FFF
+Memory Allocation 0x00000004 0x6FFF3000 - 0x6FFF3FFF
+Memory Allocation 0x00000004 0x6FFF2000 - 0x6FFF2FFF
+Memory Allocation 0x00000004 0x6FFF1000 - 0x6FFF1FFF
+Memory Allocation 0x00000004 0x40810000 - 0x4084FFFF
+Memory Allocation 0x00000004 0x6FFE1000 - 0x6FFF0FFF
+Memory Allocation 0x00000004 0x6FE79000 - 0x6FFE0FFF
+Memory Allocation 0x00000004 0x6FD12000 - 0x6FE78FFF
+Memory Allocation 0x00000003 0x6FCE5000 - 0x6FD11FFF
+Memory Allocation 0x00000003 0x6FCE5000 - 0x6FD11FFF
+FV Hob            0x40000000 - 0x407FFFFF
+FV Hob            0x6FD12000 - 0x6FE77FFF
+FV2 Hob           0x6FD12000 - 0x6FE77FFF
+                  00000000-0000-0000-0000-000000000000 - 9E21FD93-9C72-4C15-8C4B-E77F1DB2D792
+FV3 Hob           0x6FD12000 - 0x6FE77FFF - 0x0 - 0x1
+                  00000000-0000-0000-0000-000000000000 - 9E21FD93-9C72-4C15-8C4B-E77F1DB2D792
+Loading driver at 0x0006F9C1000 EntryPoint=0x0006F9C2050 PcdDxe.efi
+Loading driver at 0x0006FB50000 EntryPoint=0x0006FB602C4 ReportStatusCodeRouterRuntimeDxe.efi
+Loading driver at 0x0006F970000 EntryPoint=0x0006F980050 StatusCodeHandlerRuntimeDxe.efi
+Loading driver at 0x0006F900000 EntryPoint=0x0006F91089C RuntimeDxe.efi
+Loading driver at 0x0006F8D8000 EntryPoint=0x0006F8D9E34 ArmCpuDxe.efi
+Loading driver at 0x0006F8CE000 EntryPoint=0x0006F8CF908 ArmGicDxe.efi
+Loading driver at 0x0006F8E7000 EntryPoint=0x0006F8E8210 MetronomeDxe.efi
+Loading driver at 0x0006F8C3000 EntryPoint=0x0006F8C47B0 ArmTimerDxe.efi
+Loading driver at 0x0006F860000 EntryPoint=0x0006F8700F0 ResetSystemRuntimeDxe.efi
+Loading driver at 0x0006F843000 EntryPoint=0x0006F844050 DiskIoDxe.efi
+Loading driver at 0x0006F831000 EntryPoint=0x0006F832050 PartitionDxe.efi
+Loading driver at 0x0006F83C000 EntryPoint=0x0006F83D050 EnglishDxe.efi
+Loading driver at 0x0006F817000 EntryPoint=0x0006F8181DC Fat.efi
+Loading driver at 0x0006F790000 EntryPoint=0x0006F7A02C4 VariableRuntimeDxe.efi
+Loading driver at 0x0006F82A000 EntryPoint=0x0006F82B050 WatchdogTimer.efi
+Loading driver at 0x0006F803000 EntryPoint=0x0006F804050 SecurityStubDxe.efi
+Loading driver at 0x0006F730000 EntryPoint=0x0006F740050 EmbeddedMonotonicCounter.efi
+Loading driver at 0x0006F6D0000 EntryPoint=0x0006F6E0210 RealTimeClock.efi
+InitializeRealTimeClock: using default timezone/daylight settings
+Loading driver at 0x0006F810000 EntryPoint=0x0006F811050 PrintDxe.efi
+Loading driver at 0x0006F6B1000 EntryPoint=0x0006F6B2050 DevicePathDxe.efi
+Loading driver at 0x0006F660000 EntryPoint=0x0006F67093C CapsuleRuntimeDxe.efi
+Loading driver at 0x0006F614000 EntryPoint=0x0006F615050 HiiDatabase.efi
+Loading driver at 0x0006F559000 EntryPoint=0x0006F55A89C BdsDxe.efi
+Loading driver at 0x0006F6C9000 EntryPoint=0x0006F6CA050 SimpleTextInOutSerial.efi
+Loading driver at 0x0006F648000 EntryPoint=0x0006F649050 ConPlatformDxe.efi
+Loading driver at 0x0006F634000 EntryPoint=0x0006F635050 ConSplitterDxe.efi
+Loading driver at 0x0006F640000 EntryPoint=0x0006F641050 UniXNURamDiskDxe.efi
+UNIXNURAMDISK: device tree at 0x1FFE5000, 98432 bytes
+UNIXNURAMDISK: initrd block device 0xD0A4B000 size 0x3400000 Success
+Installed Fat filesystem on 6F829798
+Loading driver at 0x0006F5FC000 EntryPoint=0x0006F5FD050 SmbiosDxe.efi
+Loading driver at 0x0006F5F4000 EntryPoint=0x0006F5F5934 SmBiosTableDxe.efi
+Loading driver at 0x0006F5ED000 EntryPoint=0x0006F5EE050 UniXNUDxe.efi
+Loading driver at 0x0006F0BB000 EntryPoint=0x0006F0BC050 SetupBrowser.efi
+[Bds]BootManagerMenu FFS section can not be found, skip its boot option registration
+CreateFvBootOption: Failed to Read EFI Application Section from q! Status = Not Found
+RegisterFvBootOption: Failed to Create a New FV Boot Option! Status = Not Found
+CreateFvBootOption: Failed to Read EFI Application Section from q! Status = Not Found
+RegisterFvBootOption: Failed to Create a New FV Boot Option! Status = Not Found
+CreateFvBootOption: Failed to Read EFI Application Section from —hÌÎ”	L£wKí^nœ¹™‹²{»aÕš]! Status = Not Found
+RegisterFvBootOption: Failed to Create a New FV Boot Option! Status = Not Found
+PostGopSetup: Failed to Locate GOP Protocol! Status = Not Found
+DisplayBootGraphic - Failed to find GOP on ConsoleOutHandle. Unsupported
+DisplayBootGraphic - Failed to find GOP globally. Not Found
+PlatformBootManagerAfterConsole: Failed to Display Boot Logo! Status = Not Found
+SetupKeypad: Failed to Locate STI Device Path! Status = Not Found
+[Bds]BootManagerMenu FFS section can not be found, skip its boot option registration
+SecurityLock::LockType: SOFTWARE_LOCK, Module: CBD2E4D5-7068-4FF5-B462-9822B4AD8D60, Function: LockVariablePolicy, Output: VariablePolicy Lock
+[Bds]Booting UniXNU
+Loading driver at 0x0006F081000 EntryPoint=0x0006F082050 UniXNU.efi
+UNIXNU: UniXNU 0.1.0 starting as firmware boot option, firmware Project Silicium rev 0x10000
+UNIXNU: config: loaded \EFI\UniXNU\unixnu.toml
+UNIXNU: config: 3 entries, 1 drivers, 0 dt patches, 0 acpi tables, 0 slices, 0 kits loaded, 0 skipped
+Loading driver at 0x0006F0A1000 EntryPoint=0x0006F0A3970 DarwinBoot.efi
+DARWINBOOT: loader v2 installed EL2
+UNIXNU: driver \EFI\UniXNU\Payloads\DarwinBoot.efi (config): started
+UNIXNU: ui: text console 80x25
+UNIXNU: menu: shown 3 entries, default 0 'xnu-ipad', timeout 5000 ms, input yes, rotate 0 ms
+[Bds] Connect ConIn failed - Not Found!!!
+UNIXNU: menu: timeout, booting default 0
+UNIXNU: boot: entry 'xnu-ipad' (iPadOS 17.7.11 k16 kernel, real root attempt (b11))
+UNIXNU: xnu: handing off 0 staged kext(s) to loader
+DARWINBOOT: ARM64 va=0xFFFFFFF00427C000 pa=0x767C000 args=0xB6C0000 entry=0xA81C488 owned=0x10000000
+DARWINBOOT: video base=0x0 display=0 row=0 width=0 height=0 depth=0
+DARWINBOOT: command line: -v serial=3 debug=0x14e meson-mmc=3 meson-mmc-root=1
+DARWINBOOT: inputs validated; exiting boot services
+DARWINBOOT: hand-off to the kernel
+
+kernel   va 0xFFFFFFF00427C000  pa 0x767C000
+entry    pa 0xA81C488
+args     pa 0xB6C0000  window 0x10000000 bytes
+video    base 0x0  0x0  row 0 bytes  0 bpp
+entry words 140006F5 00000000 00000000 00000000
+CurrentEL 2  SCTLR_EL1 0x30D00800  TCR_EL1 0x0
+HCR_EL2 0x8800003A (firmware value; DarwinEnter replaces it with RW-only in the EL2 path, E0046/F0037)
+ID_AA64MMFR0_EL1 0x101122  (PARange 2, 4 KiB granule supported)
+ID_AA64PFR0_EL1  0x10112222
+
+Exiting boot services. A green bar across the top
+marks the loader handoff before the kernel branch.
+SecurityLock::LockType: SOFTWARE_LOCK, Module: 42857F0A-13F2-4B21-8A23-53D3F714B840, Function: LockCapsuleInterface, Output: Lock Capsule Interface
+
+DBENTER
+
+DBE2 HCR=0000000080000002 SPSR=00000000000003c5 ELR=000000000a81c488
+Darwin Kernel Version 23.6.0: Mon Nov 30 18:57:22 CST 2026; root:ios-obj/DEVELOPMENT_ARM64_BCM2837
+pmap_startup() init/release time: 6874 microsec
+pmap_startup() delayed init/release of 0 pages
+vm_page_bootstrap: 47532 free pages, 18004 wired pages, (up to 0 of which are delayed free)
+VM boostrap: 51 maps, 153 entries and 128 holes available
+Maximum number of VM swap files: 5
+gIOKitPageableFixed2    : 0xfffffff029800000 - 0xfffffff02f800000 (96M)
+ipc_kernel_copy_map     : 0xfffffff02f800000 - 0xfffffff030000000 (8M)
+mb                      : 0xfffffff030000000 - 0xfffffff034000000 (64M)
+gIOKitPageableFixed0    : 0xfffffff034000000 - 0xfffffff03a000000 (96M)
+bsd_pageable            : 0xfffffff03a000000 - 0xfffffff03a882000 (8M)
+gIOKitPageableFixed1    : 0xfffffff03a882000 - 0xfffffff040882000 (96M)
+zone_meta               : 0xfffffff040882000 - 0xfffffff04695f000 (96M)
+io_submap               : 0xfffffff04695f000 - 0xfffffff04715f000 (8M)
+ipc_kernel_map          : 0xfffffff04715f000 - 0xfffffff04915f000 (32M)
+kmem_data_range         : 0xfffffff04915f000 - 0xfffffff45dc06000 (16G)
+gIOKitPageableFixed3    : 0xfffffff45dc06000 - 0xfffffff463c06000 (96M)
+bufferhdr               : 0xfffffff463c06000 - 0xfffffff463c92000 (560K)
+compressor              : 0xfffffff463c92000 - 0xfffffff49bca1000 (896M)
+kmem_ptr_range          : 0xfffffff49bca1000 - 0xfffffff5f9e81000 (5G)
+zones                   : 0xfffffff5f9e81000 - 0xfffffffbf9e81000 (24G)
+kmem_sprayqtn_range     : 0xfffffffbf9e81000 - 0xfffffffbffcf5000 (94M)
+kmem_ptr_range_meta     : 0xfffffffbffcf5000 - 0xfffffffbffdfc000 (1052K)
+kmem_large_ranges[1]    : 0 - 0 (0B)
+kmem_large_ranges[2]    : 0 - 0 (0B)
+kmem_large_ranges[3]    : 0 - 0 (0B)
+kmem_large_ranges[4]    : 0xfffffffbfaa4f800 - 0xfffffffbffcf5000 (82M)
+kmem_large_ranges[5]    : 0xfffffff0cbab3e00 - 0xfffffff45dc06000 (14G)
+"vm_compressor_mode" is 8
+mapping deprecated VM_PAGER_FREEZER_DEFAULT to VM_PAGER_FREEZER_COMPRESSOR_NO_SWAP
+Unable to find vm tag  for btlog
+zone_init: pgzalloc  0xfffffff5f9e81000:0xfffffff5f9ee0000 (380K) [47 slots]
+zone_init: map VM    0xfffffff5f9ee0000:0xfffffff6e0538000 (3686M)
+zone_init: map RO    0xfffffff6e0538000:0xfffffff72d200000 (1228M)
+zone_init: map GEN0  0xfffffff72d200000:0xfffffff813858000 (3686M)
+zone_init: map GEN1  0xfffffff813858000:0xfffffff8f9eb0000 (3686M)
+zone_init: map GEN2  0xfffffff8f9eb0000:0xfffffff9e0508000 (3686M)
+zone_init: map GEN3  0xfffffff9e0508000:0xfffffffac6b60000 (3686M)
+zone_init: map DATA  0xfffffffac6b60000:0xfffffffbf9e81000 (4915M)
+zone_init: metadata  0xfffffff040892000:0xfffffff046892000 (96M)
+zone_init: metabits  0xfffffff046892000:0xfffffff04694f000 (756K)
+zone_init: extra     0:0 (0B)
+VM bootstrap done: 39 maps, 112 entries and 116 holes left
+Firehose configured: 16 chunks, 8 io pages
+Log queues configured: slot count: 32, per-slot size: 32768, total size: 1048576
+Long logs support configured: size: 16384
+OSLog stream configured: stream: 8192 bytes, cache: 2112 bytes
+OSLog stream verification: 0
+standard timeslicing quantum is 10000 us
+standard background quantum is 2500 us
+mig_table_max_displ = 54 mach_kobj_count = 372
+kdp_core zlib memory 0x7000
+Serial requested, consistent debug disabled or debug boot arg not present, configuring debugging over serial
+iBoot version: 
+iBoot Stage 2 version: 
+IONVRAM.cpp:initImageFormat:1433 - NVRAM size is 8192 bytes
+IONVRAM.cpp:getNVRAMProperties:1244 - _bankSize=0x2000, _bankCount=0x1, _currentBank=0
+IONVRAMCHRPHandler.cpp:unserializeImage:479 - NVRAM : commonPartitionOffset - 0x30, commonPartitionSize - 0x800, systemPartitionOffset - 0xffffffff, systemPartitionSize - 0
+lockdown_mode: lockdown mode in nvram is off
+Darwin Image4 Validator Version 6.3.0: Fri Jul 11 17:30:14 PDT 2025; root:AppleImage4-257.140.2~280/AppleImage4/RELEASE_ARM64
+calling mpo_policy_init for AppleImage4
+Security policy loaded: AppleImage4 hooks (AppleImage4)
+AppleImage4: no legacy blob present
+AppleImage4: magazine[pdmg]: failed to read nonce slot data: 2
+AppleImage4: magazine[cptx]: failed to read nonce slot data: 2
+AppleImage4: magazine[dvdi]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1bt]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1ab]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1gn]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1sm]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1ep]: failed to read nonce slot data: 2
+AppleImage4: root power domain not yet available: 19
+AMFI: queried model name from device tree: iPad7,1
+calling mpo_policy_init for AMFI
+Security policy loaded: Apple Mobile File Integrity (AMFI)
+calling mpo_policy_init for Sandbox
+Security policy loaded: Seatbelt sandbox policy (Sandbox)
+attempting to load 2 external trust cache modules
+loaded external trust cache module: 0
+loaded external trust cache module: 1
+completed loading external trust cache modules
+No POST boot-arg set.
+AppleARMBootPerf: Error: profile handoff region not found (1)
+AppleARMBootPerf: Error: failed to publish profile data (1)
+AppleARMSFRManifest: Starting
+AppleARMSFRManifest: Error: Failed to open reg-entry /chosen/secure-boot-hashes
+AppleARMSFRManifest: Error: Failed to find property boot-manifest-hash
+AppleARMSFRManifest: Error: Failed to find manifest hash
+AppleARMSFRManifest: Error: Failed to locate manifest information
+AppleARMSFRManifest: Error: Failed to find entry /chosen/iBoot
+AppleARMSFRManifest: Error: Failed to publish sfr manifest
+virtual bool CoreAnalyticsHub::start(IOService *)::139:CoreAnalyticsHub start
+Registered CoreAnalyticsHub functions with xnu.virtual bool CoreAnalyticsHub::start(IOService *)::218:CoreAnalyticsHub start completed
+Copyright (c) 1982, 1986, 1989, 1991, 1993
+	The Regents of the University of California. All rights reserved.
+
+MAC Framework successfully initialized
+using 967 buffer headers and 967 cluster IO buffer headers
+ktriage_register_subsystem_strings: set subsystem 8 strings
+mbinit: done [64 MB total pool size, (64/0) split]
+dlil_init: Waiting for all the create dlil kernel threads to get scheduled at least once.
+dlil_init: All the created dlil kernel threads have been scheduled at least once. Proceeding.
+ifnet_attach: All kernel threads created for interface lo0 have been scheduled at least once. Proceeding.
+skip attaching fsw to lo0 using legacy TX modelcom.apple.AppleFSCompressionTypeZlib kmod start
+apfs_module_start:3232: load: com.apple.filesystems.apfs, v2236.140.6, apfs-2236.140.6, 2025/07/11
+ktriage_register_subsystem_strings: set subsystem 7 strings
+IOCPUInterruptController: not registry member at registerService()
+NRB-DIAG: start entered
+NRB-DIAG: packed=0 len=0 range=0xfffffffac6ad5b00 len=16
+NRB-DIAG: phys=0xb6c5000 bytes=0x280000 gPhysBase=0x767c000 gPhysSize=0x10000000 packed=0
+NRB-DIAG: seed fnv1a64=0x296ad730eb737a74 first16=00000000000000000000000000000000 sig510=55aa hdr512=        
+NRB-DIAG: registering, capacity=5120 blocks
+NRB-DIAG: registered
+MMC-DIAG: start mode=3
+MMC-DIAG: snapshot clock=0x10000259 cfg=0x4791 status=0x1ff2000 irqen=0x0 start=0x0
+MMC-DIAG: dma ready phys=0xbd1b000 bytes=262144
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd17 issued arg=0x1 cfg=0x9104c800 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=1 n=1 ok resp=0x900
+MMC-DIAG: layout uncached head=45 46 49 20 50 41 52 54 00 00 01 00 5c 00 00 00 tail510=00 00
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x2 cfg=0x9204ca20 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=2 n=32 ok resp=0x900
+MMC-DIAG: userdata partition lba 247808..18573311 (8948 MiB)
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3c800 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=247808 n=8 ok resp=0x900
+MMC-DIAG: window 0 "OS" offset=1048576 size=6077580800
+MMC-DIAG: window 1 "SystemOS" offset=6079643648 size=3303014400
+MMC-DIAG: warm layout ok blocks=61081567 (inherited state)
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3d000 cfg=0x9204ca80 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=249856 n=128 ok resp=0x900
+MMC-DIAG: window "OS" head fnv1a64=0x181cdac6e5117fb4
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xb8f800 cfg=0x9204ca80 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: read lba=12122112 n=128 ok resp=0x900
+MMC-DIAG: window "SystemOS" head fnv1a64=0xdced5d17aaa5079f
+com.apple.AppleFSCompressionTypeZlib load succeeded
+Setting up notifier for CoreAnalyticsHub
+install_apfs_vfs_fs:8248: apfs: speculative telemetry feature ENABLED by boot-arg
+apfs_sysctl_register:1407: done registering sysctls.
+NRB-DIAG: reportMediaState call 0 online=1
+NRB-DIAG: reportBlockSize called
+NRB-DIAG: reportMaxValidBlock called
+MMC-DIAG: published window "SystemOS" lba=12122112 bytes=3303014400
+MMC-DIAG: published window "OS" lba=249856 bytes=6077580800
+NRB-DIAG: rw call 0 block=0 count=1 dir=1
+NRB-DIAG: rw done block=0 count=1 status=0x0 actual=512
+NRB-DIAG: rw call 1 block=0 count=1 dir=1
+NRB-DIAG: rw done block=0 count=1 status=0x0 actual=512
+NRB-DIAG: rw call 2 block=0 count=3 dir=1
+NRB-DIAG: rw done block=0 count=3 status=0x0 actual=1536
+NRB-DIAG: rw call 3 block=0 count=1 dir=1
+NRB-DIAG: rw done block=0 count=1 status=0x0 actual=512
+NRB-DIAG: rw call 4 block=1 count=1 dir=1
+NRB-DIAG: rw done block=1 count=1 status=0x0 actual=512
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd17 issued arg=0xb8f800 cfg=0x9104c800 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=0 n=1 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd17 issued arg=0xb8f800 cfg=0x9104c800 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=0 n=1 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xb8f800 cfg=0x9204ca03 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=0 n=3 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd17 issued arg=0xb8f800 cfg=0x9104c800 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=0 n=1 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd17 issued arg=0xb8f801 cfg=0x9104c800 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=1 n=1 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd17 issued arg=0x3d000 cfg=0x9104c800 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=0 n=1 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd17 issued arg=0x3d001 cfg=0x9104c800 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=1 n=1 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3d002 cfg=0x9204ca20 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=2 n=32 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd17 issued arg=0x3d000 cfg=0x9104c800 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=0 n=1 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3d000 cfg=0x9204ca03 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=0 n=3 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd17 issued arg=0x3d000 cfg=0x9104c800 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=0 n=1 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd17 issued arg=0x3d001 cfg=0x9104c800 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=1 n=1 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xb8f800 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=0 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xb8f800 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=0 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3d022 cfg=0x9204ca03 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=34 n=3 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3d022 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=34 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3d022 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=34 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3d022 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=34 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3d02a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=42 n=8 ok resp=0x900
+dev_init:303: disk2s1 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk2s1 device_handle block size 4096 block count 1483776 features 0 internal 
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3d022 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=34 n=8 ok resp=0x900
+nx_mount:1275: disk2s1 initializing cache w/hash_size 1024 and cache size 2500
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bea2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126626 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beaa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126634 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beb2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126642 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beba cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126650 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bec2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126658 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beca cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126666 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bed2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126674 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beda cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126682 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bee2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126690 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beea cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126698 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bef2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126706 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5befa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126714 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf02 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126722 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf0a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126730 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf12 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126738 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf1a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126746 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf22 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126754 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf2a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126762 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf32 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126770 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf3a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126778 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf42 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126786 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf4a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126794 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf52 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126802 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf5a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126810 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf62 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126818 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf6a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126826 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf72 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126834 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf7a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126842 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf82 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126850 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf8a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126858 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf92 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126866 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf9a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126874 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfa2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126882 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfaa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126890 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfb2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126898 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfba cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126906 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfc2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126914 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfca cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126922 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfd2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126930 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfda cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126938 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfe2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126946 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfea cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126954 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bff2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126962 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bffa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126970 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c002 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126978 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c00a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126986 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c012 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126994 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c01a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127002 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c022 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127010 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c02a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127018 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c032 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127026 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c03a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127034 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c042 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127042 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c04a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127050 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c052 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127058 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c05a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127066 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beba cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126650 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beb2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126642 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beb2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126642 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x519da cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=84442 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x519e2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=84450 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x519ea cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=84458 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x519f2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=84466 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x519fa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=84474 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c0ea cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127210 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c0f2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127218 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c0e2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127202 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc0eea cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=540394 n=8 ok resp=0x900
+nx_mount:1617: disk2s1 checkpoint search: largest xid 418, best xid 418 @ 3
+nx_mount:1644: disk2s1 stable checkpoint indices: desc 2 data 4
+import_iboot_forwarded_roothash:3491: importing root hash (basesystem ? 0)...
+apfs_extract_root_hash_arm:13275: could not retrieve system-volume-auth-blob from device tree
+import_iboot_forwarded_roothash:3496: apfs_extract_root_hash_and_manifest failed with error: No such file or directory (2)
+AppleImage4: magazine[cptx]: magazine data cannot be written: 30
+AppleImage4: magazine[zine]: magazine write failed; may be expected: 30
+[System Event] [809632732] [INFO] [Subsystem: nvram] [Event: sync] triggered
+IONVRAMCHRPHandler.cpp:serializeVariables:615 - No _nvramController
+IONVRAMCHRPHandler.cpp:sync:894 - serializeVariables failed, ret=0xe00002d8[System Event] [810090675] [INFO] [Subsystem: nvram] [Event: sync] completed with ret=e00002d8
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xb8f800 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=0 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xb8f808 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=8 n=8 ok resp=0x900
+dev_init:303: disk1 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk1 device_handle block size 4096 block count 806400 features 0 internal 
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xb8f800 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=0 n=8 ok resp=0x900
+nx_mount:1275: disk1 initializing cache w/hash_size 1024 and cache size 2500
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182390 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237072 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182398 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237080 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823a0 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237088 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823a8 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237096 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823b0 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237104 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823b8 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237112 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823c0 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237120 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823c8 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237128 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823d0 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237136 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823d8 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237144 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823e0 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237152 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823e8 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237160 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823f0 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237168 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823f8 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237176 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182400 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237184 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182408 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237192 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182410 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237200 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182418 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237208 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182420 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237216 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182428 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237224 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182430 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237232 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182438 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237240 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182440 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237248 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182448 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237256 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182450 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237264 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182458 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237272 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182460 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237280 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182468 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237288 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182470 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237296 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182478 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237304 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182480 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237312 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182488 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237320 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182490 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237328 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1182498 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237336 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11824a0 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237344 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11824a8 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237352 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823d8 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237144 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823d0 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237136 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11823d0 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6237136 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x117bcc0 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6210752 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x117bcc8 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6210760 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x117bcd0 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6210768 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x117bcd8 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6210776 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x117bce0 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6210784 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1188230 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6261296 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1188238 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6261304 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1188228 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6261288 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1188200 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6261248 n=8 ok resp=0x900
+nx_mount:1617: disk1 checkpoint search: largest xid 14, best xid 14 @ 9
+nx_mount:1644: disk1 stable checkpoint indices: desc 8 data 16
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1188208 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6261256 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1188218 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6261272 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1170fb8 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "SystemOS" read block=6166456 n=8 ok resp=0x900
+Added memory device md0/rmd0 (03000000/0E000000) at FFFFFFF0082C5000 for 0000000000280000
+Waiting on <dict ID="0"><key>IOProviderClass</key><string ID="1">IOMedia</string><key>IOPropertyMatch</key><dict ID="2"><key>UUID</key><string ID="3">04769D26-2CA0-4825-B443-E2E5F88300F2</string></dict></dict>
+Got boot device = IOService:/IOResources/MesonMmc/MesonMmcBlock/IOBlockStorageDriver/Meson OS Media/IOGUIDPartitionScheme/Untitled 1@1/AppleAPFSContainerScheme/AppleAPFSMedia/AppleAPFSContainer/DawnUpdate21H461.J120J121J207J208OS@1
+BSD root: disk3s1, major 1, minor 6
+spec_open : si_devbsdunit initialized to (2), throttle_mask is (0xc), isssd is (1)
+disk3s1: device is not readable.
+mockfs_mountroot failed: 13
+apfs_vfsop_mountroot:2965: apfs: mountroot called!
+spec_open : si_devbsdunit initialized to (2), throttle_mask is (0xc), isssd is (1)
+dev_init:303: disk3 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk3 device_handle block size 4096 block count 1483776 features 0 internal solidstate
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x3d022 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=34 n=8 ok resp=0x900
+nx_mount:1275: disk3 initializing cache w/hash_size 1024 and cache size 2500
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bea2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126626 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beaa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126634 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beb2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126642 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beba cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126650 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bec2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126658 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beca cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126666 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bed2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126674 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beda cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126682 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bee2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126690 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beea cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126698 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bef2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126706 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5befa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126714 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf02 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126722 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf0a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126730 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf12 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126738 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf1a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126746 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf22 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126754 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf2a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126762 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf32 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126770 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf3a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126778 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf42 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126786 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf4a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126794 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf52 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126802 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf5a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126810 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf62 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126818 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf6a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126826 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf72 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126834 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf7a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126842 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf82 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126850 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf8a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126858 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf92 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126866 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bf9a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126874 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfa2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126882 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfaa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126890 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfb2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126898 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfba cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126906 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfc2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126914 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfca cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126922 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfd2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126930 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfda cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126938 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfe2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126946 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bfea cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126954 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bff2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126962 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5bffa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126970 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c002 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126978 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c00a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126986 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c012 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126994 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c01a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127002 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c022 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127010 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c02a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127018 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c032 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127026 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c03a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127034 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c042 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127042 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c04a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127050 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c052 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127058 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c05a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127066 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beba cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126650 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beb2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126642 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5beb2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=126642 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x519da cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=84442 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x519e2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=84450 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x519ea cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=84458 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x519f2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=84466 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x519fa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=84474 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c0ea cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127210 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c0f2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127218 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x5c0e2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=127202 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc0eea cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=540394 n=8 ok resp=0x900
+nx_mount:1617: disk3 checkpoint search: largest xid 418, best xid 418 @ 3
+nx_mount:1644: disk3 stable checkpoint indices: desc 2 data 4
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc0ff2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=540658 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc1032 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=540722 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xbd6ba cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=526010 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xbd4c2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=525506 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc10a2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=540834 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc118a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=541066 n=8 ok resp=0x900
+apfs_vfsop_mount:2675: disk3 Promoter has been locked 
+fs_lookup_root_snapshot_name:373: disk3s1 failed to get root-snapshot-name from DT
+apfs_find_named_root_snapshot_xid:2035: disk3s1 failed to retrieve default root snapshot xid: No such file or directory (2)
+apfs_find_named_root_snapshot_xid:2073: disk3s1 The global payload bytes pointer is NULL
+apfs_vfsop_mount:2714: disk3s1 failed to find named root snapshot: Need authenticator (81)
+apfs_log_op_with_proc:3091: disk3s1 mounting volume DawnUpdate21H461.J120J121J207J208OS, requested by: kernel_task (pid 0); parent: kernel_task (pid 0)
+handle_mount:817: disk3s1 vol-uuid: 04769D26-2CA0-4825-B443-E2E5F88300F2 block size: 4096 block count: 1483776 (unencrypted; flags: 0x1; features: 8.0.12)
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x114e02 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=884226 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x114dfa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=884218 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x114e42 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=884290 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x114ef2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=884466 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc09c2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=539074 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xff4aa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=795818 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xff4a2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=795810 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xff48a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=795786 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xff482 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=795778 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xff49a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=795802 n=8 ok resp=0x900
+handle_mount:830: disk3s1 setting dev block size to 4096 from 512
+apfs_log_op_with_proc:3091: disk3s1 mount-complete volume DawnUpdate21H461.J120J121J207J208OS, requested by: kernel_task (pid 0); parent: kernel_task (pid 0)
+is_root_hash_authentication_required_ios:472: disk3s1 Release kext, booting xid: 0
+is_root_hash_authentication_required:555: disk3s1 Root Volume, root hash authentication is required
+MMC-DIAG: root authorized dev=16777222 -> 1
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc107a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=540794 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xbf0fa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=532730 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xbe0ca cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=528586 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc1092 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=540818 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xed28a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=721546 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xed29a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=721562 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xec282 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=717442 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x110542 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=865602 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1040fa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=815354 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xee2e2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=725730 n=8 ok resp=0x900
+VM Swap Subsystem is ON
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1100fa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=864506 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xee3fa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=726010 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xee72a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=726826 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xee722 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=726818 n=8 ok resp=0x900
+Failed to open swap file 30
+vm_swap_create_file failed @ 50 secs
+No POST boot-arg set.
+load_init_program: attempting to load /usr/appleinternal/sbin/launchd.development
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xee74a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=726858 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xee73a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=726842 n=8 ok resp=0x900
+load_init_program: attempting to load /sbin/launchd
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa73492 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10708114 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa7349a cfg=0x9204ca38 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10708122 n=56 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa73632 cfg=0x9204ca18 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10708530 n=24 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xee7f2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=727026 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xee76a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=726890 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xee87a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=727162 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xee80a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=727050 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa74252 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10711634 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa73fb2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10710962 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa73fba cfg=0x9204ca38 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10710970 n=56 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa74232 cfg=0x9204ca20 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10711602 n=32 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa74072 cfg=0x9204ca50 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10711154 n=80 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa7419a cfg=0x9204ca10 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10711450 n=16 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa73ff2 cfg=0x9204ca48 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10711026 n=72 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa7403a cfg=0x9204ca38 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10711098 n=56 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa740c2 cfg=0x9204ca50 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10711234 n=80 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa7413a cfg=0x9204ca40 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10711354 n=64 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa7417a cfg=0x9204ca20 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10711418 n=32 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa741aa cfg=0x9204ca40 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10711466 n=64 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa741ea cfg=0x9204ca48 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10711530 n=72 ok resp=0x900
+shared_region: 0x73b507955aa0ed2d [1(launchd)] check_np(0x16f076bc0) vm_shared_region_start_address() failed
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xa74112 cfg=0x9204ca28 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=10711314 n=40 ok resp=0x900
+Darwin Ignition Sequence Version 1.0.0: Fri Jul 11 17:33:51 PDT 2025; root:libignition-56~62436/libignition_core/RELEASE_ARM64
+libignition: 1: arguments           :
+libignition: 1:   ignition level    : 0x5
+libignition: 1:   force dylib root  : 0x0
+libignition: 1:   halt after stage  : n/a
+libignition: 1: configuration         :
+libignition: 1:   program             : launchd
+libignition: 1:   os environment      : main
+libignition: 1:   rd                  : n/a
+libignition: 1:   arp0                : n/a
+libignition: 1:   rp                  : n/a
+libignition: 1:   pivot src           : n/a
+libignition: 1:   root ramdisk        : 0x0
+libignition: 1:   restore             : 0x0
+libignition: 1:   root device info    : 0x0
+libignition: 1:   can haz debugger    : 0x0
+libignition: 1:   rootfs mount flags  : 0x1480d001
+libignition: 1:   ecid                : 0xe9ed3cca5bea1ce8
+libignition: 1:   hardware target     : j120ap
+libignition: 1:   initproc            : 0x1
+libignition: 1:   single user         : 0x0
+libignition: 1:   userspace reboot    : 0x0
+libignition: 1:   secure boot level   : 0x0
+libignition: 1:   os version          : n/a
+libignition: 1: parameters          :
+libignition: 1:   version           : 0x1
+libignition: 1:   argc              : 0x1
+libignition: 1:   log fd            : 0xffffffffffffffff
+libignition: 1:   platform          : 0x2
+libignition: 1: boot spec           :
+libignition: 1:   name              : local
+libignition: 1:   stage count       : 0x7
+libignition: 1:        hello: commence primary ignition
+libignition: 1:        hello: hello from launchd.1
+libignition: 1:      preboot: mounting preboot
+handle_get_dev_by_role:15298: disk3s1 could not find volume with role 0x10 in (container/volume group) disk3
+libignition: 1: failed to lookup preboot: 2
+libignition: 1:      preboot: failed to get preboot device: 2
+libignition: 1:      preboot: ignition failed: 2
+libignition: 1: ignition boot failed: 2
+ignite() returned 2
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x114e8a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=884362 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x114e82 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=884354 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x114e9a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=884378 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x114e92 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=884370 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc1a82 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=543362 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc54ba cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=558266 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x1040a2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=815266 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xd408a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=618634 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc103a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=540730 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x11189a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=870554 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x104bfa cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=818170 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x103f8a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=814986 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x10f20a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=860682 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x10f202 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=860674 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xbdf72 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=528242 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x114de2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=884194 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x114df2 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=884210 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x114dea cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=884202 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0x114e12 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=884242 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc842a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=570410 n=8 ok resp=0x900
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xc914a cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=573770 n=8 ok resp=0x900
+shared_region: 0x73b507955aa0ed2d [1(launchd)] check_np(0x16f076160) vm_shared_region_start_address() failed
+Library not loaded: /usr/lib/libSystem.B.dylib
+  Referenced from: <4B525992-8C69-315E-A51A-CC9433E45B51> /sbin/launchd
+  Reason: tried: '/usr/lib/libSystem.B.dylib' (no such file, no dyld cache)
+pid 1 exited -- exit reason namespace 6 subcode 0x1, description Library not loaded: /usr/lib/libSystem.B.dylib
+  Referenced from: <4B525992-8C69-315E-A51A-CC9433E45B51> /sbin/launchd
+  Reason: tried: '/usr/lib/libSystem.B.dylib' (no such file, no dyld cache)
+coredump (launchd, pid 1): writing core to /private/var/cores/launchd.core
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd18 issued arg=0xf7932 cfg=0x9204ca08 dat=0xbd1b000
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: cmd pre status=0x1ff0000
+MMC-DIAG: cmd12 issued arg=0x0 cfg=0x8c00cc00 dat=0x0
+MMC-DIAG: poll exit spin=0 status=0x1ff2000
+MMC-DIAG: poll settled status=0x1ff2000
+MMC-DIAG: window "OS" read block=764210 n=8 ok resp=0x900
+coredump (launchd, pid 1): failed to open core dump file /private/var/cores/launchd.core: error 2
+coredump (launchd, pid 1): core dump failed: error 2
+
+Failed to generate core file for pid: 1: error 2, took 0.128 seconds
+panic(cpu 0 caller 0xfffffff00771f7e4):  initproc failed to start -- exit reason namespace 6 subcode 0x1 description: Library not loaded: /usr/lib/libSystem.B.dylib
+  Referenced from: <4B525992-8C69-315E-A51A-CC9433E45B51> /sbin/launchd
+  Reason: tried: '/usr/lib/libSystem.B.dylib' (no such file, no dyld cache)
+Debugger message: panic
+Memory ID: 0x0
+OS release type: Not set yet
+OS version: Not set yet
+Kernel version: Darwin Kernel Version 23.6.0: Mon Nov 30 18:57:22 CST 2026; root:ios-obj/DEVELOPMENT_ARM64_BCM2837
+KernelCache UUID: 9B673120032463607EFDE4175676ED21
+Kernel UUID: B3362749-F14D-3758-9153-0EF7307387F8
+Boot session UUID: A7CE8F90-BCDF-478F-B519-44C01E3B8C70
+iBoot version: 
+iBoot Stage 2 version: 
+secure boot?: YES
+roots installed: 0
+Paniclog version: 14
+Kernel text base:  0xfffffff007004000
+mach_absolute_time: 0x50290103
+Epoch Time:        sec       usec
+  Boot    : 0x6b0c7592 0x00000000
+  Sleep   : 0x00000000 0x00000000
+  Wake    : 0x00000000 0x00000000
+  Calendar: 0x6b0c75b2 0x0003f7aa
+
+Zone info:
+  Zone map: 0xfffffff5f9e81000 - 0xfffffffbf9e81000
+  . PGZ   : 0xfffffff5f9e81000 - 0xfffffff5f9ee0000
+  . VM    : 0xfffffff5f9ee0000 - 0xfffffff6e0538000
+  . RO    : 0xfffffff6e0538000 - 0xfffffff72d200000
+  . GEN0  : 0xfffffff72d200000 - 0xfffffff813858000
+  . GEN1  : 0xfffffff813858000 - 0xfffffff8f9eb0000
+  . GEN2  : 0xfffffff8f9eb0000 - 0xfffffff9e0508000
+  . GEN3  : 0xfffffff9e0508000 - 0xfffffffac6b60000
+  . DATA  : 0xfffffffac6b60000 - 0xfffffffbf9e81000
+  Metadata: 0xfffffff040892000 - 0xfffffff046892000
+  Bitmaps : 0xfffffff046894000 - 0xfffffff04694c000
+  Extra   : 0 - 0
+
+TPIDRx_ELy = {1: 0xfffffff8f9f4e2d8  0: 0x0000000000000000  0ro: 0x0000000100f6c320 }
+CORE 0 is the one that panicked. Check the full backtrace for details.
+Compressor Info: 0% of compressed pages limit (OK) and 0% of segments limit (OK) with 0 swapfiles and OK swap space
+Panicked task 0xfffffff8f9f31230: 145 pages, 1 threads: pid 1: launchd
+Panicked thread: 0xfffffff8f9f4e2d8, backtrace: 0xfffffffbf9ee74b0, tid: 210
+		  lr: 0xfffffff007282848  fp: 0xfffffffbf9ee7540
+		  lr: 0xfffffff007429810  fp: 0xfffffffbf9ee7560
+		  lr: 0xfffffff00741ad68  fp: 0xfffffffbf9ee75e0
+		  lr: 0xfffffff007419efc  fp: 0xfffffffbf9ee76d0
+		  lr: 0xfffffff0074195d8  fp: 0xfffffffbf9ee76e0
+		  lr: 0xfffffff007281e04  fp: 0xfffffffbf9ee7bb0
+		  lr: 0xfffffff007283010  fp: 0xfffffffbf9ee7c30
+		  lr: 0xfffffff0079e1eb4  fp: 0xfffffffbf9ee7c50
+		  lr: 0xfffffff00771f7e4  fp: 0xfffffffbf9ee7d90
+		  lr: 0xfffffff00771ed18  fp: 0xfffffffbf9ee7e20
+		  lr: 0xfffffff00773a000  fp: 0xfffffffbf9ee7e70
+		  lr: 0xfffffff00773a34c  fp: 0xfffffffbf9ee7eb0
+		  lr: 0xfffffff007276688  fp: 0xfffffffbf9ee7f10
+		  lr: 0xfffffff0074199fc  fp: 0xfffffffbf9ee7f20
+		  lr: 0xfffffff0074195d8  fp: 0x0000000000000000
+
+
+** Stackshot Incomplete ** Bytes Filled 240 **
+
+Please go to https://panic.apple.com to report this panic

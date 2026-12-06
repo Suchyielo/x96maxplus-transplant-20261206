@@ -1,0 +1,268 @@
+PASS: total file size: got 9382658048, expected 9382658048
+PASS: manifest read: got 4096 bytes
+PASS: manifest magic: b'SHNGROOT'
+PASS: manifest version: got 1, expected 1
+PASS: manifest entry count: got 2, expected 2
+PASS: manifest image_bytes: got 9382658048, expected 9382658048
+PASS: manifest image_bytes equals file size: manifest 9382658048, file 9382658048
+PASS: manifest hash field: stored db1c517a4d5c5a86608c109192b37922a02a3f5e1bc1245ae4e374b2ed28ddc7, calculated db1c517a4d5c5a86608c109192b37922a02a3f5e1bc1245ae4e374b2ed28ddc7
+INFO: manifest_sha256: bc908a6cf66491055077798550660f40128bfe6dce2fdc0db56e6af96511208d
+INFO: manifest hash field: db1c517a4d5c5a86608c109192b37922a02a3f5e1bc1245ae4e374b2ed28ddc7
+PASS: parsed entry count: got 2
+PASS: entry 0 (OS) name: got 'OS', expected 'OS'
+PASS: entry 0 (OS) name NUL padding: bytes after the first NUL must all be zero
+PASS: entry 0 (OS) offset: got 1048576, expected 1048576
+PASS: entry 0 (OS) size (raw value): got 6077580800, expected 6077580800
+PASS: entry 0 (OS) block_size: got 512, expected 512
+PASS: entry 0 (OS) flags: got 1, expected 1
+PASS: entry 0 (OS) manifest SHA-256 field: got e5634d04a8ac35f024845f583394e0a35deb26a04cb0c00286a8674e25a9a4f2, expected e5634d04a8ac35f024845f583394e0a35deb26a04cb0c00286a8674e25a9a4f2
+PASS: entry 0 (OS) reserved bytes: 40 reserved bytes must all be zero
+PASS: entry 0 (OS) offset alignment: offset 1048576 must be 1 MiB and 4096-byte aligned
+PASS: entry 0 (OS) size alignment: size 6077580800 must be 512-byte aligned
+PASS: entry 1 (SystemOS) name: got 'SystemOS', expected 'SystemOS'
+PASS: entry 1 (SystemOS) name NUL padding: bytes after the first NUL must all be zero
+PASS: entry 1 (SystemOS) offset: got 6079643648, expected 6079643648
+PASS: entry 1 (SystemOS) size (raw value): got 3303014400, expected 3303014400
+PASS: entry 1 (SystemOS) block_size: got 512, expected 512
+PASS: entry 1 (SystemOS) flags: got 1, expected 1
+PASS: entry 1 (SystemOS) manifest SHA-256 field: got b4908cde41d23e6bc05e6af51a2c9eeb00cf0f863a6a18b1600c96a3fd70414f, expected b4908cde41d23e6bc05e6af51a2c9eeb00cf0f863a6a18b1600c96a3fd70414f
+PASS: entry 1 (SystemOS) reserved bytes: 40 reserved bytes must all be zero
+PASS: entry 1 (SystemOS) offset alignment: offset 6079643648 must be 1 MiB and 4096-byte aligned
+PASS: entry 1 (SystemOS) size alignment: size 3303014400 must be 512-byte aligned
+PASS: unused manifest bytes before hash field: bytes 280..4063 must all be zero
+PASS: window overlap (4096-padded ranges): ranges are [(1048576, 6078631936), (6079643648, 9382658048)]
+PASS: last window ends at image_bytes: end 9382658048, image_bytes 9382658048
+PASS: manifest 1 MiB padding is zero: all zero
+PASS: OS-to-SystemOS alignment gap is zero: gap 6078629376..6079643647 all zero
+PASS: OS streamed byte count: got 6077580800, expected 6077580800
+PASS: OS streamed SHA-256 vs pinned value: got e5634d04a8ac35f024845f583394e0a35deb26a04cb0c00286a8674e25a9a4f2, expected e5634d04a8ac35f024845f583394e0a35deb26a04cb0c00286a8674e25a9a4f2
+PASS: OS streamed SHA-256 vs manifest field: streamed e5634d04a8ac35f024845f583394e0a35deb26a04cb0c00286a8674e25a9a4f2, manifest e5634d04a8ac35f024845f583394e0a35deb26a04cb0c00286a8674e25a9a4f2
+PASS: OS byte-for-byte source comparison: source os-uuid/os.raw
+PASS: SystemOS streamed byte count: got 3303014400, expected 3303014400
+PASS: SystemOS streamed SHA-256 vs pinned value: got b4908cde41d23e6bc05e6af51a2c9eeb00cf0f863a6a18b1600c96a3fd70414f, expected b4908cde41d23e6bc05e6af51a2c9eeb00cf0f863a6a18b1600c96a3fd70414f
+PASS: SystemOS streamed SHA-256 vs manifest field: streamed b4908cde41d23e6bc05e6af51a2c9eeb00cf0f863a6a18b1600c96a3fd70414f, manifest b4908cde41d23e6bc05e6af51a2c9eeb00cf0f863a6a18b1600c96a3fd70414f
+PASS: SystemOS byte-for-byte source comparison: source ../ipsw/sysos.dmg
+PASS: whole image streamed read: read 9382658048 of 9382658048 bytes
+INFO: image_sha256: fd43ee7035ce185ce4215ac93fdc006fd784a54b3b7442e21457c226cbe03093
+SUMMARY_JSON={
+  "image": "userdata.img",
+  "checks": [
+    {
+      "check": "total file size",
+      "status": "PASS",
+      "detail": "got 9382658048, expected 9382658048"
+    },
+    {
+      "check": "manifest read",
+      "status": "PASS",
+      "detail": "got 4096 bytes"
+    },
+    {
+      "check": "manifest magic",
+      "status": "PASS",
+      "detail": "b'SHNGROOT'"
+    },
+    {
+      "check": "manifest version",
+      "status": "PASS",
+      "detail": "got 1, expected 1"
+    },
+    {
+      "check": "manifest entry count",
+      "status": "PASS",
+      "detail": "got 2, expected 2"
+    },
+    {
+      "check": "manifest image_bytes",
+      "status": "PASS",
+      "detail": "got 9382658048, expected 9382658048"
+    },
+    {
+      "check": "manifest image_bytes equals file size",
+      "status": "PASS",
+      "detail": "manifest 9382658048, file 9382658048"
+    },
+    {
+      "check": "manifest hash field",
+      "status": "PASS",
+      "detail": "stored db1c517a4d5c5a86608c109192b37922a02a3f5e1bc1245ae4e374b2ed28ddc7, calculated db1c517a4d5c5a86608c109192b37922a02a3f5e1bc1245ae4e374b2ed28ddc7"
+    },
+    {
+      "check": "parsed entry count",
+      "status": "PASS",
+      "detail": "got 2"
+    },
+    {
+      "check": "entry 0 (OS) name",
+      "status": "PASS",
+      "detail": "got 'OS', expected 'OS'"
+    },
+    {
+      "check": "entry 0 (OS) name NUL padding",
+      "status": "PASS",
+      "detail": "bytes after the first NUL must all be zero"
+    },
+    {
+      "check": "entry 0 (OS) offset",
+      "status": "PASS",
+      "detail": "got 1048576, expected 1048576"
+    },
+    {
+      "check": "entry 0 (OS) size (raw value)",
+      "status": "PASS",
+      "detail": "got 6077580800, expected 6077580800"
+    },
+    {
+      "check": "entry 0 (OS) block_size",
+      "status": "PASS",
+      "detail": "got 512, expected 512"
+    },
+    {
+      "check": "entry 0 (OS) flags",
+      "status": "PASS",
+      "detail": "got 1, expected 1"
+    },
+    {
+      "check": "entry 0 (OS) manifest SHA-256 field",
+      "status": "PASS",
+      "detail": "got e5634d04a8ac35f024845f583394e0a35deb26a04cb0c00286a8674e25a9a4f2, expected e5634d04a8ac35f024845f583394e0a35deb26a04cb0c00286a8674e25a9a4f2"
+    },
+    {
+      "check": "entry 0 (OS) reserved bytes",
+      "status": "PASS",
+      "detail": "40 reserved bytes must all be zero"
+    },
+    {
+      "check": "entry 0 (OS) offset alignment",
+      "status": "PASS",
+      "detail": "offset 1048576 must be 1 MiB and 4096-byte aligned"
+    },
+    {
+      "check": "entry 0 (OS) size alignment",
+      "status": "PASS",
+      "detail": "size 6077580800 must be 512-byte aligned"
+    },
+    {
+      "check": "entry 1 (SystemOS) name",
+      "status": "PASS",
+      "detail": "got 'SystemOS', expected 'SystemOS'"
+    },
+    {
+      "check": "entry 1 (SystemOS) name NUL padding",
+      "status": "PASS",
+      "detail": "bytes after the first NUL must all be zero"
+    },
+    {
+      "check": "entry 1 (SystemOS) offset",
+      "status": "PASS",
+      "detail": "got 6079643648, expected 6079643648"
+    },
+    {
+      "check": "entry 1 (SystemOS) size (raw value)",
+      "status": "PASS",
+      "detail": "got 3303014400, expected 3303014400"
+    },
+    {
+      "check": "entry 1 (SystemOS) block_size",
+      "status": "PASS",
+      "detail": "got 512, expected 512"
+    },
+    {
+      "check": "entry 1 (SystemOS) flags",
+      "status": "PASS",
+      "detail": "got 1, expected 1"
+    },
+    {
+      "check": "entry 1 (SystemOS) manifest SHA-256 field",
+      "status": "PASS",
+      "detail": "got b4908cde41d23e6bc05e6af51a2c9eeb00cf0f863a6a18b1600c96a3fd70414f, expected b4908cde41d23e6bc05e6af51a2c9eeb00cf0f863a6a18b1600c96a3fd70414f"
+    },
+    {
+      "check": "entry 1 (SystemOS) reserved bytes",
+      "status": "PASS",
+      "detail": "40 reserved bytes must all be zero"
+    },
+    {
+      "check": "entry 1 (SystemOS) offset alignment",
+      "status": "PASS",
+      "detail": "offset 6079643648 must be 1 MiB and 4096-byte aligned"
+    },
+    {
+      "check": "entry 1 (SystemOS) size alignment",
+      "status": "PASS",
+      "detail": "size 3303014400 must be 512-byte aligned"
+    },
+    {
+      "check": "unused manifest bytes before hash field",
+      "status": "PASS",
+      "detail": "bytes 280..4063 must all be zero"
+    },
+    {
+      "check": "window overlap (4096-padded ranges)",
+      "status": "PASS",
+      "detail": "ranges are [(1048576, 6078631936), (6079643648, 9382658048)]"
+    },
+    {
+      "check": "last window ends at image_bytes",
+      "status": "PASS",
+      "detail": "end 9382658048, image_bytes 9382658048"
+    },
+    {
+      "check": "manifest 1 MiB padding is zero",
+      "status": "PASS",
+      "detail": "all zero"
+    },
+    {
+      "check": "OS-to-SystemOS alignment gap is zero",
+      "status": "PASS",
+      "detail": "gap 6078629376..6079643647 all zero"
+    },
+    {
+      "check": "OS streamed byte count",
+      "status": "PASS",
+      "detail": "got 6077580800, expected 6077580800"
+    },
+    {
+      "check": "OS streamed SHA-256 vs pinned value",
+      "status": "PASS",
+      "detail": "got e5634d04a8ac35f024845f583394e0a35deb26a04cb0c00286a8674e25a9a4f2, expected e5634d04a8ac35f024845f583394e0a35deb26a04cb0c00286a8674e25a9a4f2"
+    },
+    {
+      "check": "OS streamed SHA-256 vs manifest field",
+      "status": "PASS",
+      "detail": "streamed e5634d04a8ac35f024845f583394e0a35deb26a04cb0c00286a8674e25a9a4f2, manifest e5634d04a8ac35f024845f583394e0a35deb26a04cb0c00286a8674e25a9a4f2"
+    },
+    {
+      "check": "OS byte-for-byte source comparison",
+      "status": "PASS",
+      "detail": "source os-uuid/os.raw"
+    },
+    {
+      "check": "SystemOS streamed byte count",
+      "status": "PASS",
+      "detail": "got 3303014400, expected 3303014400"
+    },
+    {
+      "check": "SystemOS streamed SHA-256 vs pinned value",
+      "status": "PASS",
+      "detail": "got b4908cde41d23e6bc05e6af51a2c9eeb00cf0f863a6a18b1600c96a3fd70414f, expected b4908cde41d23e6bc05e6af51a2c9eeb00cf0f863a6a18b1600c96a3fd70414f"
+    },
+    {
+      "check": "SystemOS streamed SHA-256 vs manifest field",
+      "status": "PASS",
+      "detail": "streamed b4908cde41d23e6bc05e6af51a2c9eeb00cf0f863a6a18b1600c96a3fd70414f, manifest b4908cde41d23e6bc05e6af51a2c9eeb00cf0f863a6a18b1600c96a3fd70414f"
+    },
+    {
+      "check": "SystemOS byte-for-byte source comparison",
+      "status": "PASS",
+      "detail": "source ../ipsw/sysos.dmg"
+    },
+    {
+      "check": "whole image streamed read",
+      "status": "PASS",
+      "detail": "read 9382658048 of 9382658048 bytes"
+    }
+  ],
+  "failures": [],
+  "result": "PASS"
+}

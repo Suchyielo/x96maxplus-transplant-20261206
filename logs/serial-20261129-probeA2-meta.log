@@ -1,0 +1,37 @@
+[15:02:49.151] PROBE A2 START: OPEN COM5 115200 8N1 no-flow DTR/RTS off; raw=D:\caogao\serial-20261129-probeA2.log (append); max=150s
+[15:02:49.165] PLAN: fatload losdtb -> fatload losboot -> bootm start/loados/ramdisk/fdt -> fdt addr+print -> bootm prep -> fdt addr+print
+[15:02:49.169] READY: waiting for power-on; will send CR once at 'Hit Enter'
+[15:03:24.011] SENT CR on 'Hit Enter' (autoboot window)
+[15:03:24.194] SENT extra CR
+[15:03:24.396] SENT extra CR
+[15:03:24.817] PROMPT DETECTED
+[15:03:25.242] SEND 'fatload mmc 1:15 1000000 losdtb.img'
+[15:03:25.669] STEP 'fatload mmc 1:15 1000000 losdtb.img': OK in 0.4s
+[15:03:25.673] SEND 'fatload mmc 1:15 1080000 losboot.img'
+[15:03:26.391] STEP 'fatload mmc 1:15 1080000 losboot.img': OK in 0.7s
+[15:03:26.395] SEND 'bootm start'
+[15:03:26.920] STEP 'bootm start': OK in 0.5s
+[15:03:26.921] SEND 'bootm loados'
+[15:03:27.641] STEP 'bootm loados': OK in 0.7s
+[15:03:27.644] SEND 'bootm ramdisk'
+[15:03:28.045] STEP 'bootm ramdisk': OK in 0.4s
+[15:03:28.053] RAMDISK = d3cb6000 -> d3e4c436
+[15:03:28.054] SEND 'bootm fdt'
+[15:03:28.464] STEP 'bootm fdt': OK in 0.4s
+[15:03:28.467] FDT ADDR (after bootm fdt) = 000000001ffe5000
+[15:03:28.469] SEND 'fdt addr 000000001ffe5000'
+[15:03:28.871] PRE-PREP fdt addr 000000001ffe5000: OK in 0.4s 
+[15:03:28.874] SEND 'fdt print /chosen'
+[15:03:29.276] PRE-PREP fdt print /chosen: OK in 0.4s 
+[15:03:29.280] SEND 'bootm prep'
+[15:03:29.684] bootm prep #1: OK in 0.4s err=''
+[15:03:29.688] bootm prep #1: clean (no error line)
+[15:03:29.688] FDT ADDR (after bootm prep) = 000000001ffc7000
+[15:03:29.692] PREP-OUT: Loading Ramdisk to d3b1f000, end d3cb5436 ... OK
+[15:03:29.693] PREP-OUT: Loading Device Tree to 000000001ffc7000, end 000000001ffe42dd ... OK
+[15:03:29.694] SEND 'fdt addr 000000001ffc7000'
+[15:03:30.089] POST-PREP fdt addr 000000001ffc7000: OK in 0.4s err=''
+[15:03:30.093] SEND 'fdt print /chosen'
+[15:03:30.557] POST-PREP fdt print /chosen: OK in 0.5s err=''
+[15:03:30.561] SEQUENCE DONE
+[15:03:32.571] CLOSE: 12390 bytes this run; sent= ;  ;  ; fatload mmc 1:15 1000000 losdtb.img ; fatload mmc 1:15 1080000 losboot.img ; bootm start ; bootm loados ; bootm ramdisk ; bootm fdt ; fdt addr 000000001ffe5000 ; fdt print /chosen ; bootm prep ; fdt addr 000000001ffc7000 ; fdt print /chosen

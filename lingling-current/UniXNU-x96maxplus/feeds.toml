@@ -1,0 +1,6 @@
+# The SM1 SoC repository is ours and not yet published; resolve it from
+# the local checkout next to this repository in the transplant project.
+[[source]]
+name = "sm1"
+kind = "soc"
+local = "../UniXNU-s905x3-common"

@@ -1,0 +1,9 @@
+[16:00:28.458] OPEN COM5 115200 8N1 no-flow DTR/RTS off; PASSIVE (zero bytes sent); raw=D:\caogao\serial-20261129-probeB-p4096.log; duration=300s
+[16:00:28.472] READY: waiting for power-on. Do NOT send anything.
+[16:01:23.940] AUTOBOOT WINDOW seen (no key sent)
+[16:01:24.824] BOOT CHAIN: autoboot proceeded without interruption
+[16:01:24.963] KERNEL START
+[16:01:54.964] QUIET 30s after last byte (total 11689 bytes, max kernel t=0.000s)
+[16:02:24.966] QUIET 60s after last byte (total 11689 bytes, max kernel t=0.000s)
+[16:02:35.264] STOP FILE SEEN - graceful stop
+[16:02:35.265] CLOSE: 11689 bytes captured, hitEnter=True, bootChain=True, kernelStart=True, warning=False, userspace=False, maxKernelT=0.000s

@@ -1,0 +1,213 @@
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:39:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOTypes.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/system.h:36:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/thread.h:98:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/vm/vm_kern.h:629:2: error: missing field 'kmg_type_hash' initializer [-Werror,-Wmissing-designated-field-initializers]
+  629 |         };
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/vm/vm_kern.h:698:2: error: missing field 'kmg_type_hash' initializer [-Werror,-Wmissing-designated-field-initializers]
+  698 |         };
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:36:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:980:2: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+  980 |         IOOverrideTypedOperators(T);
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:946:2: note: expanded from macro 'IOOverrideTypedOperators'
+  946 |         __IOOverrideTypedOperators(type)
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:865:17: note: expanded from macro '__IOOverrideTypedOperators'
+  865 |                 return IOMallocType(type);                        \
+      |                        ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:330:9: note: expanded from macro 'IOMallocType'
+  330 |         static _KALLOC_TYPE_DEFINE(kt_view_var, type,       \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:36:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:980:2: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:946:2: note: expanded from macro 'IOOverrideTypedOperators'
+  946 |         __IOOverrideTypedOperators(type)
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:869:10: note: expanded from macro '__IOOverrideTypedOperators'
+  869 |                 IOFreeType(mem, type);                            \
+      |                 ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:336:9: note: expanded from macro 'IOFreeType'
+  336 |         static _KALLOC_TYPE_DEFINE(kt_view_var, type,       \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:36:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:985:2: error: missing field 'kt_stats' initializer [-Werror,-Wmissing-designated-field-initializers]
+  985 |         IOOverrideTypedOperatorsSupportingArrayOperators(T);
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:949:2: note: expanded from macro 'IOOverrideTypedOperatorsSupportingArrayOperators'
+  949 |         __IOOverrideTypedArrayOperators(type);                     \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:875:2: note: expanded from macro '__IOOverrideTypedArrayOperators'
+  875 |         __IOTypedOperatorNewArrayImpl(type, count)   \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:828:17: note: expanded from macro '__IOTypedOperatorNewArrayImpl'
+  828 |                 static KALLOC_TYPE_VAR_DEFINE(kt_view_var,                 \
+      |                        ^
+note: (skipping 3 expansions in backtrace; use -fmacro-backtrace-limit=0 to see all)
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/bsd/sys/cdefs.h:116:26: note: expanded from macro '__CONCAT'
+  116 | #define __CONCAT(x, y)   x ## y
+      |                          ^
+<scratch space>:758:1: note: expanded from here
+  758 | KALLOC_TYPE_VAR_DEFINE_4
+      | ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1577:2: note: expanded from macro 'KALLOC_TYPE_VAR_DEFINE_4'
+ 1577 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:36:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:985:2: error: missing field 'kt_stats' initializer [-Werror,-Wmissing-designated-field-initializers]
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:949:2: note: expanded from macro 'IOOverrideTypedOperatorsSupportingArrayOperators'
+  949 |         __IOOverrideTypedArrayOperators(type);                     \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:877:2: note: expanded from macro '__IOOverrideTypedArrayOperators'
+  877 |         __IOTypedOperatorDeleteArrayImpl(type, ptr)  \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:847:17: note: expanded from macro '__IOTypedOperatorDeleteArrayImpl'
+  847 |                 static KALLOC_TYPE_VAR_DEFINE(kt_view_var,            \
+      |                        ^
+note: (skipping 3 expansions in backtrace; use -fmacro-backtrace-limit=0 to see all)
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/bsd/sys/cdefs.h:116:26: note: expanded from macro '__CONCAT'
+  116 | #define __CONCAT(x, y)   x ## y
+      |                          ^
+<scratch space>:13:1: note: expanded from here
+   13 | KALLOC_TYPE_VAR_DEFINE_4
+      | ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1577:2: note: expanded from macro 'KALLOC_TYPE_VAR_DEFINE_4'
+ 1577 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:36:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:985:2: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:950:2: note: expanded from macro 'IOOverrideTypedOperatorsSupportingArrayOperators'
+  950 |         __IOOverrideTypedOperators(type)
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:865:17: note: expanded from macro '__IOOverrideTypedOperators'
+  865 |                 return IOMallocType(type);                        \
+      |                        ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:330:9: note: expanded from macro 'IOMallocType'
+  330 |         static _KALLOC_TYPE_DEFINE(kt_view_var, type,       \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:36:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:985:2: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:950:2: note: expanded from macro 'IOOverrideTypedOperatorsSupportingArrayOperators'
+  950 |         __IOOverrideTypedOperators(type)
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:869:10: note: expanded from macro '__IOOverrideTypedOperators'
+  869 |                 IOFreeType(mem, type);                            \
+      |                 ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:336:9: note: expanded from macro 'IOFreeType'
+  336 |         static _KALLOC_TYPE_DEFINE(kt_view_var, type,       \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:471:10: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+  471 |                 data = IOMallocType(T);
+      |                        ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:330:9: note: expanded from macro 'IOMallocType'
+  330 |         static _KALLOC_TYPE_DEFINE(kt_view_var, type,       \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:22:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOService.h:44:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IORegistryEntry.h:40:
+In file included from /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSContainers.h:46:
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSValueObject.h:486:2: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+  486 |         IOFreeType(data, T);
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/.cache/xnu-work/iokit/IOKit/IOLib.h:336:9: note: expanded from macro 'IOFreeType'
+  336 |         static _KALLOC_TYPE_DEFINE(kt_view_var, type,       \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:449:7: error: no matching function for call to 'crc32'
+  449 |   if (crc32(scratch, count * 128) != entriesCrc) {
+      |       ^~~~~
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:396:10: note: candidate function not viable: requires 3 arguments, but 2 were provided
+  396 | uint32_t crc32(const uint8_t *data, size_t bytes, bool header)
+      |          ^     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:660:1: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+  660 | OSDefineMetaClassAndStructors(MesonMmcBlock, IOBlockStorageDevice)
+      | ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSMetaClass.h:2330:2: note: expanded from macro 'OSDefineMetaClassAndStructors'
+ 2330 |         OSDefineMetaClassAndStructorsWithInit(className,            \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSMetaClass.h:2164:2: note: expanded from macro 'OSDefineMetaClassAndStructorsWithInit'
+ 2164 |         OSDefineDefaultStructors(className, superclassName)
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSMetaClass.h:2120:2: note: expanded from macro 'OSDefineDefaultStructors'
+ 2120 |         OSDefineOperatorMethods(className)
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSMetaClass.h:2079:9: note: expanded from macro 'OSDefineOperatorMethods'
+ 2079 |         static KALLOC_TYPE_DEFINE(className ## _ktv, className,     \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:456:2: note: expanded from macro 'KALLOC_TYPE_DEFINE'
+  456 |         _KALLOC_TYPE_DEFINE(var, type, flags); \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/drivers/MesonMmc/MesonMmc.cpp:774:1: error: missing field 'kt_zshared' initializer [-Werror,-Wmissing-designated-field-initializers]
+  774 | OSDefineMetaClassAndStructors(MesonMmc, IOService)
+      | ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSMetaClass.h:2330:2: note: expanded from macro 'OSDefineMetaClassAndStructors'
+ 2330 |         OSDefineMetaClassAndStructorsWithInit(className,            \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSMetaClass.h:2164:2: note: expanded from macro 'OSDefineMetaClassAndStructorsWithInit'
+ 2164 |         OSDefineDefaultStructors(className, superclassName)
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSMetaClass.h:2120:2: note: expanded from macro 'OSDefineDefaultStructors'
+ 2120 |         OSDefineOperatorMethods(className)
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/libkern/libkern/c++/OSMetaClass.h:2079:9: note: expanded from macro 'OSDefineOperatorMethods'
+ 2079 |         static KALLOC_TYPE_DEFINE(className ## _ktv, className,     \
+      |                ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:456:2: note: expanded from macro 'KALLOC_TYPE_DEFINE'
+  456 |         _KALLOC_TYPE_DEFINE(var, type, flags); \
+      |         ^
+/root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/tree/build/xnu/ios-obj/EXPORT_HDRS/osfmk/kern/kalloc.h:1549:2: note: expanded from macro '_KALLOC_TYPE_DEFINE'
+ 1549 |         } };                                                            \
+      |         ^
+13 errors generated.

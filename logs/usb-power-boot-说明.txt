@@ -1,0 +1,59 @@
+X96max+ USB 供电直通启动对照实验 —— 说明
+日期：2026-11-29
+执行：lingling 上的本地 AI agent（老板配合：插线/拔线、UAC 已不再需要）
+原则：纯观察。全程未向盒子发送任何字符（不发回车/空格/Ctrl+C），未运行 fastboot，未动 Zadig，未改任何软件或驱动。
+
+一、结果（对应任务书第 3 节）
+- **终点 = 第 1 种：启动成功。** 盒子在 USB 单独供电、不进 fastboot、不打断 autoboot 的情况下，正常走完 cfgload 链，内核启动、挂载 eMMC、进入 Android 用户空间，`sys.boot_completed=1`。
+- **没有出现 `aml_emmc_clktree_init` 的 WARNING**（全日志 0 次）。
+  - 全日志唯一的 WARNING 是 `[45.249115@3]d WARNING: CPU: 3 PID: 4425 at net/wireless/nl80211.c:2599 nl80211_send_chandef+0x12c/0x138`，属 WiFi（8822cs）通道定义打印，与 eMMC/供电无关，且出现在系统基本起来之后。
+- 与上一轮的关键对照：上一轮在 `[1.695s]` 卡在 `aml_emmc_clktree_init`；本轮同一时间段的 eMMC 初始化是正常走完的：
+  - `[1.798412] meson-mmc: mmc driver version: 3.02 ...`
+  - `[1.841805] meson-mmc: meson_mmc_probe() : success!`
+  - `[1.937769] meson-mmc: emmc: clk 199999997 tuning start`
+  - `[4.722932] mmcblk0: emmc:0001 BWBD3R 29.1 GiB`
+  - `[4.684971] Freeing unused kernel memory: 4608K`
+  - `[39.251913] init: processing action (sys.boot_completed=1)`
+
+二、实验条件与变量
+- 供电：公对公线插盒子蓝色 USB 3.0 口，盒子单独由该线供电，未插 DC —— 与上一轮相同。
+- 唯一改变的变量：**不进 U-Boot 提示符、不进 fastboot**，让 1 秒 autoboot 倒计时自己走完。
+- 串口：COM5（CH340，115200 8N1，无流控，DTR/RTS 关闭），只接收、不发送。
+- 盒子从断电状态开始（线先不插盒子端），插上即上电。
+
+三、PC 侧插口拓扑（任务书要求写清）
+- 盒子这端（A-A 线）插在 PC **主板直插的 USB 3.0 口**，不经过任何外接 hub。
+  - 依据：上一轮盒子枚举位置是 `Port_#0007.Hub_#0001`，与 CH340 的 `Port_#0005.Hub_#0001` 同一个根集线器；该根集线器是 `USB\ROOT_HUB30\5&4087D53&0&0`（主板 AMD USB 3.0 控制器，PCI 1022:43D5），即主板原生口。
+  - 本轮按老板确认，电脑端保持上一轮同一个物理口未换；直通启动时盒子不进 USB 设备模式，因此本轮无法再从设备管理器读它的 LocationInfo，这一点如实说明。
+- 串口 CH340 位置：`Port_#0005.Hub_#0001`，父设备 `USB\ROOT_HUB30\5&4087D53&0&0`。
+
+四、时间线与通电时长
+- 14:32:30 开始串口记录（纯接收，脚本保证零字节发送）。
+- 约 14:32:52 老板插线（盒子上电）= 计时起点。
+- 14:32:54 `Hit Enter or space or Ctrl+C` 倒计时出现，**未发送任何按键**。
+- 14:32:55 进入正常启动链（`Booting Android Image` / `reading cfgload`），未被打断。
+- 14:32:56 `Starting kernel ...`。
+- 14:33:02 进入用户空间（init）。
+- 14:33:31 `sys.boot_completed=1`（内核时间 39.25s）。
+- 14:34:28 日志最后一条（内核时间 91.08s），系统持续正常运行。
+- 约 14:34:40 老板拔线断电。
+- **总通电时长约 1 分 50 秒**（约 108 秒），在 4 分钟散热上限内。
+
+五、发热与异味
+- 老板确认：外壳发热正常，无异常发烫，无异味/烧焦味。
+
+六、合规性自查（对照任务书第 4 节）
+- 未发送任何字符（脚本无任何 `Write` 调用；日志里没有我们制造的 CR/命令回显）。
+- 未打断 autoboot（倒计时完整走完，串口可见正常启动链）。
+- 未运行 fastboot 任何子命令；未动 Zadig；未装/改软件或驱动。
+- 未换 PC 侧 USB 口/hub、未加 DC 电源、未换线；3.3V 未接，UART 保持原状。
+
+七、交付物
+- `serial-20261129-usb-power-boot.log` —— 原始串口日志（164,887 字节，未删改，内核跑到 91.08s）
+- `serial-20261129-usb-power-boot-meta.log` —— 阶段标记（OPEN / AUTOBOOT WINDOW / BOOT CHAIN / KERNEL START / USERSPACE / CLOSE）
+- `serial-passive.ps1` —— 本轮使用的纯接收脚本（可复核：全文无写串口操作）
+- 本文件 —— 说明
+
+八、初步判读（仅供老板与 Muse 参考，正式分析以他们为准）
+- 同一供电条件（USB 单独供电、同一 PC 口），只是不进 fastboot，就能完整启动到 Android，且原卡死点（约 1.7s 的 eMMC 初始化）正常通过 → 指向**假设二**方向：问题更可能出在“先进 fastboot 再 continue”这条路径留下的状态，而不是 USB 供电本身不足。
+- 但本轮只做了 1 次直通启动，样本量为 1；若要更稳，可再做 1 次直通对照，以及 1 次“进 fastboot 后不 continue、直接断电重启”的对照，进一步收窄变量。

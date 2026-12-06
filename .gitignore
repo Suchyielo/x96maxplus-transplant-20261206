@@ -1,0 +1,10 @@
+*.img
+*.img.gz
+*.ipsw
+*.macho
+*.json.prelinked
+*.dbr
+*.bin
+*.efi
+*.a
+*.o

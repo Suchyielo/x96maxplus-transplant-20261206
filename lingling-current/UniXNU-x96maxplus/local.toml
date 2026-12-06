@@ -1,0 +1,35 @@
+# Local module overrides for this device (mechanism: docs/building.md
+# "Local modules", priority 4 — device-repository local.toml; feeds.py
+# read_sources() applies these [[source]] entries last, so they win over
+# the catalog's git pins, and `unixnu status` marks them as local).
+#
+# ArmCpu: our fork adds a GICv2 backend (S905X3 has a GICv2; upstream
+# ArmCpu is GICv3-only — notes/23). Precedent: the alioth devices ship a
+# forked ArmCpu too, but pass it via --local-module on the command line,
+# which their own record flags as unrecorded/improvisable; we record the
+# override here instead so any build of this device repo uses the fork.
+# Path is relative to this device repository, matching the sibling
+# layout used on both build hosts (Muse VM and lingling WSL).
+[[source]]
+kind = "driver"
+name = "ArmCpu"
+local = "../ArmCpu-x96maxplus"
+
+# RamBlock: diagnostics fork (NRB-DIAG IOLog in start() and the
+# storage virtuals) to locate the Probe K2 silent no-show
+# (notes/40, E0061/F0052). Behavior unchanged; drop after WP12b
+# is device-verified.
+[[source]]
+kind = "driver"
+name = "RamBlock"
+local = "../RamBlock-x96maxplus"
+
+# MesonMmc: our Meson SM1 SD/eMMC host block driver (WP12c-1,
+# transplant notes/46+47). New component: the build tree's
+# components.toml needs the matching [[component]] entry (the
+# round-11 task book carries its exact text); this override
+# supplies the source from the sibling directory.
+[[source]]
+kind = "driver"
+name = "MesonMmc"
+local = "../MesonMmc-x96maxplus"

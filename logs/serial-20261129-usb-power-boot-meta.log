@@ -1,0 +1,8 @@
+[14:32:30.287] OPEN COM5 115200 8N1 no-flow DTR/RTS off; PASSIVE (zero bytes sent); raw=D:\caogao\serial-20261129-usb-power-boot.log; duration=240s
+[14:32:30.302] READY: waiting for power-on. Do NOT send anything.
+[14:32:54.166] AUTOBOOT WINDOW seen (no key sent)
+[14:32:55.596] BOOT CHAIN: autoboot proceeded without interruption
+[14:32:56.458] KERNEL START
+[14:33:02.230] USERSPACE MARKER seen (init/userspace reached)
+[14:34:33.699] STOP FILE SEEN - graceful stop
+[14:34:33.700] CLOSE: 164887 bytes captured, hitEnter=True, bootChain=True, kernelStart=True, warning=False, userspace=True, maxKernelT=91.081s

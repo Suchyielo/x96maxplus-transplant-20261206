@@ -1,0 +1,28 @@
+A. scripts
+  PASS cfgload md5 55eac14fb9284fa201f570247b5dc5ef
+  PASS cfgload uImage magic/type 
+  PASS cfgload header crc 
+  PASS cfgload data crc 
+  PASS cfgload amlogic prefix 
+  PASS cfgload banner 
+  PASS uxcfg2 md5 8934170de2d480d456de77dc0ad118e1
+  PASS uxcfg2 uImage magic/type 
+  PASS uxcfg2 header crc 
+  PASS uxcfg2 data crc 
+  PASS uxcfg2 amlogic prefix 
+  PASS uxcfg2 banner 
+B. dtb
+  PASS uxdtb md5 b3d56cc0c9603ee3d9dcde5f1e5dc7cc
+  PASS uxdtb FDT magic 
+C. boot image header
+Traceback (most recent call last):
+  File "/home/hatch/workspace/X96max+-transplant-appletv/work/probeL1build/l1a/verify_package_l1a.py", line 54, in <module>
+    ref = REFIMG.read_bytes()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1021, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/X96max+-transplant-appletv/work/src/uefi-x96maxplus/Mu-x96maxplus.img'

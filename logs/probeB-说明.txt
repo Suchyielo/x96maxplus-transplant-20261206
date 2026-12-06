@@ -1,0 +1,77 @@
+探针 B —— pagesize 4096 接受度测试（SD 卡 cfgload 链）说明
+日期：2026-11-29
+执行：lingling 上的本地 AI agent（老板配合：插拔卡、插拔线）
+原则：全程未向盒子发送任何字符（不进提示符、不发回车/命令）；未写 eMMC/CE_FLASH；未改 env；未装任何软件。
+
+一、结论（一句话）
+**两遍都成功：页 2048 与页 4096 的 uxboot.img 都被本机 U-Boot 2015.01 的 bootm 接受，stub 均打印 `UXSTUB-OK layer1-handoff` / `FDT=0x000000001ffe5000` / `UXSTUB-DONE spinning`。** 同时，整条 SD cfgload 第 1 层链（cfgload → uxcfg2 → bootm → 非 Linux 载荷 → x0 传 FDT）首次全线实证。
+
+二、两遍的完整链路（两边输出逐行一致）
+```
+=== UX SD STAGE1 (devnr=0 partnr=1) ===
+ux stage2 loaded
+=== UX STAGE2 ===
+ux dtb ok
+ux image ok
+## Booting Android Image at 0x01080000 ...
+   Uncompressing Kernel Image ... OK
+   Loading Ramdisk to d3e4b000, end d3e4b200 ... OK
+   Loading Device Tree to 000000001ffe5000, end 000000001ffff2dd ... OK
+Starting kernel ...
+UXSTUB-OK layer1-handoff
+FDT=0x000000001ffe5000
+UXSTUB-DONE spinning
+```
+- 第 1 遍 uboot time: 6,606,532 us；第 2 遍 6,613,671 us。
+- 两遍 `FDT=0x000000001ffe5000` 完全一致。
+- bootm 段有一行 `No androidboot.dtbo_idx configured / And no dtbos will be applied`，是 stub 的 Android 镜像头没带 dtbo_idx 所致，属正常；DT 仍正常交接。
+- 全程没有出现 bootm 报错、Bad Magic、Wrong Image、或回落 LOS。
+
+三、每遍卡上 4 个文件的 md5（实测）
+| 文件 | 第 1 遍 (p2048) | 第 2 遍 (p4096) |
+| --- | --- | --- |
+| cfgload | 8f3d22a2f027f069288639d3b7f31e26 (286B) | 同上 |
+| uxcfg2 | 7c174e5766f4733d5804ea0424c67fb3 (351B) | 同上 |
+| uxdtb.img | b3d56cc0c9603ee3d9dcde5f1e5dc7cc (94,504B) | 同上 |
+| uxboot.img | 9fe3283b32b4e850cd73c7f317b27292 (6,144B, p2048) | 0463dae856bdaf1301b4f2958278d5e6 (12,288B, p4096) |
+
+四、重要偏差：cfgload / uxcfg2 曾按 Amlogic 私有格式修正（已获老板授权）
+- 现象：直接用 Muse 原包（cfgload 278B / uxcfg2 343B）时，U-Boot 能读到 cfgload（“278 bytes read”），但 `## Executing script at 01080000` 之后**没有任何输出**，链静默回落到 eMMC LOS。
+- 定位：本机 autoscr 要求 Amlogic 私有脚本格式：
+  `uImage 头(64B) + [BE32 文本长度][4×00] + 文本`。
+  对照证据：实机跑通过的 LOS cfgload（282B）`ih_size=218`，0x40 处是 `00 00 00 D2 00 00 00 00` 再跟 210B 文本；而 Muse 的 cfgload（278B）`ih_size=214`，0x40 直接是 `echo ...`（标准 uImage script，缺这 8 字节头）。uxcfg2 同样缺。
+- 处理：老板授权后，我在本地给两个脚本加上 8 字节头，并重算 `ih_size` / `ih_dcrc` / `ih_hcrc`（文本内容一字未改）；CRC 实现先用 LOS cfgload 的原 CRC 反向校验通过后再应用。修正后：cfgload 286B、uxcfg2 351B（md5 见上表）。
+- **建议**：Muse 侧打包工具需要输出带这层 Amlogic 脚本头的镜像（否则在本机 U-Boot 上会被静默忽略）。
+
+五、通电时长与发热
+- 第 1 遍：约 15:58:33 上电 → 约 15:59:20 断电，通电约 50 秒。
+- 第 2 遍：约 16:01:21 上电 → 约 16:02:10 断电，通电约 50 秒。
+- 老板确认：两遍发热正常，无异常，无异味。
+
+六、卡与过程中的异常（如实记录）
+- 卡：一张 29.1 GB microSD（标卷 X96LOS，MBR，第一个分区 512MB FAT32）。老板确认可用并可格式化。
+- 卡上原有旧 SD RESCUE 链（cfgload/cfgload2/aml_autoscript/dtb.img），开工前已备份到 `D:\caogao\uxprobeB\backup-E-root\`。
+- 过程波折：
+  1. 第一次上电时卡在盒子槽里接触不良，U-Boot 在 mmcinfo 阶段卡住（`card in` + 3 行 co-phase 后无输出）；重新插紧后正常识别（29.1 GiB、4-bit、40MHz）。
+  2. PC 侧读卡器不稳定，写入未真正落盘，导致卡上 FAT 损坏（U-Boot 报 `** Unable to read file cfgload **`）。用 `chkdsk /f` 修复后仍残留一个删不掉的畸形目录项，经老板同意把 512MB 分区**快速格式化为 FAT32**（标卷 X96LOS）。
+  3. 之后用 write-through + Flush(true) 写回 4 个文件、回读校验 md5、`Write-VolumeCache` 刷盘并安全弹出，再上盒子——两遍均一次成功。
+- 失败尝试的原始日志已保留：`serial-20261129-probeB-p2048-attempt1/2/3.log`（分别对应：SD 初始化卡住、脚本缺头静默不执行、FAT 损坏读不到文件）。
+
+七、合规自查（对照任务书第 5 节）
+- 未发回车/空格/Ctrl+C，未进 U-Boot 提示符，未发任何 U-Boot 命令（两遍日志里没有任何我们制造的输入）。
+- 未写 eMMC、未动 CE_FLASH、未改 env；PC 侧未装软件/驱动。
+- 卡上只放了 4 个规定文件并替换 uxboot.img；因 FAT 损坏经批准格式化过一次分区（内容仅测试文件，源文件在电脑、旧 rescue 文件有备份）。
+- 3.3V 未接，UART 保持现状。
+
+八、交付物
+- `serial-20261129-probeB-p2048.log` / `-meta.log` —— 第 1 遍原始串口（11,690B）
+- `serial-20261129-probeB-p4096.log` / `-meta.log` —— 第 2 遍原始串口（11,689B）
+- `serial-20261129-probeB-p2048-attempt1/2/3*.log` —— 失败的中间尝试（未删改）
+- `D:\caogao\uxprobeB\` —— 原始 zip 解包（含 README、源文件、备份、`fixed\` 修正版脚本）
+- `D:\caogao\add-aml-header.ps1` —— 加 Amlogic 脚本头的工具（含 CRC 校验）
+- 本文件 —— 说明
+
+九、判读（供老板与 Muse）
+- 两遍都出现 `UXSTUB-OK` → **页 4096 被接受**，设备配置可沿用 UniXNU 默认 4096。
+- 该结果同时证明 SD cfgload 第 1 层链（脚本 → bootm → 非 Linux 载荷 → x0=FDT 1ffe5000）可用。
+- 唯一需要 Muse 修的是打包格式（Amlogic 8 字节脚本头），与页大小无关。

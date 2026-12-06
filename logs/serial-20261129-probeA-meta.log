@@ -1,0 +1,62 @@
+[14:48:23.645] PASS 1 START: OPEN COM5 115200 8N1 no-flow DTR/RTS off; raw=D:\caogao\serial-20261129-probeA.log (append); max=150s
+[14:48:23.665] PASS 1: whitelist = fatload mmc 1:15 1000000 losdtb.img | fdt addr 1000000 | fdt print /chosen | fatload mmc 1:15 1080000 losboot.img | bootm start | bootm loados | bootm ramdisk | bootm fdt
+[14:48:23.667] PASS 1: READY - waiting for power-on; will send CR once at 'Hit Enter'
+[14:49:59.038] PASS 1: SENT CR on 'Hit Enter' (autoboot window)
+[14:49:59.236] PASS 1: SENT extra CR
+[14:49:59.421] PASS 1: SENT extra CR
+[14:49:59.828] PASS 1: PROMPT DETECTED
+[14:50:00.237] PASS 1 STEP 1: SEND 'fatload mmc 1:15 1000000 losdtb.img'
+[14:50:00.664] PASS 1 STEP 1: OK in 0.4s
+[14:50:00.668] PASS 1 STEP 2: SEND 'fdt addr 1000000'
+[14:50:00.669] PASS 1 STEP 2: OK in 0.0s
+[14:50:00.671] PASS 1 STEP 3: SEND 'fdt print /chosen'
+[14:50:01.076] PASS 1 STEP 3: OK in 0.4s
+[14:50:01.080] PASS 1 STEP 4: SEND 'fatload mmc 1:15 1080000 losboot.img'
+[14:50:01.081] PASS 1 STEP 4: OK in 0.0s
+[14:50:01.082] PASS 1 STEP 5: SEND 'bootm start'
+[14:50:01.930] PASS 1 STEP 5: OK in 0.8s
+[14:50:01.933] PASS 1 STEP 6: SEND 'bootm loados'
+[14:50:01.935] PASS 1 STEP 6: OK in 0.0s
+[14:50:01.935] PASS 1 STEP 7: SEND 'bootm ramdisk'
+[14:50:01.937] PASS 1 STEP 7: OK in 0.0s
+[14:50:01.939] PASS 1 STEP 8: SEND 'bootm fdt'
+[14:50:02.679] PASS 1 STEP 8: OK in 0.7s
+[14:50:02.685] PASS 1: DT ADDR = 000000001ffe5000
+[14:50:02.686] PASS 1 EXTRA: SEND 'fdt addr 000000001ffe5000'
+[14:50:02.687] PASS 1 EXTRA: OK in 0.0s
+[14:50:02.688] PASS 1 EXTRA: SEND 'fdt print /chosen'
+[14:50:02.689] PASS 1 EXTRA: OK in 0.0s
+[14:50:02.690] PASS 1: RAMDISK d3cb6000 -> d3e4c436
+[14:50:02.690] PASS 1: COMMAND SEQUENCE DONE
+[14:50:05.711] PASS 1 CLOSE: 11347 bytes total this run; sent=fatload mmc 1:15 1000000 losdtb.img ; fdt addr 1000000 ; fdt print /chosen ; fatload mmc 1:15 1080000 losboot.img ; bootm start ; bootm loados ; bootm ramdisk ; bootm fdt ; fdt addr 000000001ffe5000 ; fdt print /chosen
+[14:54:35.226] PASS 2 START: OPEN COM5 115200 8N1 no-flow DTR/RTS off; raw=D:\caogao\serial-20261129-probeA.log (append); max=150s
+[14:54:35.245] PASS 2: whitelist = fatload mmc 1:15 1000000 dtb.img | fdt addr 1000000 | fdt print /chosen | fatload mmc 1:15 1080000 losboot.img | bootm start | bootm loados | bootm ramdisk | bootm fdt
+[14:54:35.248] PASS 2: READY - waiting for power-on; will send CR once at 'Hit Enter'
+[14:55:01.394] PASS 2: SENT CR on 'Hit Enter' (autoboot window)
+[14:55:01.604] PASS 2: SENT extra CR
+[14:55:01.758] PASS 2: SENT extra CR
+[14:55:02.178] PASS 2: PROMPT DETECTED
+[14:55:02.601] PASS 2 STEP 1: SEND 'fatload mmc 1:15 1000000 dtb.img'
+[14:55:03.026] PASS 2 STEP 1: OK in 0.4s
+[14:55:03.030] PASS 2 STEP 2: SEND 'fdt addr 1000000'
+[14:55:03.437] PASS 2 STEP 2: OK in 0.4s
+[14:55:03.442] PASS 2 STEP 3: SEND 'fdt print /chosen'
+[14:55:03.844] PASS 2 STEP 3: OK in 0.4s
+[14:55:03.848] PASS 2 STEP 4: SEND 'fatload mmc 1:15 1080000 losboot.img'
+[14:55:04.559] PASS 2 STEP 4: OK in 0.7s
+[14:55:04.562] PASS 2 STEP 5: SEND 'bootm start'
+[14:55:05.088] PASS 2 STEP 5: OK in 0.5s
+[14:55:05.092] PASS 2 STEP 6: SEND 'bootm loados'
+[14:55:05.839] PASS 2 STEP 6: OK in 0.7s
+[14:55:05.843] PASS 2 STEP 7: SEND 'bootm ramdisk'
+[14:55:06.245] PASS 2 STEP 7: OK in 0.4s
+[14:55:06.252] PASS 2: RAMDISK d3cb6000 -> d3e4c436
+[14:55:06.253] PASS 2 STEP 8: SEND 'bootm fdt'
+[14:55:06.650] PASS 2 STEP 8: OK in 0.4s
+[14:55:06.654] PASS 2: DT ADDR = 000000001ffeb000
+[14:55:06.655] PASS 2 EXTRA: SEND 'fdt addr 000000001ffeb000'
+[14:55:07.039] PASS 2 EXTRA: OK in 0.4s
+[14:55:07.040] PASS 2 EXTRA: SEND 'fdt print /chosen'
+[14:55:07.460] PASS 2 EXTRA: OK in 0.4s
+[14:55:07.464] PASS 2: COMMAND SEQUENCE DONE
+[14:55:10.469] PASS 2 CLOSE: 11267 bytes total this run; sent=fatload mmc 1:15 1000000 dtb.img ; fdt addr 1000000 ; fdt print /chosen ; fatload mmc 1:15 1080000 losboot.img ; bootm start ; bootm loados ; bootm ramdisk ; bootm fdt ; fdt addr 000000001ffeb000 ; fdt print /chosen

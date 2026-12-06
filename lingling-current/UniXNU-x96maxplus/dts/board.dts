@@ -1,0 +1,17 @@
+// X96max+ board (Q5X3_141 V4.0, S905X3, 4+32) — board half of the
+// UniXNU device description. DRAM: one contiguous range, 3928 MiB
+// usable per BL2 training (E0025); the boot chain's carve-outs are
+// firmware business, not memory-node business (devicetree.py requires
+// exactly one memory range).
+/dts-v1/;
+/include/ "sm1.dtsi"
+
+/ {
+	model = "X96max+ (Q5X3_141 V4.0)";
+	compatible = "x96maxplus,sm1", "amlogic,sm1";
+
+	memory@0 {
+		device_type = "memory";
+		reg = <0 0 0 0xf5800000>;
+	};
+};

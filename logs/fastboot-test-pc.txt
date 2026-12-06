@@ -1,0 +1,52 @@
+fastboot --version
+fastboot version 37.0.1-15733141
+Installed as D:\opoocode\X96max+\tools\platform-tools\fastboot.exe
+
+===== ROUND usb2 (USB 2.0 black port) =====
+[13:49:07] fastboot devices => ''
+[13:49:09] fastboot devices => ''
+[13:49:11] fastboot devices => ''
+[13:49:13] fastboot devices => ''
+[13:49:15] fastboot devices => ''
+[13:49:18] fastboot devices => ''
+[13:49:20] fastboot devices => ''
+[13:49:22] fastboot devices => ''
+[13:49:24] fastboot devices => ''
+[13:49:26] fastboot devices => ''
+FOUND=False
+ROUND usb2 RESULT: fastboot devices empty for 20s; no VID_1B8E, no new device in Device Manager; U-Boot serial printed 'g_dnl_register: g_dnl_driver.name = usb_dnl_fastboot' then silent.
+===== ROUND usb3 (USB 3.0 blue port) =====
+[13:50:34] fastboot devices => ''
+[13:50:37] fastboot devices => ''
+[13:50:39] fastboot devices => ''
+[13:50:41] fastboot devices => ''
+[13:50:43] fastboot devices => ''
+[13:50:45] fastboot devices => ''
+[13:50:47] fastboot devices => ''
+[13:50:49] fastboot devices => ''
+[13:50:51] fastboot devices => ''
+[13:50:53] fastboot devices => ''
+FOUND=False
+
+===== ROUND usb2 (USB 2.0 black port) - RESULT =====
+fastboot devices: empty for 20s (10 polls, 13:49:07-13:49:26).
+Device Manager: no new device; no VID_1B8E; no VID_18D1; no problem device (only pre-existing PS/2 errors).
+Serial after 'fastboot': only 'g_dnl_register: g_dnl_driver.name = usb_dnl_fastboot', then silent (no USB RESET / SPEED ENUM).
+Boot-time USB burn probe: 'InUsbBurn / noSof / sof timeout' (no SOF from PC).
+
+===== ROUND usb3 (USB 3.0 blue port) - RESULT =====
+fastboot devices: empty for 20s (10 polls, 13:50:34-13:50:53), and still empty at 13:52:03.
+Device Manager: NEW device appeared during this round:
+  InstanceId      : USB\VID_18D1&PID_0D02\6&3AF0F9CE&0&7
+  Status          : Error, Problem Code 28 (CM_PROB_FAILED_INSTALL) - drivers not installed
+  Hardware IDs    : USB\VID_18D1&PID_0D02&REV_9999 ; USB\VID_18D1&PID_0D02
+  Compatible IDs  : USB\COMPAT_VID_18D1&Class_FF&SubClass_42&Prot_03 ; ...Class_FF&SubClass_42 ; ...Class_FF ; USB\Class_FF&SubClass_42&Prot_03 ; ...
+  Location        : Port_#0007.Hub_#0001 (same hub as CH340 on port 5)
+  LastArrivalDate : 2026-11-29 13:50:43
+  Note: VID_18D1 = Google; PID_0D02 = Android fastboot/bootloader interface; class FF/42/03 = fastboot.
+Serial after 'fastboot': 'g_dnl_register: g_dnl_driver.name = usb_dnl_fastboot' then 4x 'USB RESET' + 4x 'SPEED ENUM' + 2x 'sof timeout, reset usb phy tuning'.
+Boot-time USB burn probe: 'InUsbBurn / [MSG]sof / Set Addr 10 / Get DT cfg x3 / Try connect time out' (PC host did SOF + SET_ADDRESS + GET_DESCRIPTOR).
+
+Interpretation (facts only, formal analysis by boss/Muse):
+- Black USB2.0 port: no electrical/USB activity at U-Boot; nothing on PC.
+- Blue USB3.0 port: USB layer works; Windows sees a Google/Android fastboot device, but no driver is bound (Code 28), so fastboot.exe cannot list or talk to it. No driver was installed (per task rules).

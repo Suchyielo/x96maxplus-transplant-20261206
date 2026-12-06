@@ -1,0 +1,4 @@
+sheng-platform-power.patch
+sm1-platform-sleep-hook.patch
+sm1-meson-uart-console.patch
+sm1-storage-provider-stubs.patch

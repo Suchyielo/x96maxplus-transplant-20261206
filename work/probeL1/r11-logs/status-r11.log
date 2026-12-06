@@ -1,0 +1,104 @@
+unixnu: on Linux the kernel step uses the toolchain of scripts/linux/setup-toolchain.py; --skip-setup and seed-data-grow need macOS hdiutil
+device   /root/unixnu-build/UniXNU-x96maxplus (x96maxplus)
+output   /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus
+config   /root/unixnu-build/UniXNU/out/x96maxplus/ipados-17.7.11-21H461/x96maxplus/.config
+profile  arch                     /root/unixnu-build/UniXNU/profiles/arch/arm64
+profile  soc                      /root/unixnu-build/UniXNU-s905x3-common
+profile  os                       /root/unixnu-build/UniXNU/profiles/os/ipados-17.7.11-21H461
+profile  device                   /root/unixnu-build/UniXNU-x96maxplus
+component ArmCpu                  arm64
+component ArmDTPlatform           arm64
+component DarwinBoot              firmware
+component MesonMmc                storage
+component RamBlock                storage
+component SoftwareAES             os
+component XnuPrelink              tool
+patch    01 /root/unixnu-build/UniXNU/patches/xnu/apple-only-cpu-tunables.patch
+patch    02 /root/unixnu-build/UniXNU/patches/xnu/architectural-timer-entry.patch
+patch    03 /root/unixnu-build/UniXNU/patches/xnu/armvirt-platform-personality.patch
+patch    04 /root/unixnu-build/UniXNU/patches/xnu/cxx-flag-dependencies.patch
+patch    05 /root/unixnu-build/UniXNU/patches/xnu/disabled-deferred-reclaim.patch
+patch    06 /root/unixnu-build/UniXNU/patches/xnu/external-archive-dependencies.patch
+patch    07 /root/unixnu-build/UniXNU/patches/xnu/kernel-sdk-root.patch
+patch    08 /root/unixnu-build/UniXNU/patches/xnu/local-availability.patch
+patch    09 /root/unixnu-build/UniXNU/patches/xnu/mockfs-intermediate-lookup.patch
+patch    10 /root/unixnu-build/UniXNU/patches/xnu/mockfs-memory-device-width.patch
+patch    11 /root/unixnu-build/UniXNU/patches/xnu/mockfs-statfs.patch
+patch    12 /root/unixnu-build/UniXNU/patches/xnu/mockfs-test-file.patch
+patch    13 /root/unixnu-build/UniXNU/patches/xnu/mockfs-typed-allocation.patch
+patch    14 /root/unixnu-build/UniXNU/patches/xnu/native-4k-bootstrap-capacity.patch
+patch    15 /root/unixnu-build/UniXNU/patches/xnu/native-4k-signature-hash-cache.patch
+patch    16 /root/unixnu-build/UniXNU/patches/xnu/native-4k-user-abi.patch
+patch    17 /root/unixnu-build/UniXNU/patches/xnu/native-aes-personality.patch
+patch    18 /root/unixnu-build/UniXNU/patches/xnu/native-arm-pan.patch
+patch    19 /root/unixnu-build/UniXNU/patches/xnu/native-dt-panic-region.patch
+patch    20 /root/unixnu-build/UniXNU/patches/xnu/native-lookup-trace.patch
+patch    21 /root/unixnu-build/UniXNU/patches/xnu/native-priv-work-interval.patch
+patch    22 /root/unixnu-build/UniXNU/patches/xnu/native-quiet-managed-page-report.patch
+patch    23 /root/unixnu-build/UniXNU/patches/xnu/native-text-fixup.patch
+patch    24 /root/unixnu-build/UniXNU/patches/xnu/native-trust-cache-runtime.patch
+patch    25 /root/unixnu-build/UniXNU/patches/xnu/native-union-getattrlistbulk.patch
+patch    26 /root/unixnu-build/UniXNU/patches/xnu/native-union-lower-directory.patch
+patch    27 /root/unixnu-build/UniXNU/patches/xnu/native-work-interval-soft-fail.patch
+patch    28 /root/unixnu-build/UniXNU/patches/xnu/native-work-interval-trace.patch
+patch    29 /root/unixnu-build/UniXNU/patches/xnu/native-work-interval-instance.patch
+patch    30 /root/unixnu-build/UniXNU/patches/xnu/non-apple-cache-monitor.patch
+patch    31 /root/unixnu-build/UniXNU/patches/xnu/non-apple-iommu-bootstrap.patch
+patch    32 /root/unixnu-build/UniXNU/patches/xnu/non-apple-pmap-field.patch
+patch    33 /root/unixnu-build/UniXNU/patches/xnu/null-root-media.patch
+patch    34 /root/unixnu-build/UniXNU/patches/xnu/offline-component-load-probes.patch
+patch    35 /root/unixnu-build/UniXNU/patches/xnu/offline-legacy-start.patch
+patch    36 /root/unixnu-build/UniXNU/patches/xnu/offline-native-gpu-broker.patch
+patch    37 /root/unixnu-build/UniXNU/patches/xnu/offline-owner-boot-manifest.patch
+patch    38 /root/unixnu-build/UniXNU/patches/xnu/offline-owner-cache-carrier.patch
+patch    39 /root/unixnu-build/UniXNU/patches/xnu/offline-owner-root-binding-audit.patch
+patch    40 /root/unixnu-build/UniXNU/patches/xnu/offline-owner-root-crypto-probe.patch
+patch    41 /root/unixnu-build/UniXNU/patches/xnu/offline-owner-systemos-mount.patch
+patch    42 /root/unixnu-build/UniXNU/patches/xnu/offline-owner-z-air-init.patch
+patch    43 /root/unixnu-build/UniXNU/patches/xnu/offline-pgz-alignment-probe.patch
+patch    44 /root/unixnu-build/UniXNU/patches/xnu/pgz-aligned-validation.patch
+patch    45 /root/unixnu-build/UniXNU/patches/xnu/public-entitlements-header.patch
+patch    46 /root/unixnu-build/UniXNU/patches/xnu/published-freezer-condition.patch
+patch    47 /root/unixnu-build/UniXNU/patches/xnu/source-corecrypto14-bootstrap.patch
+patch    48 /root/unixnu-build/UniXNU/patches/xnu/source-machine-layer.patch
+patch    49 /root/unixnu-build/UniXNU/patches/xnu/source-pthread-bootstrap.patch
+patch    50 /root/unixnu-build/UniXNU/patches/xnu/zzw-native-adreno-sandbox-grant.patch
+patch    51 /root/unixnu-build/UniXNU/patches/xnu/zzwb-native-sandbox-grant-set-properties.patch
+patch    52 /root/unixnu-build/UniXNU/patches/xnu/zzx-pmap-sync-64bit-pa.patch
+patch    53 /root/unixnu-build/UniXNU/patches/xnu/zzy-native-gpu-addon-mount.patch
+patch    54 /root/unixnu-build/UniXNU/patches/xnu/zzy-staged-system-apps.patch
+patch    55 /root/unixnu-build/UniXNU/patches/xnu/zzyb-native-cryptex-os-view.patch
+patch    56 /root/unixnu-build/UniXNU/patches/xnu/zzyc-owner-skip-launch-constraints.patch
+patch    57 /root/unixnu-build/UniXNU-s905x3-common/patches/xnu/sheng-platform-power.patch
+patch    58 /root/unixnu-build/UniXNU-s905x3-common/patches/xnu/sm1-platform-sleep-hook.patch
+patch    59 /root/unixnu-build/UniXNU-s905x3-common/patches/xnu/sm1-meson-uart-console.patch
+patch    60 /root/unixnu-build/UniXNU-s905x3-common/patches/xnu/sm1-storage-provider-stubs.patch
+patch    61 /root/unixnu-build/UniXNU/patches/xnu/zzz-boot-progress.patch
+patch    62 /root/unixnu-build/UniXNU/kits/XnuPrelink/patches/xnu-10063.141.1-security-init.patch
+patch    63 /root/unixnu-build/UniXNU/kits/XnuPrelink/patches/xnu-10063.141.1-sparse-index.patch
+patch    64 /root/unixnu-build/UniXNU-x96maxplus/patches/xnu/meson-mmc-personality.patch
+driver   ArmCpu                   local (feeds) (not a git work tree)
+driver   ArmDTPlatform            base
+driver   DarwinBoot               base
+driver   MesonMmc                 local (feeds) (not a git work tree)
+driver   RamBlock                 local (feeds) (not a git work tree)
+driver   SoftwareAES              base
+kit      XnuPrelink               base
+package  main                     base
+patch    libpthread               base
+patch    mesa                     base
+patch    xnu                      device
+patch    xnu-12377                base
+refer    AvailabilityVersions     git pinned 933f9360f1b7
+refer    IOStorageFamily          git pinned e45fbe30a787
+refer    corecrypto-2023          git pinned 11fba65b12d8
+refer    edk2                     git pinned cfb93724a06f
+refer    libdispatch              git pinned 30fe6a7d9453
+refer    libplatform              git pinned a00a4cc36da2
+refer    libpthread               git pinned c0e60fb5ecfc
+refer    xnu                      git pinned d8b80295118e
+soc      sm1                      local (feeds) (not a git work tree)
+
+not reproducible: 4 local source(s) are not pinned by unixnu.lock
+
+rc=0

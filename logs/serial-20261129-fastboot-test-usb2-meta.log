@@ -1,0 +1,9 @@
+[13:47:57.072] ROUND usb2: OPEN COM5 115200 8N1 no-flow DTR/RTS off; raw=D:\caogao\serial-20261129-fastboot-test-usb2.log; duration=200s
+[13:47:57.084] READY: waiting for power-on. CR on 'Hit Enter'; then exactly one 'fastboot' at prompt.
+[13:48:53.307] SENT CR on 'Hit Enter' (autoboot window)
+[13:48:53.491] SENT extra CR
+[13:48:53.663] SENT extra CR
+[13:48:54.050] PROMPT DETECTED: g12a_u212_v1#
+[13:48:54.209] SENT U-BOOT COMMAND: fastboot (only command this round)
+[13:49:35.972] STOP FILE SEEN - graceful stop
+[13:49:35.973] CLOSE round usb2: 11025 bytes captured, fastbootSent=True, phase=fastboot

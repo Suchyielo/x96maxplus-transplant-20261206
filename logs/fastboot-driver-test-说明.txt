@@ -1,0 +1,59 @@
+X96max+ fastboot 驱动绑定与复测 —— 过程说明
+日期：2026-11-29
+执行：lingling 上的本地 AI agent（老板手动配合：UAC、点 Install Driver、插拔双公线）
+范围：只给 VID_18D1 / PID_0D02 一个设备装 WinUSB；盒子侧只发 `fastboot` 一条命令；PC 侧只用 `devices` / `getvar` / `continue`。
+
+一、结论（先看这里）
+- **WinUSB 绑定成功。** 设备 `USB\VID_18D1&PID_0D02\1234567890` 从 Code 28（无驱动）变为 Status OK，Class=USBDevice，Service=WinUSB，Provider=libwdi，驱动版本 6.1.7600.16385。
+- **fastboot 通道打通。** `fastboot devices` 返回 `1234567890    fastboot`；`fastboot getvar all` 完整返回（0.968s）；`fastboot continue` 返回 `Resuming boot OKAY`。
+- **但 continue 后内核没起来。** 串口显示内核启动到 `[1.695s]`，在 `aml_emmc_clktree_init` 打了一条 WARNING + 寄存器转储，然后串口再无输出（疑似卡死）。这是盒子/镜像侧现象，与驱动绑定无关。
+- 全程未执行任何写/擦除/oem/boot/set_active/update 命令；未动 CH340；未装 Zadig 以外的软件。
+
+二、驱动与设备状态
+- 安装前：Zadig 里设备名 `USB download gadget`，USB ID `18D1` / `0D02`，当前驱动 `(NONE)`，目标 `WinUSB (v6.1.7600.16385)`；Windows 侧 Code 28 / CM_PROB_FAILED_INSTALL。
+- 安装后：Status=OK，Problem=CM_PROB_NONE，Class=USBDevice，Service=WinUSB，Provider=libwdi，Version=6.1.7600.16385，InstanceId=`USB\VID_18D1&PID_0D02\1234567890`。
+- 断电后复核：设备节点 Present=False，但驱动绑定仍保留（Service/Provider/Version 不变），下次上电进 fastboot 应自动套用。
+
+三、getvar all 要点（完整输出见 fastboot-driver-test-pc.txt）
+- version-bootloader: U-Boot 2015.01；product: franklin；variant: US；hw-revision: EVT
+- secure: yes；unlocked: no  ← 对后续 `fastboot boot` / 刷写影响很大，大概率会被拒
+- max-download-size: 0x08000000（128 MB）
+- 分区：boot raw 16 MB；system ext4 1.25 GB；vendor ext4 1.1 GB；odm ext4 128 MB；data ext4 约 24.5 GB
+- erase-block-size / logical-block-size: 0x2000
+
+四、时间线（关键节点）
+- 14:05:46 启动 Zadig 2.9.788（UAC 由老板确认），配置 zadig.ini：list_all=true、default_driver=WinUSB。
+- 14:09:04 第一轮：提权绑定脚本就绪，14:09:25 开始串口记录，14:10:01 在 `Hit Enter` 窗口发回车，14:10:02 发 `fastboot`。
+  - 设备以 Code 28 出现在设备管理器，但脚本读不到 Zadig 的 VID/PID 文本框 → 未点击安装，14:13 主动放弃本轮，请老板断电。
+- 修复：`GetWindowText` 跨进程读子控件返回空，改用 `WM_GETTEXT` 后读取正常（日志可见 `046D C345`、`1A86 7523` 等）。
+- 14:15:35 第二轮脚本启动，逐项试选设备并核对 USB ID。
+- 14:15:56 第二轮串口记录开始；14:16:17 命中 autoboot 窗口，14:16:18 发 `fastboot`。
+- 14:16:20 脚本核对通过：USB ID=18D1 0D02，当前 `(NONE)`，目标 WinUSB，按钮 `Install Driver`，并点击。
+  - 但 Zadig 不响应 `BM_CLICK`，也不支持 UIA InvokePattern，点击未生效 → 请老板手动点 `Install Driver`。
+- 约 14:18:1x 老板点击安装；14:18:20 安装完成对话框由脚本自动点 OK；设备变为 Status OK。
+- 14:19:26 执行 `fastboot devices` → `1234567890 fastboot`；随后 `getvar all`、`continue`。
+- 14:19:36 串口最后一行输出（内核 1.695s 处 WARNING + 寄存器转储被截断）。
+- 14:20:16 串口记录关闭，共 44144 字节。
+- 约 14:21 老板拔线断电（此时设备已在 USB 上残留为不响应节点，`getvar` 会超时）。
+
+五、异常与需要老板知道的事
+1. **本轮盒子通电约 5 分钟，超过 4 分钟散热纪律约 1 分钟。** 原因是驱动安装等待（14:16:20 点按钮 → 14:18:20 完成）叠加 getvar/continue。后续若再做，建议先确认按钮能一次点成，或把记录时长压到 3 分钟。
+2. **内核在 1.7s 卡住**：`WARNING: CPU: 3 PID: 1 at drivers/amlogic/mmc/aml_sd_emmc.c:1359 aml_emmc_clktree_init`，随后无输出。可能是该镜像在“仅 USB 供电/无 eMMC 正常初始化”条件下的问题，也可能是镜像本身问题；本次未做进一步排查（不在任务范围）。
+3. **残留设备节点**：断电前 USB 上仍挂着 18D1:0D02，`fastboot devices` 显示 `????????????`，`getvar` 会挂起。断电后节点消失，属正常。
+4. **Zadig 的 Install Driver 无法被脚本点击**（BM_CLICK 无效、无 InvokePattern），必须人工点。脚本只能在点击前核对 USB ID，这点已按任务书执行。
+5. 第一轮（14:09–14:13）因脚本读不到文本框而放弃，原始串口记录保留为 `serial-20261129-fastboot-driver-attempt1.log`。
+
+六、文件清单
+- `serial-20261129-fastboot-driver.log` —— 第二轮原始串口记录（44 KB，含完整冷启动、U-Boot、fastboot、continue 后内核日志）
+- `serial-20261129-fastboot-driver-meta.log` —— 第二轮发送/阶段标记
+- `serial-20261129-fastboot-driver-attempt1.log` / `-attempt1-meta.log` —— 第一轮（放弃）记录
+- `fastboot-driver-test-pc.txt` —— PC 侧记录：版本、devices、getvar all、continue、驱动与设备状态
+- `zadig-bind.log` —— 绑定脚本日志（含每次设备试选读到的 VID/PID、安装前核对、点击）
+- `zadig-bind.ps1` / `zadig-bind-launch.ps1` —— 绑定脚本（提权运行）
+- `zadig.ini` —— Zadig 配置（list_all、WinUSB 默认）
+- 本文件 —— 过程说明
+
+七、对后续的意义
+- fastboot 通道已经可用，以后只要盒子进 fastboot，PC 侧直接能识别，不必再装驱动。
+- `secure:yes` + `unlocked:no` 意味着 `fastboot boot` / `fastboot flash` 很可能被拒；下一步若要做启动/刷写实验，需要先解决解锁或改用 Amlogic USB Burning 方式（另行评估，不在本次范围）。
+- 内核卡死问题与 fastboot 无关，若要继续查，建议单独做一次“正常上电看是否也卡在同一处”的对照（本次未做，避免额外加热）。

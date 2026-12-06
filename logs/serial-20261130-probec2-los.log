@@ -1,0 +1,2370 @@
+SM1:BL:511f6b:81ca2f;FEAT:A0F83180:20282000;POC:F;RCY:0;EMMC:0;READ:0;0.0;CHK:0;
+bl2_stage_init 0x01
+bl2_stage_init 0x81
+hw id: 0x0001 - pwm id 0x00
+bl2_stage_init 0xc0
+bl2_stage_init 0x02
+
+L0:00000000
+L1:00000703
+L2:00008067
+L3:15000020
+S1:00000000
+B2:20282000
+B1:a0f83180
+
+TE: 134658
+
+BL2 Built : 15:21:48, Aug 28 2019. g12a g1bf2b53 - luan.yuan@droid15-sz
+
+Board ID = 1
+Set cpu clk to 24M
+Set clk81 to 24M
+Use GP1_pll as DSU clk.
+DSU clk: 1200 Mhz
+CPU clk: 1200 MHz
+Set clk81 to 166.6M
+eMMC boot @ 0
+sw8 s
+DDR driver_vesion: LPDDR4_PHY_V_0_1_18 build time: Aug 28 2019 15:21:45
+board id: 1
+Load FIP HDR from eMMC, src: 0x00010200, des: 0xfffd0000, size: 0x00004000, part: 0
+fw parse done
+Load ddrfw from eMMC, src: 0x00060200, des: 0xfffd0000, size: 0x0000c000, part: 0
+Load ddrfw from eMMC, src: 0x00038200, des: 0xfffd0000, size: 0x00004000, part: 0
+PIEI prepare done
+fastboot data load
+00000000
+emmc switch 1 ok
+ddr saved addr:00016000
+Load ddr parameter from eMMC, src: 0x02c00000, des: 0xfffd0000, size: 0x00001000, part: 0
+00000000
+emmc switch 0 ok
+fastboot data verify
+verify result: 265
+Cfg max: 5, cur: 1. Board id: 255. Force loop cfg
+DDR4 probe
+ddr clk to 912MHz
+Load ddrfw from eMMC, src: 0x00014200, des: 0xfffd0000, size: 0x0000c000, part: 0
+
+dmc_version 0001
+Check phy result
+INFO : End of initialization
+INFO : End of read enable training
+INFO : End of fine write leveling
+INFO : ERROR : Training has failed!
+1D training failed
+Cfg max: 5, cur: 2. Board id: 255. Force loop cfg
+DDR3 probe
+ddr clk to 792MHz
+Load ddrfw from eMMC, src: 0x0002c200, des: 0xfffd0000, size: 0x0000c000, part: 0
+
+dmc_version 0001
+Check phy result
+INFO : End of initialization
+INFO : End of read enable training
+INFO : End of fine write leveling
+INFO : End of read dq deskew training
+INFO : End of MPR read delay center optimization
+INFO : End of Write leveling coarse delay
+INFO : End of write delay center optimization
+INFO : End of read delay center optimization
+INFO : End of max read latency training
+INFO : Training has run successfully!
+1D training succeed
+aml_ddr_fw_vesion: LPDDR4_PHY_V_0_1_18 build time: Aug 28 2019 13:53:31
+auto size-- 65535DDR cs0 size: 4096MB
+DDR cs1 size: 0MB
+DMC_DDR_CTRL: 0000002dDDR size: 3928MB
+cs0 DataBus test pass
+cs0 AddrBus test pass
+
+100bdlr_step_size ps== 412
+result report
+boot times 0Enable ddr reg access
+00000000
+emmc switch 3 ok
+Authentication key not yet programmed
+get rpmb counter error 0x00000007
+00000000
+emmc switch 0 ok
+Load FIP HDR from eMMC, src: 0x00010200, des: 0x01700000, size: 0x00004000, part: 0
+Load BL3X from eMMC, src: 0x00078200, des: 0x01768000, size: 0x000c8000, part: 0
+bl2z: ptr: 05129330, size: 00001e40
+0.0;M3 CHK:0;cm4_sp_mode 0
+MVN_1=0x00000000
+MVN_2=0x00000000
+[Image: g12a_v1.1.3390-6ac5299 2019-09-26 14:09:46 luan.yuan@droid15-sz]
+OPS=0x10
+ring efuse init
+2b 0c 10 00 01 21 06 00 00 08 35 38 57 4b 52 50 
+[0.017354 Inits done]
+secure task start!
+high task start!
+low task start!
+run into bl31
+NOTICE:  BL31: v1.3(release):4fc40b1
+NOTICE:  BL31: Built : 15:57:33, May 22 2019
+NOTICE:  BL31: G12A normal boot!
+NOTICE:  BL31: BL33 decompress pass
+ERROR:   Error initializing runtime service opteed_fast
+
+
+U-Boot 2015.01 (Aug 17 2020 - 19:26:30)
+
+DRAM:  3.8 GiB
+Relocation Offset is: d6e5e000
+spi_post_bind(spifc): req_seq = 0
+register usb cfg[0][1] = 00000000d7f3ec88
+NAND:  get_sys_clk_rate_mtd() 290, clock setting 200!
+NAND device id: 0 ff ff ff ff ff 
+No NAND device found!!!
+nand init failed: -6
+get_sys_clk_rate_mtd() 290, clock setting 200!
+NAND device id: 0 ff ff ff ff ff 
+No NAND device found!!!
+nand init failed: -6
+MMC:   aml_priv->desc_buf = 0x00000000d3e4ea70
+aml_priv->desc_buf = 0x00000000d3e50db0
+SDIO Port B: 0, SDIO Port C: 1
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 400000
+emmc/sd response timeout, cmd8, status=0x1ff2800
+emmc/sd response timeout, cmd55, status=0x1ff2800
+co-phase 0x3, tx-dly 0, clock 400000
+co-phase 0x3, tx-dly 0, clock 40000000
+aml_sd_retry_refix[983]:delay = 0x0,gadjust =0x162000
+[mmc_startup] mmc refix success
+init_part() 297: PART_TYPE_AML
+[mmc_init] mmc init success
+      Amlogic multi-dtb tool
+      GZIP format, decompress...
+      Multi dtb detected
+      Multi dtb tool version: v2 .
+      Support 4 dtbs.
+        aml_dt soc: sm1 platform: ac213 variant: 4g
+        dtb 0 soc: g12a   plat: u212   vari: 2g
+        dtb 1 soc: g12a   plat: u212   vari: 4g
+        dtb 2 soc: sm1   plat: ac213   vari: 2g
+        dtb 3 soc: sm1   plat: ac213   vari: 4g
+      Find match dtb: 3
+start dts,buffer=00000000d3e53620,dt_addr=00000000d3e53620
+get_partition_from_dts() 91: ret 0
+      Amlogic multi-dtb tool
+      Single dtb detected
+get_partition_from_dts: not find /partitions node FDT_ERR_NOTFOUND.
+get_ptbl_from_dtb()-272: get partition table from dts faild
+mmc_device_init()-1254: get partition table from dtb failed
+init_part() 297: PART_TYPE_AML
+eMMC/TSD partition table have been checked OK!
+crc32_s:0x1577dad == storage crc_pattern:0x1577dad!!!
+crc32_s:0xee152b83 == storage crc_pattern:0xee152b83!!!
+crc32_s:0x79f50f07 == storage crc_pattern:0x79f50f07!!!
+mmc env offset: 0x4d400000 
+In:    serial
+Out:   serial
+Err:   serial
+reboot_mode=cold_boot
+[store]To run cmd[emmc dtb_read 0x1000000 0x40000]
+_verify_dtb_checksum()-3477: calc 23b4a1bc, store 23b4a1bc
+_verify_dtb_checksum()-3477: calc 23b4a1bc, store 23b4a1bc
+dtb_read()-3694: total valid 2
+update_old_dtb()-3675: do nothing
+      Amlogic multi-dtb tool
+      GZIP format, decompress...
+      Multi dtb detected
+      Multi dtb tool version: v2 .
+      Support 4 dtbs.
+        aml_dt soc: sm1 platform: ac213 variant: 4g
+        dtb 0 soc: g12a   plat: u212   vari: 2g
+        dtb 1 soc: g12a   plat: u212   vari: 4g
+        dtb 2 soc: sm1   plat: ac213   vari: 2g
+        dtb 3 soc: sm1   plat: ac213   vari: 4g
+      Find match dtb: 3
+amlkey_init() enter!
+[EFUSE_MSG]keynum is 4
+vpu: clk_level in dts: 7
+vpu: vpu_power_on
+vpu: set clk: 666667000Hz, readback: 666666667Hz(0x100)
+vpu: vpu_module_init_config
+vpp: vpp_init
+vpp: vpp osd2 matrix rgb2yuv..............
+cvbs: cpuid:0x2b
+Net:   [KM]Error:f[keymanage_dts_get_key_device]L105:eth_exphy_para key name is not exist
+[KM]Error:f[_get_km_ops_by_name]L248:key eth_exphy_para not know device 4
+[KM]Error:f[key_unify_read]L312:key[eth_exphy_para] no cfg in dts
+dwmac.ff3f0000 Waiting for PHY auto negotiation to complete.... done
+The Best Window is index 44
+[KM]Error:f[keymanage_dts_get_key_device]L105:eth_exphy_para key name is not exist
+[KM]Error:f[_get_km_ops_by_name]L248:key eth_exphy_para not know device 4
+[KM]Error:f[key_unify_write]L279:key[eth_exphy_para] no cfg in dts
+libfdt fdt_setprop(): FDT_ERR_NOSPACE
+dwmac.ff3f0000amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+
+CONFIG_AVB2: null 
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+wipe_data=successful
+wipe_cache=successful
+upgrade_step=2
+reboot_mode:::: cold_boot
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+hpd_state=1
+edid preferred_mode is <NULL>[0]
+hdr mode is 1
+dv  mode is ver:0  len: 0
+hdr10+ mode is 0
+[OSD]load fb addr from dts:/meson-fb
+[OSD]load fb addr from dts:/fb
+[OSD]set initrd_high: 0xdf800000
+[OSD]fb_addr for logo: 0xdf800000
+[OSD]load fb addr from dts:/meson-fb
+[OSD]load fb addr from dts:/fb
+[OSD]fb_addr for logo: 0xdf800000
+[OSD]VPP_OFIFO_SIZE:0xfff01fff
+[CANVAS]canvas init
+[CANVAS]addr=0xdf800000 width=3840, height=2160
+[OSD]osd_hw.free_dst_data: 0,3839,0,2159
+[OSD]osd1_update_disp_freescale_enable
+cvbs: outputmode[2160p60hz] is invalid
+vpp: vpp_matrix_update: 2
+set hdmitx VIC = 97
+config HPLL = 5940000 frac_rate = 1
+HPLL: 0x3b3a04f7
+HPLL: 0x1b3a04f7
+HPLLv1: 0xdb3a04f7
+config HPLL done
+j = 10  vid_clk_div = 1
+hdmitx: set enc for VIC: 97
+hdmitx phy setting done
+enc_vpu_bridge_reset[1245]
+rx version is 2.0  div=40
+vpp: Rx hdr_info.hdr_sup_eotf_smpte_st_2084 = 1
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+gpio: pin GPIOAO_3 (gpio 3) value is 1
+SARADC channel(2) is 0x1.
+saradc - saradc sub-system
+
+Usage:
+saradc saradc open <channel>	- open a SARADC channel
+saradc close	- close the SARADC
+saradc getval	- get the value in current channel
+saradc test	- test the SARADC by channel-7
+saradc get_in_range <min> <max>	- return 0 if current value in the range of current channel
+
+Command: bcb uboot-command 
+Start read misc partition datas!
+BCB hasn't any datas,exit!
+InUsbBurn
+[MSG]sof
+Set Addr 8
+Get DT cfg
+Get DT cfg
+Get DT cfg
+Try connect time out 701, 700, 4058
+amlkey_init() enter!
+amlkey_init() 71: already init!
+[EFUSE_MSG]keynum is 4
+[KM]Error:f[key_manage_query_size]L515:key[usid] not programed yet
+[KM]Error:f[key_manage_query_size]L515:key[deviceid] not programed yet
+Hit Enter or space or Ctrl+C key to stop autoboot -- :  1  0 
+card out
+(Re)start USB...
+USB0:   USB3.0 XHCI init start
+Register 3000140 NbrPorts 2
+Starting the controller
+USB XHCI 1.10
+scanning bus 0 for devices... 1 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+** Bad device usb 0 **
+** Bad device usb 0 **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+** Unrecognized filesystem type **
+reading cfgload
+282 bytes read in 2 ms (137.7 KiB/s)
+## Executing script at 01080000
+=== LOS EMMC STAGE1 (devnr=1 partnr=15) ===
+reading cfgload2
+344 bytes read in 2 ms (168 KiB/s)
+stage2 loaded
+## Executing script at 04000000
+=== LOS EMMC STAGE2 ===
+reading losdtb.img
+94504 bytes read in 5 ms (18 MiB/s)
+dtb ok
+reading losboot.img
+11122688 bytes read in 323 ms (32.8 MiB/s)
+image ok
+avb2: 0
+ee_gate_off ...
+avb2: 0
+## Booting Android Image at 0x01080000 ...
+reloc_addr =d43d3690
+copy done
+Kernel command line: androidboot.dynamic_partitions=false androidboot.boot_devices=ffe07000.emmc androidboot.dtbo_idx=0 hdr_policy=1 console=ttyS0,115200 earlycon=aml-uart,0xff803000 loglevel=7 ignore_loglevel use_uvm=1
+Start read misc partition datas!
+info->magic = 
+info->version_major = 1
+info->version_minor = 0
+info->slots[0].priority = 15
+info->slots[0].tries_remaining = 7
+info->slots[0].successful_boot = 0
+info->slots[1].priority = 14
+info->slots[1].tries_remaining = 7
+info->slots[1].successful_boot = 0
+info->crc32 = -1075449479
+active slot = 0
+active_slot is normal
+load dtb from 0x1000000 ......
+      Amlogic multi-dtb tool
+      Single dtb detected
+find 1 dtbos
+dtbos to be applied: 0
+Apply dtbo 0
+   Uncompressing Kernel Image ... OK
+   kernel loaded at 0x01080000, end = 0x027cc020
+   Loading Ramdisk to d3cb5000, end d3e4b436 ... OK
+   Loading Device Tree to 000000001ffe5000, end 000000001ffff2dd ... OK
+
+Starting kernel ...
+
+uboot time: 7841626 us
+[    0.000000@0]d Booting Linux on physical CPU 0x0
+[    0.000000@0]d Linux version 4.9.337-gf90a00481e81 (root@fe210a916e2c) (Android (12701618, +pgo, +bolt, +lto, +mlgo, based on r536225) clang version 19.0.1 (https://android.googlesource.com/toolchain/llvm-project b3a530ec6537146650e42be89f1089e9a3588460)) #1 SMP PREEMPT Wed Nov 18 05:09:29 UTC 2026
+[    0.000000@0]d Boot CPU: AArch64 Processor [411fd050]
+[    0.000000@0]d earlycon: aml-uart0 at MMIO 0x00000000ff803000 (options '')
+[    0.000000@0]d bootconsole [aml-uart0] enabled
+[    0.000000@0]d debug: ignoring loglevel setting.
+[    0.000000@0]d 	07400000 - 07500000,     1024 KB, ramoops@0x07400000
+[    0.000000@0]d __reserved_mem_alloc_size, start:0x0000000005000000, end:0x0000000005400000, len:4 MiB
+[    0.000000@0]d 	05000000 - 05400000,     4096 KB, linux,secmon
+[    0.000000@0]d __reserved_mem_alloc_size, start:0x000000007f800000, end:0x0000000080000000, len:8 MiB
+[    0.000000@0]d 	7f800000 - 80000000,     8192 KB, linux,meson-fb
+[    0.000000@0]d 	e8800000 - f0800000,   131072 KB, linux,ion-dev
+[    0.000000@0]d 	e6c00000 - e8800000,    28672 KB, linux,ion-fb
+[    0.000000@0]d 	e1400000 - e6c00000,    90112 KB, linux,di_cma
+[    0.000000@0]d Reserved memory: created DMA memory pool at 0x00000000f0900000, size 0 MiB
+[    0.000000@0]d 	f0900000 - f0900000,        0 KB, linux,ppmgr
+[    0.000000@0]d 	bd800000 - d3c00000,   364544 KB, linux,codec_mm_cma
+[    0.000000@0]d 	f0900000 - f0900000,        0 KB, linux,codec_mm_reserved
+[    0.000000@0]d 	dd400000 - e1400000,    65536 KB, linux,vdin0_cma
+[    0.000000@0]d 	d9400000 - dd400000,    65536 KB, linux,vdin1_cma
+[    0.000000@0]d 	d7400000 - d9400000,    32768 KB, linux,vm0_cma
+[    0.000000@0]d cma: Reserved 8 MiB at 0x00000000d6c00000
+[    0.000000@0]d On node 0 totalpages: 985088
+[    0.000000@0]d   DMA zone: 15392 pages used for memmap
+[    0.000000@0]d   DMA zone: 0 pages reserved
+[    0.000000@0]d   DMA zone: 985088 pages, LIFO batch:31
+[    0.000000@0]d psci: probing for conduit method from DT.
+[    0.000000@0]d psci: PSCIv1.0 detected in firmware.
+[    0.000000@0]d psci: Using standard PSCI v0.2 function IDs
+[    0.000000@0]d psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000@0]d psci: SMC Calling Convention v1.1
+[    0.000000@0]d percpu: Embedded 25 pages/cpu s65048 r8192 d29160 u102400
+[    0.000000@0]d pcpu-alloc: s65048 r8192 d29160 u102400 alloc=25*4096
+[    0.000000@0]d pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000@0]d Detected VIPT I-cache on CPU0
+[    0.000000@0]d Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 969696
+[    0.000000@0]d Kernel command line: init=/init console=ttyS0,115200 no_console_suspend earlyprintk=aml-uart,0xff803000 ramoops.pstore_en=1 ramoops.record_size=0x8000 ramoops.console_size=0x4000 otg_device=0 reboot_mode_android=normal logo=osd0,loaded,0x3d800000 vout=2160p60hz,enable panel_type=lcd_1 lcd_ctrl=0x00000000 hdmitx=0x2f,rgb,8bit hdmimode=2160p60hz frac_rate_policy=1 hdmi_read_edid=1 cvbsmode=576cvbs osd_reverse=0 video_reverse=0 irq_check_en=0 androidboot.selinux=permissive androidboot.firstboot=0 jtag=disable androidboot.hardware=amlogic androidboot.serialno=1234567890 mac=90:0e:b3:22:8b:95 androidboot.mac=90:0e:b3:22:8b:95 androidboot.dynamic_partitions=false androidboot.boot_devices=ffe07000.emmc androidboot.dtbo_idx=0 hdr_policy=1 console=ttyS0,115200 earlycon=aml-uart,0xff803000 loglevel=7 ignore_loglevel use_uvm=1
+[    0.000000@0]d fb: osd0
+[    0.000000@0]d fb: loaded
+[    0.000000@0]d fb: 0x3d800000
+[    0.000000@0]d vout: 2160p60hz
+[    0.000000@0]d vout: enable: 1
+[    0.000000@0]d lcd: panel_type: lcd_1
+[    0.000000@0]d lcd: lcd_ctrl: 0x00000000
+[    0.000000@0]d vpp_axis_reverse: bootargs is 0
+[    0.000000@0]d DI: di_read_canvas_reverse: bootargs is 0.
+[    0.000000@0]d vdin_get_video_reverse: bootargs is 0.
+[    0.000000@0]d phlock_phase_config: bootargs is 0.
+[    0.000000@0]d am_vecm: boot hdr_policy: 1
+[    0.000000@0]d PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000@0]d Dentry cache hash table entries: 524288 (order: 10, 4194304 bytes)
+[    0.000000@0]d Inode-cache hash table entries: 262144 (order: 9, 2097152 bytes)
+[    0.000000@0]d Memory: 3043056K/3940352K available (12542K kernel code, 1778K rwdata, 4860K rodata, 4608K init, 1361K bss, 127248K reserved, 770048K cma-reserved)
+[    0.000000@0]d Virtual kernel memory layout:
+[    0.000000@0]d     modules : 0xffffff8000000000 - 0xffffff8008000000   (   128 MB)
+[    0.000000@0]d     vmalloc : 0xffffff8008000000 - 0xffffffbebfff0000   (   250 GB)
+[    0.000000@0]d       .text : 0xffffff8009080000 - 0xffffff8009cc0000   ( 12544 KB)
+[    0.000000@0]d     .rodata : 0xffffff8009cc0000 - 0xffffff800a190000   (  4928 KB)
+[    0.000000@0]d       .init : 0xffffff800a190000 - 0xffffff800a610000   (  4608 KB)
+[    0.000000@0]d       .data : 0xffffff800a610000 - 0xffffff800a7cc800   (  1778 KB)
+[    0.000000@0]d        .bss : 0xffffff800a7cc800 - 0xffffff800a920dd8   (  1362 KB)
+[    0.000000@0]d     fixed   : 0xffffffbefe7fd000 - 0xffffffbefec00000   (  4108 KB)
+[    0.000000@0]d     PCI I/O : 0xffffffbefee00000 - 0xffffffbeffe00000   (    16 MB)
+[    0.000000@0]d     vmemmap : 0xffffffbf00000000 - 0xffffffc000000000   (     4 GB maximum)
+[    0.000000@0]d               0xffffffbf00004000 - 0xffffffbf03c24000   (    60 MB actual)
+[    0.000000@0]d     memory  : 0xffffffc000100000 - 0xffffffc0f0900000   (  3848 MB)
+[    0.000000@0]d SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000@0]d Preemptible hierarchical RCU implementation.
+[    0.000000@0]d 	Build-time adjustment of leaf fanout to 64.
+[    0.000000@0]d 	RCU restricting CPUs from NR_CPUS=8 to nr_cpu_ids=4.
+[    0.000000@0]d RCU: Adjusting geometry for rcu_fanout_leaf=64, nr_cpu_ids=4
+[    0.000000@0]d NR_IRQS:64 nr_irqs:64 0
+[    0.000000@0]d irq_meson_gpio: 100 to 8 gpio interrupt mux initialized
+[    0.000000@0]d g12a_aoclkc_init: register ao clk ok!
+[    0.000000@0]d Meson chip version = RevC (2B:C - 10:0)
+[    0.000000@0]d meson_g12a_sdemmc_init: register amlogic sdemmc clk
+[    0.000000@0]d meson_g12a_sdemmc_init: register amlogic sdemmc clk
+[    0.000000@0]d meson_g12a_gpu_init: register meson gpu clk
+[    0.000000@0]d meson_g12a_media_init: register meson media clk
+[    0.000000@0]d meson_g12a_misc_init: register amlogic g12a misc clks
+[    0.000000@0]d meson_g12a_misc_init: done.
+[    0.000000@0]d g12a_clkc_init initialization complete
+[    0.000000@0]d sm1 clk probe ok
+[    0.000000@0]d arm_arch_timer: Architected cp15 timer(s) running at 24.00MHz (phys).
+[    0.000000@0]d clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+[    0.000004@0]d sched_clock: 56 bits at 24MHz, resolution 41ns, wraps every 4398046511097ns
+[    0.008798@0]- Console: colour dummy device 80x25
+[    0.013062@0]- Calibrating delay loop (skipped), value calculated using timer frequency.. 48.00 BogoMIPS (lpj=96000)
+[    0.023623@0]- pid_max: default: 32768 minimum: 301
+[    0.028578@0]- thread_stack_cache_init, vmap:        (ptrval), bitmap:        (ptrval), cache page:1a0
+[    0.037905@0]- thread_stack_cache_init, allocation vm area:        (ptrval), addr:        (ptrval), size:20001000
+[    0.048220@0]- cpu 0, vmap_stack:[ffffffc0f0822c20-ffffffc0f0826c10]
+[    0.054605@0]- cpu 0, irq_stack: [ffffffc0f0819060-ffffffc0f081d050]
+[    0.060991@0]- cpu 1, vmap_stack:[ffffffc0f083bc20-ffffffc0f083fc10]
+[    0.067378@0]- cpu 1, irq_stack: [ffffffc0f0832060-ffffffc0f0836050]
+[    0.073766@0]- cpu 2, vmap_stack:[ffffffc0f0854c20-ffffffc0f0858c10]
+[    0.080154@0]- cpu 2, irq_stack: [ffffffc0f084b060-ffffffc0f084f050]
+[    0.086540@0]- cpu 3, vmap_stack:[ffffffc0f086dc20-ffffffc0f0871c10]
+[    0.092928@0]- cpu 3, irq_stack: [ffffffc0f0864060-ffffffc0f0868050]
+[    0.099383@0]- Security Framework initialized
+[    0.103700@0]- SELinux:  Initializing.
+[    0.107502@0]- SELinux:  Starting in permissive mode
+[    0.112482@0]- Mount-cache hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.119450@0]- Mountpoint-cache hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.127669@0]- ftrace: allocating 39631 entries in 155 pages
+[    0.229907@0]- sched-energy: CPU device node has no sched-energy-costs
+[    0.230810@0]- CPU0: update cpu_capacity 1024
+[    0.247284@0]- ASID allocator initialised with 65536 entries
+[    0.283511@0]- secmon: can't fine clear_range
+[    0.332109@1]d Detected VIPT I-cache on CPU1
+[    0.332158@1]d CPU1: update cpu_capacity 1024
+[    0.332163@1]d CPU1: Booted secondary processor [411fd050]
+[    0.364171@2]d Detected VIPT I-cache on CPU2
+[    0.364206@2]d CPU2: update cpu_capacity 1024
+[    0.364209@2]d CPU2: Booted secondary processor [411fd050]
+[    0.396280@3]d Detected VIPT I-cache on CPU3
+[    0.396316@3]d CPU3: update cpu_capacity 1024
+[    0.396319@3]d CPU3: Booted secondary processor [411fd050]
+[    0.396428@0]- Brought up 4 CPUs
+[    0.436520@0]- SMP: Total of 4 processors activated.
+[    0.441516@0]- CPU features: detected feature: Privileged Access Never
+[    0.448078@0]- CPU features: detected feature: User Access Override
+[    0.454379@0]- CPU features: detected feature: Virtualization Host Extensions
+[    0.461551@0]- CPU features: detected feature: 32-bit EL0 Support
+[    0.467873@0]- CPU: All CPU(s) started at EL2
+[    0.472074@0]d alternatives: patching kernel code
+[    0.478781@1]- addr:        (ptrval) is in kernel, size fix 4096->10, data:mode=0755
+[    0.484775@0]- devtmpfs: initialized
+[    0.512175@0]- clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.516638@0]- futex hash table entries: 1024 (order: 4, 65536 bytes)
+[    0.523204@0]- pinctrl core: initialized pinctrl subsystem
+[    0.529838@0]- NET: Registered protocol family 16
+[    0.534456@0]- schedtune: init normalization constants...
+[    0.538736@0]- schedtune: no energy model data
+[    0.543187@0]- schedtune: disabled!
+[    0.567263@0]- cpuidle: using governor menu
+[    0.567447@0]- register canvas platform driver
+[    0.570301@0]- register rdma platform driver
+[    0.575804@0]- hw-breakpoint: found 6 breakpoint and 2 watchpoint registers.
+[    0.582146@0]- DMA: preallocated 256 KiB pool for atomic allocations
+[    0.588298@0]- clkmsr: clkmsr: driver init
+[    0.592152@0]- codec_mm_module_init
+[    0.595685@0]- media_configs_system_init
+[    0.599904@0]- aml_watch_point_probe, in, wp:2
+[    0.604544@0]- pstore: using zlib compression
+[    0.609159@0]- console [pstore-1] enabled
+[    0.612674@0]- pstore: Registered ramoops as persistent store backend
+[    0.618931@0]- ramoops: attached 0x100000@0x7400000, ecc: 0/0
+[    0.627509@0]- meson_mhu: mhu ffffffc0bb99a810 to scp done 0x1
+[    0.630822@0]- aml_iomap: amlogic iomap probe done
+[    0.636096@0]- vpu: driver version: v20200616(10-sm1)
+[    0.640469@0]- vpu: load vpu_clk: 666666667Hz(7)
+[    0.645319@0]- vpu: clktree_init
+[    0.648382@0]- vpu: vpu_probe OK
+[    0.656998@0]- clkmsr: msr_clk_reg0=        (ptrval),msr_clk_reg2=        (ptrval)
+[    0.659167@0]- clkmsr: msr_ring_reg0=        (ptrval)
+[    0.664263@0]- clkmsr: failed to create debugfs directory
+[    0.672870@0]- audio_clocks: audio_clocks_probe done
+[    0.678289@0]- aml_snd_reg_map[0], reg:ff661000, size:400
+[    0.680134@0]- aml_snd_reg_map[1], reg:ff660000, size:1000
+[    0.685624@0]- aml_snd_reg_map[2], reg:ff661400, size:400
+[    0.691044@0]- aml_snd_reg_map[3], reg:ff662000, size:1000
+[    0.696552@0]- aml_snd_reg_map[4], reg:ffd01000, size:1000
+[    0.702066@0]- aml_snd_reg_map[5], reg:ff661800, size:400
+[    0.707488@0]- aml_snd_reg_map[6], reg:ff661c00, size:104
+[    0.712912@0]- aml_snd_reg_map[7], reg:ff664000, size:104
+[    0.718318@0]- amlogic auge_snd_iomap probe done
+[    0.725724@0]- aml_vdac_config_probe: cpu_id:6, name:meson-sm1-vdac
+[    0.729507@0]- aml_vdac_probe: ok
+[    0.732786@0]- canvas_probe reg=        (ptrval),size=2000
+[    0.738122@0]- canvas maped reg_base =        (ptrval)
+[    0.745955@0]- rdma_probe,cpu_type:0, ver:0, len:8,rdma_table_size:65536
+[    0.750238@0]- rdma_register, rdma_table_addr         (ptrval) rdma_table_addr_phy d6c40000 reg_buf         (ptrval)
+[    0.760597@0]- rdma_register success, handle 1 table_size 65536
+[    0.766550@0]- set_rdma_handle video rdma handle = 1.
+[    0.771645@0]- classs created ok
+[    0.774846@0]- classs file created ok
+[    0.783173@0]- cvbs_out: cvbsout_probe, cpu_id:6,name:meson-sm1-cvbsout
+[    0.785335@0]- cvbs_out: clk path:0x0
+[    0.788865@0]- cvbs_out: find performance_pal config
+[    0.793848@0]- cvbs_out: register cvbs module server ok
+[    0.799092@0]- cvbs_out: register cvbs module vout2 server ok
+[    0.804863@0]- cvbs_out: chrdev devno 263192576 for disp
+[    0.810428@0]- cvbs_out: create cdev cvbs
+[    0.814228@0]- cvbs_out: cvbsout_probe OK
+[    0.818936@0]- codec_mm codec_mm: assigned reserved memory node linux,codec_mm_cma
+[    0.825993@0]- codec_mm codec_mm: assigned reserved memory node linux,codec_mm_cma
+[    0.833478@0]- codec_mm_probe ok
+[    0.840366@0]- earc_platform_probe
+[    0.840507@0]- regmap_resource, rx_cmdc, start:0xff663800, size:0x400
+[    0.846659@0]- regmap_resource, rx_dmac, start:0xff663c00, size:0x200
+[    0.853119@0]- regmap_resource, rx_top, start:0xff663e00, size:0x200
+[    0.859485@0]- EARC ff663800.earc: Can't get earc gate
+[    0.864930@0]- EARC ff663800.earc: Check whether support eARC TX
+[    0.870673@0]- EARC ff663800.earc: Check whether support eARC TX
+[    0.876711@0]- EARC ff663800.earc: Check whether support eARC TX
+[    0.882739@0]- EARC ff663800.earc: Check whether support eARC TX
+[    0.888803@0]- EARC ff663800.earc: platform get irq earc_tx failed, Check whether support eARC TX
+[    0.897694@0]- earc_platform_probe, irq_earc_rx:30, irq_earc_tx:-6
+[    0.904274@1]- earc_rx_isr EARCRX_CMDC_IDLE1
+[    0.904311@0]- earc_platform_probe, register soc platform
+[    1.166813@0]- SCSI subsystem initialized
+[    1.167135@0]- usbcore: registered new interface driver usbfs
+[    1.171067@0]- usbcore: registered new interface driver hub
+[    1.176638@0]- usbcore: registered new device driver usb
+[    1.182069@0]- Linux video capture interface: v2.00
+[    1.186901@0]- pps_core: LinuxPPS API ver. 1 registered
+[    1.192060@0]- pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    1.201533@0]- PTP clock support registered
+[    1.206421@0]- secmon: reserve_mem_size:0x300000
+[    1.210456@0]- secmon secmon: assigned reserved memory node linux,secmon
+[    1.217435@0]- secmon: get page:        (ptrval), 5000
+[    1.222252@0]- secmon: share in base: 0xffffffc0050fe000, share out base: 0xffffffc0050ff000
+[    1.230740@0]- secmon: phy_in_base: 0x50fe000, phy_out_base: 0x50ff000
+[    1.238681@0]- fb: osd_init_module
+[    1.241250@0]- fb: viu vsync irq: 34
+[    1.244386@0]- fb: viu2 vsync irq: 49
+[    1.248019@0]- fb: rdma irq: 48
+[    1.251520@0]- fb: osd_rdma_init: rdma_table p=0xd6c50000,op=0xd6c50000 , v=0x        (ptrval)
+[    1.259830@0]- rdma_register, rdma_table_addr         (ptrval) rdma_table_addr_phy d6c51000 reg_buf         (ptrval)
+[    1.270385@0]- rdma_register success, handle 2 table_size 4096
+[    1.276240@0]- fb: osd_rdma_init:osd rdma handle = 2.
+[    1.281420@0]- fb: mem_size: 0x800000
+[    1.284965@0]- fb: mem_size: 0x1980000
+[    1.288749@0]- fb: mem_size: 0x100000
+[    1.292401@0]- fb: mem_size: 0x100000
+[    1.296089@0]- fb: mem_size: 0x800000
+[    1.299868@0]- meson-fb fb: assigned reserved memory node linux,meson-fb
+[    1.306517@0]- fb: reserved memory base:0x000000007f800000, size:800000
+[    1.313461@0]- fb: init fbdev bpp is:32
+[    1.318668@0]- fb: set osd0 reverse as NONE
+[    1.329243@0]- fb: osd probe OK
+[    1.330284@0]- hdmitx: system: Ver: 20201030
+[    1.331196@0]- hdmitx: system: hpd irq = 33, viu1_vsync = 34
+[    1.337537@0]- hdmitx: hw: alread display in uboot 0x61
+[    1.341998@1]- earc_rx_isr EARCRX_CMDC_DISC1
+[    1.342027@0]- hdmitx: hw: avmute set to 1
+[    1.350404@1]- earc_rx_isr EARCRX_CMDC_DISC2
+[    1.360020@1]- earc_rx_isr EARCRX_CMDC_DISC1
+[    1.370024@1]- earc_rx_isr EARCRX_CMDC_DISC2
+[    1.380020@1]- earc_rx_isr EARCRX_CMDC_DISC1
+[    1.390024@1]- earc_rx_isr EARCRX_CMDC_DISC2
+[    1.400020@1]- earc_rx_isr EARCRX_CMDC_DISC1
+[    1.410023@1]- earc_rx_isr EARCRX_CMDC_DISC2
+[    1.420019@1]- earc_rx_isr EARCRX_CMDC_DISC1
+[    1.430023@1]- earc_rx_isr EARCRX_CMDC_DISC2
+[    1.440019@1]- earc_rx_isr EARCRX_CMDC_DISC1
+[    1.450023@1]- earc_rx_isr EARCRX_CMDC_DISC2
+[    1.460019@1]- earc_rx_isr EARCRX_CMDC_DISC1
+[    1.470023@1]- earc_rx_isr EARCRX_CMDC_DISC2
+[    1.470356@0]d hdmitx: edid: EDID Parser:
+[    1.472685@0]d hdmitx: edid: find IEEEOUT
+[    1.476687@0]d hdmitx: edid: check sum valid
+[    1.480971@0]d hdmitx: edid: check sum valid
+[    1.485289@1]- earc_rx_isr EARCRX_CMDC_DISC1
+[    1.485297@0]- hdmitx: edid: check sum valid
+[    1.485300@0]- hdmitx: edid: check sum valid
+[    1.485305@0]- hdmitx: edid: blk0 raw data
+[    1.485343@0]- hdmitx: edid: 
+[    1.485343@0]- 00ffffffffffff0021631224000000000e22010380351d782e4b25ad523fab27
+[    1.485343@0]- 115054a54b009500b3000101010101010101010101016a5e00a0a0a029503020
+[    1.485343@0]- 35000f282100001e000000fc00583431510a2020202020202020000000fd0030
+[    1.485343@0]- 901ef23c000a202020202020000000ff003030303030303030303030303001b4
+[    1.485343@0]- 
+[    1.485343@0]- 
+[    1.485347@0]- hdmitx: edid: blk1 raw data
+[    1.485381@0]- hdmitx: edid: 
+[    1.485381@0]- 020334f14990040301123f611f13230907078301000067030c002000387867d8
+[    1.485381@0]- 5dc401788003e6060701625000e305e301e2007f6fc200a0a0a0555030203500
+[    1.485381@0]- 0f282100001e17e900eea0a02950304045000f282100001e0000000000000000
+[    1.485381@0]- 000000000000000000000000000000000000000000000000000000000000005b
+[    1.485381@0]- 
+[    1.485381@0]- 
+[    1.486102@0]- hdmitx: system: fmt_attr rgb,8bit
+[    1.486862@2]- hdmitx: hdmitx: get vic 97 cscd rgb,8bit
+[    1.486865@2]- hdmitx: hdmitx: mode name 3840x2160p60hz
+[    1.486879@2]- hdmitx: hdmitx: tmds clock 594
+[    1.486883@2]- hdmitx: hdmitx: act clock: 594
+[    1.487009@0]- lcd: driver version: 20191025(8-sm1)
+[    1.487156@0]- lcd: detect mode: tablet, fr_auto_policy: 0, key_valid: 0
+[    1.487434@0]- lcd: lcd_clktree_probe
+[    1.487439@0]- lcd: status: 0, init_flag: 0
+[    1.487449@0]- lcd: lcd_get_config from dts
+[    1.487463@0]- lcd: no range_setting
+[    1.487528@0]- lcd: P070ACB_FT, mipi, 8bit, 600x1024
+[    1.487539@0]- lcd: pixel_clk = 49.434MHz, bit_rate = 395.472MHz
+[    1.487904@3]- fb: current vmode=invalid, cmd: 0x20000
+[    1.487908@3]- lcd: lcd_probe ok
+[    1.488909@3]- vout: error: dummy_venc_clktree_probe: get enci_top_gate error
+[    1.489187@3]- vout: dummy_venc_probe OK
+[    1.489634@3]- vout: fr_policy:0
+[    1.490048@0]- hdmitx: hdmitx_set_current_vmode[5153]
+[    1.490055@0]- hdmitx: system: recalc before 2160p60hz 60 1, frac 0
+[    1.490061@0]- hdmitx: system: recalc after 2160p60hz 2997 50, frac 1
+[    1.490064@0]- hdmitx: alread display in uboot
+[    1.490069@0]- hdmitx: system: update rx hdr info 7
+[    1.490072@0]- vout: init mode 2160p60hz set ok
+[    1.490077@0]- fb: current vmode=2160p60hz, cmd: 0x60000
+[    1.490083@0]- vout: aml_vout_probe OK
+[    1.490909@0]h hdmitx: system: irq 2 0
+[    1.490914@0]h earc_hdmitx_hpdst, plugin
+[    1.490965@0]- chip type:0x2b
+[    1.491016@0]- bytes_per_cycle:16, reg:2d
+[    1.491578@0]- MEMORY:[100000+f0800000]
+[    1.491585@0]- ramdump_probe, storage device:data
+[    1.491589@0]- NO valid ramdump args:0 0
+[    1.491608@0]- ramdump_probe, set sticky to 8f09
+[    1.492295@0]- Advanced Linux Sound Architecture Driver Initialized.
+[    1.492875@0]- Bluetooth: Core ver 2.22
+[    1.492908@0]- NET: Registered protocol family 31
+[    1.492913@0]- Bluetooth: HCI device and connection manager initialized
+[    1.492929@0]- Bluetooth: HCI socket layer initialized
+[    1.492939@0]- Bluetooth: L2CAP socket layer initialized
+[    1.492949@0]- Bluetooth: SCO socket layer initialized
+[    1.510210@0]- clocksource: Switched to clocksource arch_sys_counter
+[    1.588489@2]- VFS: Disk quotas dquot_6.6.0
+[    1.588637@2]- VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    1.604727@3]- dtv_dmd:[amldtvdemod..]aml_dtvdemod_init.
+[    1.605930@3]- NET: Registered protocol family 2
+[    1.606135@3]- IP idents hash table entries: 65536 (order: 7, 524288 bytes)
+[    1.642709@3]- TCP established hash table entries: 32768 (order: 6, 262144 bytes)
+[    1.642896@3]- TCP bind hash table entries: 32768 (order: 7, 524288 bytes)
+[    1.643581@3]- TCP: Hash tables configured (established 32768 bind 32768)
+[    1.643762@3]- UDP hash table entries: 2048 (order: 4, 65536 bytes)
+[    1.643816@3]- UDP-Lite hash table entries: 2048 (order: 4, 65536 bytes)
+[    1.644172@3]- NET: Registered protocol family 1
+[    1.644236@3]- PCI: CLS 0 bytes, default 64
+[    1.650588@3]- Trying to unpack rootfs image as initramfs...
+[    1.704198@3]- Freeing initrd memory: 1624K
+[    1.706661@3]- meson-mmc: mmc driver version: 3.02, 2017-05-15: New Emmc Host Controller
+[    1.746259@3]- meson-mmc: meson_mmc_probe() : success!
+[    1.760220@3]- meson-mmc: gpio_cd = 1ca
+[    1.798294@3]- meson-mmc: meson_mmc_probe() : success!
+[    1.842277@2]- meson-mmc: meson_mmc_probe() : success!
+[    1.842296@3]- meson-mmc: emmc: clk 199999997 tuning start
+[    1.846706@2]- unifykey: no efuse-version set, use default value: -1
+[    1.847833@2]- unifykey: aml_unifykeys_init done!
+[    1.851922@3]- meson-mmc: emmc: adj_win: < 0 1 2 3 4 >
+[    1.851930@3]- meson-mmc: _aml_sd_emmc_execute_tuning() d1_dly 0, window start 0, size 5
+[    1.851938@3]- meson-mmc: emmc: clk 199999997 tuning start
+[    1.852459@2]- hw perfevents: clusterb_enabled = 0
+[    1.852465@2]- hw perfevents: cpumasks 0xf, 0x0
+[    1.852563@2]- hw perfevents: cluster A irq = 10
+[    1.856750@2]- hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    1.864785@2]- audit: initializing netlink subsys (disabled)
+[    1.865059@2]- audit: type=2000 audit(1.496:1): initialized
+[    1.865820@3]- meson-mmc: emmc: adj_win: < 0 2 3 4 >
+[    1.865826@3]- meson-mmc: emmc: best_win_start =2, best_win_size =4
+[    1.865832@3]- meson-mmc: emmc: sd_emmc_regs->gclock=0x10000245,sd_emmc_regs->gadjust=0x42000
+[    1.866011@3]- emmc: new HS200 MMC card at address 0001
+[    1.867108@2]- emmc: clock 199999997, 8-bit-bus-width
+[    1.867108@2]-  
+[    1.867108@2]- workingset: timestamp_bits=45 max_order=20 bucket_order=0
+[    1.883499@2]- exFAT: Version 1.2.9
+[    1.883653@2]- Registering sdcardfs 0.1
+[    1.884158@2]- ntfs: driver 2.1.32 [Flags: R/O].
+[    1.884496@2]- fuse init (API version 7.26)
+[    1.885498@2]- SELinux:  Registering netfilter hooks
+[    1.934078@3]- NET: Registered protocol family 38
+[    1.934093@3]- Key type asymmetric registered
+[    1.934099@3]- Asymmetric key parser 'x509' registered
+[    1.934550@3]- Block layer SCSI generic (bsg) driver version 0.4 loaded (major 240)
+[    1.934559@3]- io scheduler noop registered (default)
+[    1.934636@3]- io scheduler cfq registered
+[    1.949853@2]- Unable to detect cache hierarchy for CPU 0
+[    1.951706@3]- random: crng init done
+[    1.969739@3]- brd: module loaded
+[    1.985786@2]- loop: module loaded
+[    1.991164@3]- zram: Added device: zram0
+[    1.992105@3]- mtdoops: mtd device (mtddev=name/number) must be supplied
+[    1.993905@3]- tun: Universal TUN/TAP device driver, 1.6
+[    1.993909@3]- tun: (C) 1999-2004 Max Krasnyansky <maxk@qualcomm.com>
+[    1.995170@3]- tx_amp_src not setup
+[    1.995185@3]- no rst_mask setting
+[    1.995188@3]- default enet type as 0
+[    1.995193@3]- read auto_cali_idx fail
+[    1.995973@3]- meson6-dwmac ff3f0000.ethernet: no reset control found
+[    1.995981@3]- stmmac - user ID: 0x11, Synopsys ID: 0x37
+[    1.995985@3]-  Ring mode enabled
+[    1.995995@3]-  DMA HW capability register supported
+[    1.995995@3]-  Normal descriptors
+[    1.995997@3]-  RX Checksum Offload Engine supported
+[    1.996000@3]- 	COE Type 2
+[    1.996002@3]-  TX Checksum insertion supported
+[    1.996004@3]-  Wake-Up On Lan supported
+[    1.996070@3]- eth%d: device MAC address 90:0e:b3:22:8b:95
+[    1.996073@3]-  Enable RX Mitigation via HW Watchdog Timer
+[    1.998368@0]- hdmitx: system: plugin
+[    1.999685@2]- eth%d: PHY ID 001cc916 at 0 IRQ POLL (stmmac-0:00) active
+[    1.999690@2]- eth%d: PHY ID 001cc916 at 7 IRQ POLL (stmmac-0:07)
+[    2.002290@2]- PPP generic driver version 2.4.2
+[    2.002841@2]- PPP BSD Compression module registered
+[    2.002847@2]- PPP Deflate Compression module registered
+[    2.002882@2]- PPP MPPE Compression module registered
+[    2.002888@2]- NET: Registered protocol family 24
+[    2.002944@2]- PPTP driver version 0.8.5
+[    2.003631@2]- usbcore: registered new interface driver r8152
+[    2.003714@2]- usbcore: registered new interface driver asix
+[    2.003879@2]- usbcore: registered new interface driver ax88179_178a
+[    2.003988@2]- usbcore: registered new interface driver cdc_ether
+[    2.004060@2]- usbcore: registered new interface driver net1080
+[    2.004129@2]- usbcore: registered new interface driver cdc_subset
+[    2.004195@2]- usbcore: registered new interface driver zaurus
+[    2.004277@2]- usbcore: registered new interface driver cdc_ncm
+[    2.005715@2]- ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[    2.005719@2]- ehci-pci: EHCI PCI platform driver
+[    2.006810@2]- usbcore: registered new interface driver usb-storage
+[    2.007006@2]- usbcore: registered new interface driver usbserial
+[    2.007837@2]- mousedev: PS/2 mouse device common for all mice
+[    2.007964@2]- usbcore: registered new interface driver xpad
+[    2.008150@2]- i2c /dev entries driver
+[    2.008465@2]- IR NEC protocol handler initialized
+[    2.008470@2]- IR RC5(x/sz) protocol handler initialized
+[    2.008472@2]- IR RC6 protocol handler initialized
+[    2.008476@2]- IR JVC protocol handler initialized
+[    2.008480@2]- IR Sony protocol handler initialized
+[    2.008483@2]- IR SANYO protocol handler initialized
+[    2.008486@2]- IR Sharp protocol handler initialized
+[    2.008488@2]- IR MCE Keyboard/mouse protocol handler initialized
+[    2.008490@2]- IR XMP protocol handler initialized
+[    2.008600@2]- usbcore: registered new interface driver dvb_usb_dvbsky
+[    2.008603@2]- uvcvideo: Unable to create debugfs directory
+[    2.008694@2]- usbcore: registered new interface driver uvcvideo
+[    2.008697@2]- USB Video Class driver (1.1.1)
+[    2.009652@2]- md: linear personality registered for level -1
+[    2.010527@2]- device-mapper: ioctl: 4.35.0-ioctl (2016-06-23) initialised: dm-devel@redhat.com
+[    2.010804@2]- device-mapper: verity-avb: AVB error handler initialized with vbmeta device: 
+[    2.014411@2]- mmcblk0: emmc:0001 BWBD3R 29.1 GiB 
+[    2.014788@2]- mmcblk0boot0: emmc:0001 BWBD3R partition 1 4.00 MiB
+[    2.015132@2]- mmcblk0boot1: emmc:0001 BWBD3R partition 2 4.00 MiB
+[    2.015562@2]- mmcblk0rpmb: emmc:0001 BWBD3R partition 3 4.00 MiB
+[    2.017497@2]- meson-mmc: Enter aml_emmc_partition_ops
+[    2.018149@3]- meson-mmc: [mmc_read_partition_tbl] mmc read partition OK!
+[    2.018610@3]- meson-mmc: add_emmc_partition
+[    2.022832@3]- card key: card_blk_probe.
+[    2.022840@3]- emmc_key_init:185 emmc key lba_start:0x12020,lba_end:0x12220
+[    2.022845@3]- emmc key: emmc_key_init:207 ok.
+[    2.027600@3]- meson-mmc: amlmmc_dtb_init: register dtb chardev
+[    2.027601@3]- meson-mmc: total valid 2
+[    2.028235@3]- meson-mmc: amlmmc_dtb_init: register dtb chardev OK
+[    2.028495@3]- meson-mmc: amlmmc_ddr_init: register ddr_parameter chardev
+[    2.028551@3]- meson-mmc: amlmmc_ddr_init: register ddr parameter chardev OK
+[    2.028551@3]- meson-mmc: Exit aml_emmc_partition_ops OK.
+[    2.033124@3]- hidraw: raw HID events driver (C) Jiri Kosina
+[    2.033971@3]- usbcore: registered new interface driver usbhid
+[    2.033974@3]- usbhid: USB HID core driver
+[    2.034376@3]- ashmem: initialized
+[    2.036542@3]- value of voltage_tolerance 0
+[    2.036547@3]- meson_cpufreq_init:don't find the node <dynamic_gp1_clk>
+[    2.036550@3]- value of gp1_clk_target 0
+[    2.036958@3]- cpu cpu0: meson_cpufreq_init: CPU 0 initialized
+[    2.040342@3]- ff803000.serial: clock gate not found
+[    2.040504@3]- meson_uart ff803000.serial: ==uart0 reg addr = 0000000047eb0f57
+[    2.040581@3]- ff803000.serial: ttyS0 at MMIO 0xff803000 (irq = 18, base_baud = 1500000) is a meson_uart
+[    2.116066@0]d hdmitx: edid: EDID Parser:
+[    2.116092@0]d hdmitx: edid: find IEEEOUT
+[    2.116095@0]d hdmitx: edid: check sum valid
+[    2.116096@0]d hdmitx: edid: check sum valid
+[    2.116102@0]- hdmitx: edid: check sum valid
+[    2.116104@0]- hdmitx: edid: check sum valid
+[    2.116114@0]- hdmitx: edid: blk0 raw data
+[    2.116137@0]- hdmitx: edid: 
+[    2.116137@0]- 00ffffffffffff0021631224000000000e22010380351d782e4b25ad523fab27
+[    2.116137@0]- 115054a54b009500b3000101010101010101010101016a5e00a0a0a029503020
+[    2.116137@0]- 35000f282100001e000000fc00583431510a2020202020202020000000fd0030
+[    2.116137@0]- 901ef23c000a202020202020000000ff003030303030303030303030303001b4
+[    2.116137@0]- 
+[    2.116137@0]- 
+[    2.116142@0]- hdmitx: edid: blk1 raw data
+[    2.116163@0]- hdmitx: edid: 
+[    2.116163@0]- 020334f14990040301123f611f13230907078301000067030c002000387867d8
+[    2.116163@0]- 5dc401788003e6060701625000e305e301e2007f6fc200a0a0a0555030203500
+[    2.116163@0]- 0f282100001e17e900eea0a02950304045000f282100001e0000000000000000
+[    2.116163@0]- 000000000000000000000000000000000000000000000000000000000000005b
+[    2.116163@0]- 
+[    2.116163@0]- 
+[    2.116167@0]- hdmitx: system: update physical size: 530 290
+[    2.116172@0]- hdmitx: hw: set audio
+[    2.116179@0]- hdmitx: hw: hdmitx tx_aud_src = 0
+[    2.116189@0]h hdmitx: system: irq 80000001 0
+[    2.116210@0]- hdmitx: fs = 0, cd = 4, tmds_clk = 593407
+[    2.116213@0]- hdmitx: hw: aud_n_para = 5824
+[    2.116222@0]- hdmitx: hw: set channel status
+[    2.116239@0]- hdmitx: hw: [0x10e3] = 0xf
+[    2.174924@0]- clear:b7000000, free:b7000000, tick:652196 us
+[    2.218190@0]- hdmitx: [0x10000103]: 0x00000008
+[    2.218193@0]- hdmitx: [0x10000104]: 0x00000001
+[    2.218197@0]- hdmitx: [0x10000170]: 0x00000010
+[    2.218199@0]- hdmitx: [0x10000180]: 0x000000ff
+[    2.218201@0]- hdmitx: [0x10000181]: 0x000000ff
+[    2.218203@0]- hdmitx: [0x10000182]: 0x00000003
+[    2.218205@0]- hdmitx: [0x10000183]: 0x00000007
+[    2.218207@0]- hdmitx: [0x10000184]: 0x0000003f
+[    2.218209@0]- hdmitx: [0x10000185]: 0x00000002
+[    2.218211@0]- hdmitx: [0x10000187]: 0x000000ff
+[    2.218213@0]- hdmitx: [0x10000188]: 0x00000003
+[    2.724305@1]- earc_rx_isr EARCRX_CMDC_TIMEOUT
+[    2.728797@1]- earc_rx_isr EARCRX_CMDC_IDLE2
+[    2.733019@1]- earc_rx_isr EARCRX_CMDC_DISC2
+[    2.737304@1]- earc_rx_isr EARCRX_CMDC_DISC1
+[    2.741592@1]- earc_rx_isr EARCRX_CMDC_LOSTHB
+[    2.751564@3]- meson_uart ff803000.serial: ttyS0 use xtal(24M) 24000000 change 0 to 115200
+[    2.754307@3]- console [ttyS0] enabled
+[    2.754307@3]- console [ttyS0] enabled
+[    2.761738@3]- bootconsole [aml-uart0] disabled
+[    2.761738@3]- bootconsole [aml-uart0] disabled
+[    2.771355@3]- meson_uart ffd24000.serial: ==uart1 reg addr = 00000000a9511830
+[    2.777996@3]- ffd24000.serial: ttyS1 at MMIO 0xffd24000 (irq = 32, base_baud = 1500000) is a meson_uart
+[    2.788872@3]- amlogic-new-usb2-v2 ffe09000.usb2phy: USB2 phy probe:phy_mem:0xffe09000, iomap phy_base:0xffffff800824c000
+[    2.799120@3]- amlogic-new-usb3-v2 ffe09080.usb3phy: USB3 phy probe:phy_mem:0xffe09080, iomap phy_base:0xffffff80082ab080
+[    2.811250@3]- failed to create debugfs directory
+[    2.813901@3]- failed to create debugfs directory
+[    2.819324@3]- aml_dma ff63e000.aml_dma: Aml dma
+[    2.824744@3]- aml_aes_dma ff63e000.aml_dma:aml_aes: Aml AES_dma
+[    2.829996@3]- aml_sha_dma ff63e000.aml_dma:aml_sha: Aml SHA1/SHA224/SHA256 dma
+[    2.837029@3]- gpio-keypad gpio_keypad: power key(116) registed.
+[    2.842591@3]- input: gpio_keypad as /devices/platform/gpio_keypad/input/input0
+[    2.850311@0]- meson-remote: remote_probe
+[    2.854306@0]- input: aml_keypad as /devices/platform/ff808040.rc/input/input1
+[    2.863983@0]- ion_dev soc:ion_dev: assigned reserved memory node linux,ion-dev
+[    2.868354@0]- ion-dev: ion fb_mem_init size=0x0x0000000001c00000, paddr=0x0x00000000e6c00000
+[    2.876771@0]- ion_dev soc:ion_dev: assigned reserved memory node linux,ion-fb
+[    2.884001@0]- ion-dev: failed get secure memory
+[    2.888691@0]- ion-dev: add heap type:0 id:0
+[    2.892787@0]- ion-dev: add heap type:5 id:5
+[    2.896997@0]- ion-dev: add heap type:4 id:4
+[    2.907762@0]- ion-dev: add heap type:5 id:6
+[    2.907791@0]- ion-dev: dev_ion_probe, create 4 heaps
+[    2.911673@0]- ge2d: ge2d_init_module
+[    2.916236@0]- ge2d: ge2d clock is 499 MHZ
+[    2.919189@0]- ge2d: reserved mem is not used
+[    2.923537@0]- ge2d: ge2d start monitor
+[    2.927949@0]- meson_uvm_allocator call init
+[    2.932492@0]- resman: amresource_mgr init success
+[    2.936567@0]- new arch is :0.[    2.939271@0]- [tsync_pcr_init]init success.
+[    2.943749@0]- amvideom vsync irq: 34, cpu_type:1
+[    2.948153@0]- create_ge2d_work_queue video task ok
+[    2.953624@0]- create_video_receiver video_render.0  00000000b46662b3, path_id:2 success
+[    2.961009@0]- create_video_receiver video_render.1  00000000dd704058, path_id:3 success
+[    2.969110@0]- hdmitx: hdcp: hdmitx_hdcp_init
+[    2.974069@0]- vout: vout2: fr_policy:0
+[    2.977666@0]- vout: vout2: clktree_init
+[    2.981328@0]- vout: vout2: init mode null set ok
+[    2.985795@0]- vout: vout2: aml_vout2_probe OK
+[    2.990364@0]- DI: di_module_init ok.
+[    2.994184@0]- dim:dim_module_init
+[    2.997759@0]- dim:dim_probe:
+[    3.000258@0]- dim:dim_probe: major 504
+[    3.004270@0]- di_que_alloc:ok
+[    3.007033@0]- di_que_alloc:ok
+[    3.010046@0]- di_que_alloc:ok
+[    3.013096@0]- di_que_alloc:ok
+[    3.016192@0]- dim:qbuf_int:qbuf_blk:end
+[    3.020041@0]- dim:qbuf_int:qbuf_mem:end
+[    3.023928@0]- dim:qbuf_int:qbuf_pat:end
+[    3.027827@0]- dim:qbuf_int:qbuf_iat:end
+[    3.031769@0]- dim:qbuf_int:qbuf_blk:end
+[    3.035629@0]- dim:qbuf_int:qbuf_mem:end
+[    3.039523@0]- dim:qbuf_int:qbuf_pat:end
+[    3.043426@0]- dim:qbuf_int:qbuf_iat:end
+[    3.047329@0]- dim:qbuf_int:qbuf_blk:end
+[    3.051264@0]- dim:qbuf_int:qbuf_mem:end
+[    3.055124@0]- dim:qbuf_int:qbuf_pat:end
+[    3.059021@0]- dim:qbuf_int:qbuf_iat:end
+[    3.062922@0]- dim:qbuf_int:qbuf_blk:end
+[    3.066862@0]- dim:qbuf_int:qbuf_mem:end
+[    3.070722@0]- dim:qbuf_int:qbuf_pat:end
+[    3.074621@0]- dim:qbuf_int:qbuf_iat:end
+[    3.078521@0]- dim:di_cfg_top_init_val:
+[    3.082362@0]- dim:di_cfg_top_init_val:finish
+[    3.086671@0]- dim:dim_tmode_preset:
+[    3.090221@0]- dim:	ch[0]:tmode[1]
+[    3.093588@0]- dim:	ch[1]:tmode[1]
+[    3.096977@0]- dim:	ch[2]:tmode[2]
+[    3.100390@0]- dim:	ch[3]:tmode[2]
+[    3.103751@0]- dev_vframe_init finish
+[    3.107565@0]- dim:match name: dim_sm1:id[19]
+[    3.111805@0]- di_multi multi-di: assigned reserved memory node linux,di_cma
+[    3.118795@0]- dim:di_cfg_top_dts
+[    3.122019@0]- dim:	flag_cma:1
+[    3.125075@0]- dim:di_cfg_top_dts:en_dat:0x0
+[    3.129318@0]- dim:mem size from dts:0x5800000
+[    3.133781@0]- dim:pre_irq:58
+[    3.136688@0]- dim:post_irq:59
+[    3.139706@0]- DI: dim_probe allocate rdma channel 0.
+[    3.144747@0]- dim:err:dim_get_vpu_clkb: get clk vpu error.
+[    3.150321@0]- DI: vpu clkb <334000000, 667000000>
+[    3.155108@0]- dim:vpu clkb =666666656.
+[    3.158954@0]- DI: afbc_prob:ver[2],_g12a,mode[0]
+[    3.163542@0]- dim:dip_init_pq_ops:19:(null)
+[    3.167854@0]- DI: support multi decoding 0x1e~0x1f~0x20.
+[    3.173276@0]- dim:dcntr_prob
+[    3.176113@0]- dim:qbuf_int:qbuf_sct:end
+[    3.180014@0]- dim:qbuf_int:qbuf_nin:end
+[    3.183939@0]- dim:bufq_nin_int:
+[    3.187120@0]- dim:qbuf_int:qbuf_ndis:end
+[    3.191101@0]- dim:bufq_ndis_int:
+[    3.194393@0]- dim:qfp_int:np_ready:end
+[    3.198237@0]- dim:qfp_int:np_kback:end
+[    3.202009@0]- dim:qfp_int:npst:end
+[    3.205492@0]- dim:qbuf_int:qbuf_sct:end
+[    3.209392@0]- dim:qbuf_int:qbuf_nin:end
+[    3.213284@0]- dim:bufq_nin_int:
+[    3.216538@0]- dim:qbuf_int:qbuf_ndis:end
+[    3.220480@0]- dim:bufq_ndis_int:
+[    3.223772@0]- dim:qfp_int:np_ready:end
+[    3.227584@0]- dim:qfp_int:np_kback:end
+[    3.231399@0]- dim:qfp_int:npst:end
+[    3.234900@0]- dim:qbuf_int:qbuf_sct:end
+[    3.238777@0]- dim:qbuf_int:qbuf_nin:end
+[    3.242665@0]- dim:bufq_nin_int:
+[    3.245866@0]- dim:qbuf_int:qbuf_ndis:end
+[    3.249889@0]- dim:bufq_ndis_int:
+[    3.253155@0]- dim:qfp_int:np_ready:end
+[    3.256965@0]- dim:qfp_int:np_kback:end
+[    3.260778@0]- dim:qfp_int:npst:end
+[    3.264249@0]- dim:qbuf_int:qbuf_sct:end
+[    3.268180@0]- dim:qbuf_int:qbuf_nin:end
+[    3.272047@0]- dim:bufq_nin_int:
+[    3.275260@0]- dim:qbuf_int:qbuf_ndis:end
+[    3.279239@0]- dim:bufq_ndis_int:
+[    3.282562@0]- dim:qfp_int:np_ready:end
+[    3.286353@0]- dim:qfp_int:np_kback:end
+[    3.290150@0]- dim:qfp_int:npst:end
+[    3.293616@0]- .[    3.295372@0]- .
+[    3.297146@0]- dim_probe:ok
+[    3.300022@0]- dim:dim_module_init finish
+[    3.303858@0]- dil:dil_init.
+[    3.307054@0]- dil:dil_init ok.
+[    3.310276@0]- rdma_register, rdma_table_addr 00000000c299ab51 rdma_table_addr_phy d6c58000 reg_buf 000000007880ad52
+[    3.320395@0]- rdma_register success, handle 3 table_size 512
+[    3.326344@0]- vdin vdin0: assigned reserved memory node linux,vdin0_cma
+[    3.332776@0]- chip:vdin hw_ver:0
+[    3.336030@0]- vdin0_wr_done=-22
+[    3.339242@0]- get fclk_div5 err
+[    3.342428@0]- vdin_drv_probe: vdin cannot get msr clk !!!
+[    3.347987@0]- vdin_drv_probe: driver initialized ok
+[    3.352980@0]- rdma_register, rdma_table_addr 000000009314fe2a rdma_table_addr_phy d6c59000 reg_buf 00000000d89b7e52
+[    3.363322@0]- rdma_register success, handle 4 table_size 512
+[    3.369335@0]- vdin vdin1: assigned reserved memory node linux,vdin1_cma
+[    3.375708@0]- chip:vdin hw_ver:0
+[    3.379004@0]- vdin1_wr_done=-22
+[    3.382274@0]- get fclk_div5 err
+[    3.385397@0]- vdin_drv_probe: vdin cannot get msr clk !!!
+[    3.390985@0]- vdin_drv_probe: driver initialized ok
+[    3.395985@0]- vdin_drv_init: vdin driver init done
+[    3.401160@0]- [viuin..]viuin_init_module done
+[    3.405384@0]- amvdec_csi module: init.
+[    3.408908@0]- amvdec_csi_init_module:major 502
+[    3.413698@0]- amvdec_csi module: init. ok
+[    3.417724@0]- amlvideo-000: V4L2 device registered as video10
+[    3.423288@0]- amlvid:info: v4l2_dev.name=:amlvideo-001
+[    3.428624@0]- amlvideo-001: V4L2 device registered as video23
+[    3.435000@0]- amlvideo2: V4L2 device registered as video12
+[    3.440279@0]- Reserved memory: failed to init DMA memory pool at 0x00000000f0900000, size 0 MiB
+[    3.448685@0]- PPMGRDRV: info: ppmgr_dev major:501
+[    3.454242@0]- ionvideo-000: V4L2 device registered as video13
+[    3.460131@0]- ionvideo-008: V4L2 device registered as video21
+[    3.465430@0]- picdec: picdec_driver_probe called.
+[    3.470014@0]- picdec: probe of picdec failed with error -22
+[    3.475584@0]- videosync_create_instance dev_s 0000000079d82359,dev_s->dev 00000000a18831bd
+[    3.483776@0]- videosync_create_instance reg videosync.0
+[    3.489066@3]- videosync_thread started
+[    3.489423@0]- v4lvideo-000: V4L2 device registered as video30
+[    3.499305@0]- v4lvideo-008: V4L2 device registered as video38
+[    3.504413@0]- video_composer_module_init_1
+[    3.508896@0]- video_composer_probe_3.1:ports[i].name=video_composer.0, i=0
+[    3.515711@0]- video_composer_probe_3.1:ports[i].name=video_composer.1, i=1
+[    3.522531@0]- video_composer_probe num=2
+[    3.526557@0]- videotunnel init
+[    3.529997@0]- aml_vecm_init:module init
+[    3.533925@0]- VECM probe start
+[    3.536849@0]- vlock_status_init vlock_en:1
+[    3.536859@0]- lcd vlock_en=1, vlock_mode=0x4
+[    3.545047@0]- pixel_probe: vpp probe func error!
+[    3.549834@0]- aml_vecm_probe: ok
+[    3.553088@0]- amdolby_vision_init:module init
+[    3.557936@0]- 
+[    3.557936@0]-  amdolby_vision probe start & ver: 20181220
+[    3.564656@0]- 
+[    3.564656@0]-  cpu_id=2 tvmode=0
+[    3.569691@0]h hdmitx: hdmitx_set_drm_pkt: tf=1, cf=1, colormetry=0
+[    3.576111@0]- dolby_vision_init_receiver(dvel)
+[    3.580423@0]- dolby_vision_init_receiver: dvel
+[    3.585152@0]- amdolby_vision_probe: ok
+[    3.588741@0]- g12 dovi disable in uboot
+[    3.592705@0]- prime_sl module init
+[    3.596861@0]- vm_init .
+[    3.599656@0]- aml_vrtc rtc: rtc core: registered aml_vrtc as rtc0
+[    3.604945@0]- input: aml_vkeypad as /devices/platform/rtc/input/input2
+[    3.613181@0]- input: cec_input as /devices/virtual/input/input3
+[    3.617622@0]- cectx ff80023c.aocec: not find 'port_num'
+[    3.622639@0]- get B default state
+[    3.626013@0]- cectx ff80023c.aocec: no clock regs
+[    3.632258@0]- cectx ff80023c.aocec: [hdmitx_notify_callback] unsupported notify:3
+[    3.638319@0]- cectx ff80023c.aocec: wakeup_reason:0x0
+[    3.643480@0]- cectx ff80023c.aocec: wakeup_data: 0x0
+[    3.649075@0]- meson ts init
+[    3.651362@0]- tsensor id: 0
+[    3.654323@0]- r1p1_tsensor_read  valid cnt is 0
+[    3.658773@0]- tsensor trim info: 0xfa008059!
+[    3.663101@0]- tsensor hireboot: 0xc0ff2aa0
+[    3.667413@0]- meson ts init
+[    3.670124@0]- tsensor id: 1
+[    3.673098@0]- r1p1_tsensor_read  valid cnt is 0
+[    3.677574@0]- tsensor trim info: 0xfa00001c!
+[    3.681956@0]- tsensor hireboot: 0xc0ff2a70
+[    3.686223@0]- audio_dsp: [dsp]register dsp to char divece(257)
+[    3.692143@0]- amaudio: amaudio: driver amaudio init!
+[    3.697389@0]- amaudio: amaudio_init - amaudio: driver amaudio succuess!
+[    3.704889@0]- amlkaraoke init success!
+[    3.707757@0]- sysled: module init
+[    3.711533@0]- meson_wdt ffd0f0d0.watchdog: start watchdog
+[    3.716413@0]- meson_wdt ffd0f0d0.watchdog: create hrtimer for watch dog
+[    3.723257@0]- meson_wdt ffd0f0d0.watchdog: AML Watchdog Timer probed done
+[    3.730905@0]- not get gpio_en
+[    3.732953@0]- not get gpio_btwakeup
+[    3.736589@0]- request_irq error ret=-22
+[    3.740373@0]- dev_pm_set_wake_irq failed: -22
+[    3.744896@0]- input: input_btrcu as /devices/platform/bt-dev/input/input4
+[    3.753098@0]- dmc_monitor_probe
+[    3.755006@0]- page_trace_module_init, create sysfs failed
+[    3.761028@0]- atv_demod: aml_atvdemod_init: OK, atv demod version: V2.28.
+[    3.767439@0]- defendkey ff630218.defendkey: Reserved memory is not enough!
+[    3.774041@0]- defendkey: probe of ff630218.defendkey failed with error -22
+[    3.781780@0]- bl40: bl40 probe
+[    3.785167@0]- usbcore: registered new interface driver snd-usb-audio
+[    3.792130@0]- aml_codec_T9015 ff632000.t9015: aml_T9015_audio_codec_probe
+[    3.797369@0]- T9015 acodec used by auge, tdmout:1
+[    3.804993@0]- asoc debug: aml_audio_controller_probe-130
+[    3.808334@0]- aml_tdm_platform_probe, tdm ID = 0, lane_cnt = 2
+[    3.813418@0]- snd_tdm ff660000.audiobus:tdm@0: lane_mask_out = 1, lane_oe_mask_out = 0
+[    3.821541@0]- snd_tdm ff660000.audiobus:tdm@0: neither mclk_pad nor mclk2pad set
+[    3.828954@0]- aml_tdm_platform_probe(), share en = 1[    3.833723@0]- No channel mask node Channel_Mask
+[    3.838545@0]- aml_tdm_platform_probe, tdm ID = 1, lane_cnt = 8
+[    3.844235@0]- TDM id 1 samesource_sel:3
+[    3.848049@0]- snd_tdm ff660000.audiobus:tdm@1: lane_mask_out = 1, lane_oe_mask_out = 0
+[    3.856415@0]- TDM id 1 output clk enable:1
+[    3.860198@0]- aml_tdm_platform_probe(), share en = 1[    3.865022@0]- No channel mask node Channel_Mask
+[    3.869683@0]- TDM id 1 tuning clk enable:1
+[    3.873984@0]- aml_tdm_platform_probe, tdm ID = 2, lane_cnt = 4
+[    3.879717@0]- snd_tdm ff660000.audiobus:tdm@2: lane_mask_out = 1, lane_oe_mask_out = 0
+[    3.887898@0]- aml_tdm_platform_probe(), share en = 1[    3.892513@0]- No channel mask node Channel_Mask
+[    3.897933@0]- aml_spdif_platform_probe, spdif ID = 0
+[    3.902669@0]- SPDIF id 0 asrc_id:0 auto_asrc:0
+[    3.906720@0]- Spdif id 0 tuning clk enable:1
+[    3.910976@0]- aml_spdif_platform_probe, register soc platform
+[    3.916894@0]- aml_spdif_platform_probe, spdif ID = 1
+[    3.921879@0]- aml_spdif_platform_probe, register soc platform
+[    3.928716@0]- default set lane_mask_in as all lanes.
+[    3.932719@0]- aml_pdm_platform_probe pdm filter mode from dts:1
+[    3.938608@0]- aml_pdm_platform_probe pdm train sample count from dts:-1
+[    3.945290@0]- aml_pdm_platform_probe, register soc platform
+[    3.951519@0]- audio-ddr-manager ff660000.audiobus:ddr_manager: 0, irqs toddr 19, frddr 23
+[    3.959181@0]- audio-ddr-manager ff660000.audiobus:ddr_manager: 1, irqs toddr 20, frddr 24
+[    3.967469@0]- audio-ddr-manager ff660000.audiobus:ddr_manager: 2, irqs toddr 21, frddr 25
+[    3.975645@0]- audio-ddr-manager ff660000.audiobus:ddr_manager: 3, irqs toddr 22, frddr 26
+[    3.984527@0]- 	datain_src:4, datain_chnum:2, datain_chumask:3
+[    3.989661@0]- 	datalb_src:1, datalb_chnum:2, datalb_chmask:3
+[    3.995369@0]- 	datain_lane_mask:0x1, datalb_lane_mask:0x1
+[    4.000891@0]- datalb_format: 1, chmask for lanes: 0x3
+[    4.006265@0]- loopback_platform_probe, p_loopback->id:0 register soc platform
+[    4.014464@0]- effect_platform_probe, line:581
+[    4.017822@0]- eqdrc_clk_set, src pll:399999993, clk:199999997
+[    4.023381@0]- effect_platform_probe 	 module:1, lane_mask:1, ch_mask:3
+[    4.031273@0]- vad_platform_probe vad data source sel:4, level:1
+[    4.036205@0]- input: vad_keypad as /devices/platform/soc/ff660000.audiobus/ff660000.audiobus:vad/input/input5
+[    4.046457@0]- Register vad
+[    4.258268@0]- aml_spdif_component_probe
+[    4.258316@0]- aml_spdif_component_probe
+[    4.260524@0]- asoc-aml-card auge_sound: control 2:0:0:I2SIn CLK:0 is already present
+[    4.268317@0]- snd_tdm ff660000.audiobus:tdm@1: ASoC: Failed to add I2SIn CLK: -16
+[    4.275804@0]- aml_dai_tdm_probe, failed add snd tdm controls
+[    4.281533@0]- asoc-aml-card auge_sound: control 2:0:0:I2SIn CLK:0 is already present
+[    4.289361@0]- snd_tdm ff660000.audiobus:tdm@2: ASoC: Failed to add I2SIn CLK: -16
+[    4.296879@0]- aml_dai_tdm_probe, failed add snd tdm controls
+[    4.302622@0]- asoc debug: earc_dai_probe
+[    4.306578@0]- aml_dai_set_tdm_slot(), txmask(0xff), rxmask(0xff)
+[    4.312636@0]- 	lanes_out_cnt(1), lanes_in_cnt(1)
+[    4.317347@0]- 	lanes_lb_cnt(0)
+[    4.320440@0]- 	slots(8), slot_width(32)
+[    4.324337@0]- 	lanes_oe_out_cnt(0), lanes_oe_in_cnt(0)
+[    4.329547@0]- asoc aml_dai_set_tdm_fmt, 0x4004, 00000000961e5c12, id(0), clksel(0)
+[    4.337206@0]- master_mode(1), binv(1), finv(0) out_skew(2), in_skew(3)
+[    4.344289@0]- asoc-aml-card auge_sound: multicodec <-> TDM-A mapping ok
+[    4.350487@0]- aml_dai_set_tdm_slot(), txmask(0x3), rxmask(0x3)
+[    4.356318@0]- 	lanes_out_cnt(1), lanes_in_cnt(1)
+[    4.360994@0]- 	lanes_lb_cnt(0)
+[    4.364114@0]- 	slots(2), slot_width(32)
+[    4.368062@0]- 	lanes_oe_out_cnt(0), lanes_oe_in_cnt(0)
+[    4.373242@0]- asoc aml_dai_set_tdm_fmt, 0x4001, 00000000a7578947, id(1), clksel(1)
+[    4.380851@0]- master_mode(1), binv(1), finv(1) out_skew(2), in_skew(3)
+[    4.387822@0]- asoc-aml-card auge_sound: multicodec <-> TDM-B mapping ok
+[    4.394114@0]- aml_dai_set_tdm_slot(), txmask(0x3), rxmask(0x3)
+[    4.400038@0]- 	lanes_out_cnt(1), lanes_in_cnt(1)
+[    4.404676@0]- 	lanes_lb_cnt(0)
+[    4.407808@0]- 	slots(2), slot_width(32)
+[    4.411697@0]- 	lanes_oe_out_cnt(0), lanes_oe_in_cnt(0)
+[    4.416939@0]- asoc aml_dai_set_tdm_fmt, 0x4001, 00000000e3c9a1a3, id(2), clksel(2)
+[    4.424527@0]- master_mode(1), binv(1), finv(1) out_skew(2), in_skew(3)
+[    4.431503@0]- asoc-aml-card auge_sound: dummy <-> TDM-C mapping ok
+[    4.437672@0]- asoc-aml-card auge_sound: dummy <-> ff660000.audiobus:pdm mapping ok
+[    4.445003@0]- aml_dai_set_spdif_fmt , fmt 0x4000
+[    4.449839@0]- aml_spdif_new spdif_a, clk continuous:1
+[    4.454771@0]- spdifout_play_with_zerodata_free, spdif id:0
+[    4.460601@0]- asoc-aml-card auge_sound: dummy <-> SPDIF mapping ok
+[    4.466611@0]- set normal 128fs
+[    4.469726@0]- 	 set spdifout clk:6144000, mpll:24576000
+[    4.474966@0]- 	 get spdifout clk:6143997, mpll:24575987
+[    4.480263@0]- aml_dai_set_spdif_fmt , fmt 0x4010
+[    4.485065@0]- aml_spdif_new spdif_b, clk continuous:1
+[    4.490047@0]- spdifout_play_with_zerodata_free, spdif id:1
+[    4.495702@0]- asoc-aml-card auge_sound: dummy <-> SPDIF-B mapping ok
+[    4.502051@0]- asoc earc_dai_set_fmt, 0x4000, 000000008540203f
+[    4.508140@0]- asoc-aml-card auge_sound: dummy <-> ff663800.earc mapping ok
+[    4.514773@0]- 
+[    4.514773@0]- loopback_dai_set_sysclk, 0, 12288000, 0
+[    4.521658@0]- asoc loopback_dai_set_fmt, 0x4010, 00000000e0141aed
+[    4.527991@0]- asoc-aml-card auge_sound: dummy <-> ff660000.audiobus:loopback@0 mapping ok
+[    4.538385@0]- snd_card_add_kcontrols card:000000007d30e1db
+[    4.541604@0]- eq/drc v1 function enable
+[    4.545442@0]- no node audio_effect for eq/drc info!
+[    4.550480@0]- Failed to add audio effects v1 controls
+[    4.555642@0]- u32 classifier
+[    4.558433@0]-     Actions configured
+[    4.562057@0]- Netfilter messages via NETLINK v0.30.
+[    4.567303@0]- nf_conntrack version 0.5.0 (16384 buckets, 65536 max)
+[    4.573475@0]- ctnetlink v0.93: registering with nfnetlink.
+[    4.579259@0]- xt_time: kernel timezone is -0000
+[    4.583636@0]- gre: GRE over IPv4 demultiplexor driver
+[    4.588604@0]- IPv4 over IPsec tunneling driver
+[    4.593641@0]- ip_tables: (C) 2000-2006 Netfilter Core Team
+[    4.598800@0]- arp_tables: arp_tables: (C) 2002 David S. Miller
+[    4.604684@0]- Initializing XFRM netlink socket
+[    4.609064@0]- IPsec XFRM device driver
+[    4.613326@0]- NET: Registered protocol family 10
+[    4.618559@0]- mip6: Mobile IPv6
+[    4.620749@0]- ip6_tables: (C) 2000-2006 Netfilter Core Team
+[    4.627521@0]- NET: Registered protocol family 17
+[    4.631093@0]- NET: Registered protocol family 15
+[    4.635889@0]- l2tp_core: L2TP core driver, V2.0
+[    4.640348@0]- l2tp_ppp: PPPoL2TP kernel driver, V2.0
+[    4.646036@0]- Registered swp emulation handler
+[    4.649929@0]- Registered cp15_barrier emulation handler
+[    4.655155@0]- Registered setend emulation handler
+[    4.659935@0]- disable EAS feature
+[    4.663913@0]- registered taskstats version 1
+[    4.668406@2]- dwc3 ff500000.dwc3: Configuration mismatch. dr_mode forced to host
+[    4.677906@2]- xhci-hcd xhci-hcd.0.auto: xHCI Host Controller
+[    4.680836@2]- xhci-hcd xhci-hcd.0.auto: new USB bus registered, assigned bus number 1
+[    4.689051@2]- xhci-hcd xhci-hcd.0.auto: hcc params 0x0228fe6c hci version 0x110 quirks 0x20010010
+[    4.697678@2]- xhci-hcd xhci-hcd.0.auto: irq 15, io mem 0xff500000
+[    4.704484@3]- hub 1-0:1.0: USB hub found
+[    4.707797@3]- hub 1-0:1.0: 2 ports detected
+[    4.712379@3]- xhci-hcd xhci-hcd.0.auto: xHCI Host Controller
+[    4.717737@3]- xhci-hcd xhci-hcd.0.auto: new USB bus registered, assigned bus number 2
+[    4.725675@3]- usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+[    4.734617@0]- hub 2-0:1.0: USB hub found
+[    4.737932@0]- hub 2-0:1.0: 1 port detected
+[    4.743033@0]- aml_vrtc rtc: setting system clock to 2015-01-01 00:00:13 UTC (1420070413)
+[    4.750671@0]- dwc_otg ff400000.dwc2_a: dwc_otg_driver_probe(0000000011689df3)
+[    4.757455@0]- dwc_otg: usb0: type: 2 speed: 0, config: 0, dma: 0, id: 0, phy: ffe09000, ctrl: 0
+[    4.766187@0]- dwc_otg ff400000.dwc2_a: base=0xffffff800c500000
+[    4.772138@0]- dwc_otg ff400000.dwc2_a: dwc_otg_device=0x00000000bd67806c
+[    4.879074@2]- dwc_otg: Core Release: 3.30a
+[    4.879101@2]- dwc_otg: Setting default values for core params
+[    4.883439@2]- dwc_otg: curmode: 0, host_only: 0
+[    4.888043@2]- dwc_otg ff400000.dwc2_a: DMA config: BURST_DEFAULT
+[    4.906360@2]- dwc_otg: Using Buffer DMA mode
+[    4.906385@2]- dwc_otg: OTG VER PARAM: 1, OTG VER FLAG: 1
+[    4.910462@2]- dwc_otg: Working on port type = SLAVE
+[    4.915402@2]- dwc_otg: Dedicated Tx FIFOs mode
+[    4.920362@2]- amlogic-new-usb3-v2 ffe09080.usb3phy: host mode
+[    4.927051@2]- lcd extern: key_valid: 0
+[    4.929567@2]- lcd extern: aml_lcd_extern_probe ok
+[    4.934922@2]- bl: chip type/name: (8-sm1)
+[    4.938391@2]- bl: key_valid: 0
+[    4.941479@2]- bl: aml_bl_config_load from dts
+[    4.945917@2]- bl: load: backlight_0
+[    4.949476@2]- bl error: failed to get bl_power_attr
+[    4.954409@2]- bl: bl pwm_port: PWM_F(5)
+[    4.958311@2]- bl: find en_sequence_reverse: 0
+[    4.962724@2]- bl: name              = backlight_pwm
+[    4.967668@2]- bl: method            = pwm(1)
+[    4.972096@2]- bl: register pwm_ch(5) 0x00000000520e6c03
+[    4.978043@2]- bl: probe OK
+[    4.980788@2]- meson_cdev probe
+[    4.983298@2]- meson_cdev index: 0
+[    4.986756@2]- meson_cdev index: 1
+[    4.989930@2]- cpucore_cooling_register, max_cpu_core_num:4
+[    4.995616@2]- meson_cdev index: 2
+[    4.998895@2]- meson_cdev index: 3
+[    5.002290@2]- find tzd id: 0
+[    5.005325@2]- find tzd id: 0
+[    5.008190@2]- meson_cdev probe done
+[    5.011921@2]- gxbb_pm: enter meson_pm_probe!
+[    5.016029@2]- no vddio3v3_en pin[    5.019153@2]- pm-meson aml_pm: Can't get switch_clk81
+[    5.024287@2]- gxbb_pm: meson_pm_probe done
+[    5.028693@2]- failed to create debug_lockup
+[    5.032850P    5.039435@2]- meson_uart ff803000.serial: ttyS0 use xtal(24M) 24000000 change 115200 to 115200
+[    5.043902@2]- Freeing unused kernel memory: 4608K
+[    5.066441@2]- init: init first stage started!
+[    5.066605@2]- init: Unable to open /lib/modules, skipping module loading.
+[    5.072401@2]- init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[    5.080895@2]- init: [libfstab] ReadFstabFromDt(): failed to read fstab from dt
+[    5.126879@2]- init: AVB is not enabled, skip verity setup for '/metadata'
+[    5.129106@0]- init: [libfs_mgr] superblock s_max_mnt_count:65535,/dev/block/metadata
+[    5.136419@0]- init: [libfs_mgr] Filesystem on /dev/block/metadata was not cleanly shutdown; state flags: 0x1, incompat feature flags: 0x46
+[    5.159252@0]- EXT4-fs (mmcblk0p13): recovery complete
+[    5.160257@0]- EXT4-fs (mmcblk0p13): mounted filesystem with ordered data mode. Opts: errors=remount-ro
+[    5.168334@0]- init: [libfs_mgr] check_fs(): mount(/dev/block/metadata,/metadata,ext4)=0: Success
+[    5.197669@3]- init: [libfs_mgr] umount_retry(): unmount(/metadata) succeeded
+[    5.199368@3]- init: [libfs_mgr] Not running /system/bin/e2fsck on /dev/block/metadata (executable not in system image)
+[    5.210971@3]- EXT4-fs (mmcblk0p13): Ignoring removed nomblk_io_submit option
+[    5.220415@3]- EXT4-fs (mmcblk0p13): mounted filesystem with ordered data mode. Opts: nodelalloc,nomblk_io_submit,errors=panic
+[    5.233218@3]- EXT4-fs (mmcblk0p18): warning: mounting unchecked fs, running e2fsck is recommended
+[    5.238853@3]- EXT4-fs (mmcblk0p18): mounted filesystem without journal. Opts: errors=remount-ro
+[    5.275498@3]- EXT4-fs (mmcblk0p18): mounted filesystem without journal. Opts: barrier=1,inode_readahead_blks=8
+[    5.286085@3]- EXT4-fs (mmcblk0p16): mounted filesystem without journal. Opts: barrier=1,inode_readahead_blks=8
+[    5.293800@3]- EXT4-fs (mmcblk0p3): mounted filesystem without journal. Opts: barrier=1,inode_readahead_blks=8
+[    5.303895@3]- EXT4-fs (mmcblk0p17): mounted filesystem without journal. Opts: barrier=1,inode_readahead_blks=8
+[    5.313284@3]- EXT4-fs (mmcblk0p9): mounted filesystem without journal. Opts: barrier=1,inode_readahead_blks=8
+[    5.348313@0]- init: 25 output lines suppressed due to ratelimiting
+[    5.438873@0]- init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[    5.445789@0]- init: Opening SELinux policy
+[    5.456144@0]- init: Loading SELinux policy
+[    5.463157@0]- SELinux: 16384 avtab hash slots, 40788 rules.
+[    5.489409@0]- SELinux: 16384 avtab hash slots, 40788 rules.
+[    5.489514@0]- SELinux:  1 users, 4 roles, 2362 types, 0 bools, 1 sens, 1024 cats
+[    5.496882@0]- SELinux:  107 classes, 40788 rules
+[    5.506387@0]- SELinux:  Completing initialization.
+[    5.506419@0]- SELinux:  Setting up existing superblocks.
+[    5.637095@0]- audit: type=1403 audit(1420070414.388:2): policy loaded auid=4294967295 ses=4294967295
+[    5.648574@0]- selinux: SELinux: Loaded file context from:
+[    5.648621@0]- selinux: 		/system/etc/selinux/plat_file_contexts
+[    5.654553@0]- selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[    5.661273@0]- selinux: 		/product/etc/selinux/product_file_contexts
+[    5.667646@0]- selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[    5.673752@0]- selinux: 		/odm/etc/selinux/odm_file_contexts
+[    5.704695@0]- init: init second stage started!
+[    5.758930@0]- selinux: SELinux: Loaded file context from:
+[    5.758977@0]- selinux: 		/system/etc/selinux/plat_file_contexts
+[    5.764811@0]- selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[    5.771721@0]- selinux: 		/product/etc/selinux/product_file_contexts
+[    5.777992@0]- selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[    5.784141@0]- selinux: 		/odm/etc/selinux/odm_file_contexts
+[    5.868272@0]- init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[    5.883039@3]- audit: type=1107 audit(1420070414.636:3): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=config.disable_bluetooth pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:config_prop:s0 tclass=property_service permissive=1'
+[    5.907779@0]- init: Overriding previous property 'tombstoned.max_tombstone_count':'50' with new value '10'
+[    5.915279@0]- init: Could not set 'ro.boot.dynamic_partitions' to 'true' while loading .prop filesRead-only property was already set
+[    5.966353@0]- audit: type=1400 audit(1420070414.720:4): avc:  denied  { relabelto } for  pid=1 comm="init" name="cache" dev="tmpfs" ino=10298 scontext=u:r:init:s0 tcontext=u:object_r:cache_block_device:s0 tclass=lnk_file permissive=1
+[    5.982560@0]- audit: type=1400 audit(1420070414.736:5): avc:  denied  { relabelto } for  pid=1 comm="init" name="cri_data" dev="tmpfs" ino=10286 scontext=u:r:init:s0 tcontext=u:object_r:cri_data_block_device:s0 tclass=lnk_file permissive=1
+[    6.095263@3]- cgroup: cgroup2: unknown option "memory_recursiveprot"
+[    6.215367@2]- ueventd: ueventd started!
+[    6.219569@2]- selinux: SELinux: Loaded file context from:
+[    6.219612@2]- selinux: 		/system/etc/selinux/plat_file_contexts
+[    6.225455@2]- selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[    6.232340@2]- selinux: 		/product/etc/selinux/product_file_contexts
+[    6.238630@2]- selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[    6.244766@2]- selinux: 		/odm/etc/selinux/odm_file_contexts
+[    6.250768@2]- ueventd: Parsing file /system/etc/ueventd.rc...
+[    6.256697@0]- ueventd: Added '/vendor/etc/ueventd.rc' to import list
+[    6.262703@0]- ueventd: Added '/odm/etc/ueventd.rc' to import list
+[    6.314144@1]- apexd: Started. subcommand = --bootstrap
+[    6.315503@1]- apexd-bootstrap: Scanning /odm/apex for pre-installed ApexFiles
+[    6.321081@1]- apexd-bootstrap: /odm/apex does not exist. Skipping
+[    6.327422@1]- apexd-bootstrap: Scanning /vendor/apex for pre-installed ApexFiles
+[    6.334673@1]- apexd-bootstrap: /vendor/apex does not exist. Skipping
+[    6.341093@1]- apexd-bootstrap: Scanning /product/apex for pre-installed ApexFiles
+[    6.348633@1]- apexd-bootstrap: /product/apex does not exist. Skipping
+[    6.355073@1]- apexd-bootstrap: Scanning /system_ext/apex for pre-installed ApexFiles
+[    6.362916@1]- apexd-bootstrap: /system_ext/apex does not exist. Skipping
+[    6.369645@1]- apexd-bootstrap: Scanning /system/apex for pre-installed ApexFiles
+[    6.866796@0]- EXT4-fs (loop2): mounted filesystem without journal. Opts: (null)
+[    6.870848@2]- EXT4-fs (loop1): mounted filesystem without journal. Opts: (null)
+[    6.879253@0]- EXT4-fs (loop0): mounted filesystem without journal. Opts: (null)
+[    6.900785@2]- apexd: 50 output lines suppressed due to ratelimiting
+[    7.119042@1]- Trying to create more than 5 SchedTune boosting groups
+[    7.120896@1]- Trying to create more than 5 SchedTune boosting groups
+[    7.255299@2]- servicemanager: Starting sm instance on /dev/binder
+[    7.256026@2]- binder: 3342:3342 ioctl 40046210 fffc6368 returned -22
+[    7.268151@1]- binder: 3343:3343 ioctl 40046210 ffaae840 returned -22
+[    7.272457@2]- unifykey: _amlkey_init_gen() enter!
+[    7.275990@0]- SELinux: SELinux: Loaded service context from:
+[    7.279517@1]- emmc_key_read:115, read ok
+[    7.279576@0]- SELinux: 		/system/etc/selinux/plat_service_contexts
+[    7.279614@0]- SELinux: 		/system_ext/etc/selinux/system_ext_service_contexts
+[    7.279646@0]- SELinux: 		/product/etc/selinux/product_service_contexts
+[    7.279676@0]- SELinux: 		/vendor/etc/selinux/vendor_service_contexts
+[    7.279707@0]- SELinux: 		/odm/etc/selinux/odm_service_contexts
+[    7.315755@1]- unifykey: _amlkey_init_gen() storagekey_info.buffer=000000009dae90fe, storagekey_info.size = 40000!
+[    7.329637@0]- logd.auditd: start
+[    7.329687@0]- logd.klogd: 6963521335
+console:/ $ [    7.358543@0]- vndservicemanager: Starting sm instance on /dev/vndbinder
+[    7.360489@3]- binder: 3344:3344 ioctl 40046210 ffe09c68 returned -22
+[    7.367541@2]- SELinux: SELinux: Loaded vndservice context from:
+[    7.372133@2]- SELinux: 		/vendor/etc/selinux/vndservice_contexts
+[    7.397717@3]- binder: 3355:3355 ioctl 40046210 ff86df10 returned -22
+[    7.399466@1]- cutils-trace: Error opening trace file: No such file or directory (2)
+[    7.448226@3]- binder: 3354:3354 ioctl 40046210 ff9a8948 returned -22
+[    7.449237@3]- binder: 3354:3354 ioctl 40046210 ff9a88f0 returned -22
+[    7.459512@2]- vdc: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[    7.467362@2]- vdc: Waited 50ms for vold
+[    7.472582@2]- Checkpoint: No magic
+[    7.474905@2]- vdc: Command: checkpoint restoreCheckpoint /dev/block/data Failed: Status(-8, EX_SERVICE_SPECIFIC): '22: No magic'
+[    7.509610@2]- binder: 3427:3427 ioctl 40046210 ffdc6390 returned -22
+[    7.511580@2]- vdc: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[    7.522359@2]- vdc: Waited 0ms for vold
+[    7.526955@2]- servicemanager: getDeviceHalManifest: Reading VINTF information.
+[    7.537224@2]- servicemanager: Loaded APEX Infos from /bootstrap-apex/apex-info-list.xml
+[    7.546695@3]- vold: Error getting bootctrl v1.0 module.
+[    7.815029@3]- EXT4-fs (mmcblk0p20): recovery complete
+[    7.815674@3]- EXT4-fs (mmcblk0p20): mounted filesystem with ordered data mode. Opts: errors=remount-ro
+[    7.891967@0]- e2fsck: e2fsck 1.46.6 (1-Feb-2023)
+[    7.939625@0]- e2fsck: Pass 1: Checking inodes, blocks, and sizes
+[    8.065518@0]- e2fsck: Inode 375762 extent tree (at level 1) could be shorter.  Optimize? yes
+[    8.068469@0]- e2fsck: 
+[    8.270890@2]- e2fsck: Pass 1E: Optimizing extent trees
+[    8.271000@0]- e2fsck: Pass 2: Checking directory structure
+[    8.461706@2]- e2fsck: Pass 3: Checking directory connectivity
+[    8.464050@2]- e2fsck: Pass 4: Checking reference counts
+[    8.573735@0]- e2fsck: Pass 5: Checking group summary information
+[    8.641016@0]- e2fsck: [QUOTA WARNING] Usage inconsistent for ID 10087:actual (115511296, 645) != expected (115515392, 645)
+[    8.748529@3]- EXT4-fs (mmcblk0p20): Ignoring removed nomblk_io_submit option
+[    8.758825@3]- EXT4-fs (mmcblk0p20): mounted filesystem with ordered data mode. Opts: nodelalloc,nomblk_io_submit,errors=panic
+[    8.775522@3]- EXT4-fs (mmcblk0p10): recovery complete
+[    8.776135@3]- EXT4-fs (mmcblk0p10): mounted filesystem with ordered data mode. Opts: errors=remount-ro
+[    8.845663@1]- EXT4-fs (mmcblk0p10): Ignoring removed nomblk_io_submit option
+[    8.849518@3]- EXT4-fs (mmcblk0p10): mounted filesystem with ordered data mode. Opts: nodelalloc,nomblk_io_submit,errors=panic
+[    8.885369@1]- media_clock: loading out-of-tree module taints kernel.
+[    8.887911@1]- register clk_set_setting cpu[43]
+[    8.894398@3]- Registered firmware driver success.
+[    8.896378@3]- Try to load video/h264_enc.bin  ...
+[    8.902350@1]- load firmware size : 76288, Name : video/h264_enc.bin.
+[    8.907346@1]- Try to load video/video_ucode.bin  ...
+[    8.928027@3]- load firmware size : 1801728, Name : video/video_ucode.bin.
+[    8.936943@0]- Registered frame rate driver success.
+[    8.953378@3]- Can not create debugfs for vdec_profile
+[    8.969884@1]- Amlogic A/V streaming port init
+[    8.973232@2]- get gate demux control ok 00000000fdac02c8
+[    8.974086@2]- get gate parser_top control ok 000000002af96340
+[    8.980035@2]- get gate vdec control ok 00000000aca942d2
+[    8.985272@2]- get gate clk_81 control ok 000000005696d0ca
+[    8.990727@2]- get gate clk_vdec_mux control ok 000000005d200fca
+[    8.996763@2]- get gate clk_hcodec_mux control ok 000000007df0d02a
+[    9.002881@2]- get gate clk_hevc_mux control ok 000000005a1052f8
+[    9.008839@2]- get gate clk_hevcb_mux control ok 000000000d4edbda
+[    9.014923@2]- get gate ahbarb0 control ok 00000000787be6c2
+[    9.020395@2]- get gate asyncfifo control failed           (null)
+[    9.026473@2]- get gate clk_hevcf_mux control failed           (null)
+[    9.032851@2]- get mux clk err.
+[    9.035981@2]- get mux clk err.
+[    9.063348@2]- binder: 3535:3535 ioctl 40046210 ff88d640 returned -22
+[    9.141556@1]- binder: 3537:3537 ioctl 40046210 ff94fa10 returned -22
+[    9.147360@1]- binder: 3537:3537 ioctl 40046210 ff94f9e0 returned -22
+[    9.177428@1]- binder: 3545:3545 ioctl 40046210 ffa3e440 returned -22
+[    9.202002@0]- binder: 3544:3544 ioctl 40046210 ffd4c4f0 returned -22
+[    9.205779@2]- binder: 3539:3539 ioctl 40046210 ffcc4810 returned -22
+[    9.212118@3]- binder: 3546:3546 ioctl 40046210 ffe47a20 returned -22
+[    9.216974@3]- vdc: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[    9.227537@3]- vdc: Waited 0ms for vold
+[    9.255830@3]- binder: 3538:3538 ioctl 40046210 ffdd51d0 returned -22
+[    9.258029@0]- binder: 3538:3551 ioctl 40046210 f40b6c98 returned -22
+[    9.304836@2]- fscrypt: AES-256-CTS-CBC using implementation "cts(cbc-aes-ce)"
+[    9.311775@2]- fscrypt: AES-256-XTS using implementation "xts-aes-ce"
+[    9.353700@3]- binder: 3566:3566 ioctl 40046210 ff8be6f0 returned -22
+[    9.356565@0]- incfs: IncFs_Features: failed to open features dir, assuming v1/none.: No such file or directory
+[    9.387252@3]- vold: keystore2 Keystore earlyBootEnded returned service specific error: -68
+[    9.421484@2]- logd: logd reinit
+[    9.423949@0]- logd: FrameworkListener: read() failed (Connection reset by peer)
+[    9.437942@3]- apexd: Started. subcommand = (null)
+[    9.438342@3]- binder: 3570:3570 ioctl 40046210 ffc53638 returned -22
+[    9.444775@3]- apexd: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[    9.455819@3]- apexd: Scanning /odm/apex for pre-installed ApexFiles
+[    9.461887@3]- apexd: /odm/apex does not exist. Skipping
+[    9.467099@3]- apexd: Scanning /vendor/apex for pre-installed ApexFiles
+[    9.473669@3]- apexd: /vendor/apex does not exist. Skipping
+[    9.479221@3]- apexd: Scanning /product/apex for pre-installed ApexFiles
+[    9.485884@3]- apexd: /product/apex does not exist. Skipping
+[    9.491537@3]- apexd: Scanning /system_ext/apex for pre-installed ApexFiles
+[    9.498439@3]- apexd: /system_ext/apex does not exist. Skipping
+[    9.669129@0]- EXT4-fs (loop3): mounted filesystem without journal. Opts: (null)
+[    9.673443@0]- EXT4-fs (loop5): mounted filesystem without journal. Opts: (null)
+[    9.692463@0]- EXT4-fs (loop4): mounted filesystem without journal. Opts: (null)
+[    9.698432@2]- EXT4-fs (loop6): mounted filesystem without journal. Opts: (null)
+[    9.708566@3]- EXT4-fs (loop8): mounted filesystem without journal. Opts: (null)
+[    9.711193@3]- EXT4-fs (loop12): mounted filesystem without journal. Opts: (null)
+[    9.713987@1]- EXT4-fs (loop10): mounted filesystem without journal. Opts: (null)
+[    9.714836@2]- EXT4-fs (loop9): mounted filesystem without journal. Opts: (null)
+[    9.715014@1]- EXT4-fs (loop13): mounted filesystem without journal. Opts: (null)
+[    9.715198@0]- EXT4-fs (loop7): mounted filesystem without journal. Opts: (null)
+[    9.717377@0]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.718786@2]- EXT4-fs (loop11): mounted filesystem without journal. Opts: (null)
+[    9.725108@1]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.728261@1]- EXT4-fs (dm-31): mounted filesystem without journal. Opts: (null)
+[    9.728995@3]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.731047@0]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.736190@1]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.743431@2]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.746071@0]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.746640@2]- EXT4-fs (dm-29): mounted filesystem without journal. Opts: (null)
+[    9.750456@0]- EXT4-fs (dm-28): mounted filesystem without journal. Opts: (null)
+[    9.756517@0]- EXT4-fs (dm-27): mounted filesystem without journal. Opts: (null)
+[    9.756520@2]- EXT4-fs (dm-25): mounted filesystem without journal. Opts: (null)
+[    9.763619@0]- EXT4-fs (dm-23): mounted filesystem without journal. Opts: (null)
+[    9.773598@0]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.773786@0]- EXT4-fs (dm-24): mounted filesystem without journal. Opts: (null)
+[    9.774051@2]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.788577@2]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.796403@0]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.797779@0]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.798580@2]- EXT4-fs (dm-22): mounted filesystem without journal. Opts: (null)
+[    9.800980@2]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.805665@0]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.807925@2]- EXT4-fs (dm-21): mounted filesystem without journal. Opts: (null)
+[    9.810239@0]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.823079@0]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.824585@0]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.825929@2]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.834735@3]- EXT4-fs (dm-17): mounted filesystem without journal. Opts: (null)
+[    9.834813@1]- EXT4-fs (dm-19): mounted filesystem without journal. Opts: (null)
+[    9.835287@3]- EXT4-fs (dm-7): mounted filesystem without journal. Opts: (null)
+[    9.836012@2]- EXT4-fs (dm-18): mounted filesystem without journal. Opts: (null)
+[    9.837233@0]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.838306@0]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.842404@2]- device-mapper: verity: sha256 using implementation "sha256-ce"
+[    9.843493@0]- EXT4-fs (dm-10): mounted filesystem without journal. Opts: (null)
+[    9.846277@0]- EXT4-fs (dm-2): mounted filesystem without journal. Opts: (null)
+[    9.848292@1]- EXT4-fs (dm-6): mounted filesystem without journal. Opts: (null)
+[    9.849783@2]- EXT4-fs (dm-9): mounted filesystem without journal. Opts: (null)
+[    9.855135@2]- EXT4-fs (dm-1): mounted filesystem without journal. Opts: (null)
+[    9.858552@2]- EXT4-fs (dm-3): mounted filesystem without journal. Opts: (null)
+[   10.358697@3]- binder: 3820:3820 ioctl 40046210 ff946da0 returned -22
+[   10.360626@3]- vdc: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[   10.371360@3]- vdc: Waited 0ms for vold
+[   10.626148@1]- binder: 3825:3825 ioctl 40046210 ffdc9de0 returned -22
+[   10.936600@0]- init: Wait for property 'odsign.key.done=1' took 351ms
+[   10.938592@1]- init: starting service 'apexd-snapshotde'...
+[   10.947878@2]- init: ... started service 'apexd-snapshotde' has pid 3827
+[   10.949677@2]- init: SVC_EXEC service 'apexd-snapshotde' pid 3827 (uid 0 gid 1000+0 context default) started; waiting...
+[   10.960853@2]- init: Sending signal 9 to service 'odsign' (pid 3825) process group...
+[   10.970392@3]- libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_3825
+[   10.976069@3]- init: Control message: Processed ctl.stop for 'odsign' from pid: 3825 (/system/bin/odsign)
+[   10.982237@0]- apexd: Started. subcommand = --snapshotde
+[   10.982479@0]- binder: 3827:3827 ioctl 40046210 ffa3b758 returned -22
+[   10.983519@0]- apexd-snapshotde: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[   10.984064@0]- apexd-snapshotde: Marking APEXd as ready
+[   11.014843@3]- init: Service 'odsign' (pid 3825) received signal 9
+[   11.020757@3]- init: Sending signal 9 to service 'odsign' (pid 3825) process group...
+[   11.028637@3]- libprocessgroup: Failed to open /sys/fs/cgroup/uid_0/pid_3825/cgroup.procs: No such file or directory
+[   11.079502@0]- mali ffe40000.bifrost: Kernel DDK version r32p1-01bet0
+[   11.081276@0]- mali ffe40000.bifrost: max pp is 2
+[   11.085174@0]- mali ffe40000.bifrost: set min pp to default 1
+[   11.090829@0]- mali ffe40000.bifrost: min pp is 1
+[   11.095411@0]- mali ffe40000.bifrost: set min clk default to 0
+[   11.101206@0]- mali ffe40000.bifrost: min clk  is 0
+[   11.106120@0]- mali ffe40000.bifrost: hiu io source  0x00000000e58dee0c
+[   11.112670@0]- mali ffe40000.bifrost: aobus base 0x000000006dbe043b
+[   11.118926@0]- mali ffe40000.bifrost: reset bus 0x00000000319ceb8a
+[   11.125118@0]- mali ffe40000.bifrost: clk cntl reg = 0x6c
+[   11.130422@0]- mali ffe40000.bifrost: num of pp used most of time 1
+[   11.136655@0]- mali ffe40000.bifrost: clock dvfs cfg table size is 6
+[   11.143017@0]- mali ffe40000.bifrost: no reset_cfg
+[   11.147757@0]- mali ffe40000.bifrost: no apb_reset
+[   11.152652@0]- mali ffe40000.bifrost: max clk set 4
+[   11.157419@0]- mali ffe40000.bifrost: max clk  is 4
+[   11.162230@0]- mali ffe40000.bifrost: turbo clk set to 5
+[   11.167503@0]- mali ffe40000.bifrost: turbo clk  is 5
+[   11.172538@0]- mali ffe40000.bifrost: default clk set to 4
+[   11.178019@0]- mali ffe40000.bifrost: default clk  is 4
+[   11.183206@0]- mali ffe40000.bifrost: ====================0====================
+[   11.183206@0]- clk_freq= 285714285, clk_parent=fclk_div7, voltage=1150, keep_count=5, threshod=<0 76>, clk_sample=285
+[   11.201094@0]- mali ffe40000.bifrost: ====================1====================
+[   11.201094@0]- clk_freq= 400000000, clk_parent=fclk_div5, voltage=1150, keep_count=5, threshod=<152 207>, clk_sample=400
+[   11.219211@0]- mali ffe40000.bifrost: ====================2====================
+[   11.219211@0]- clk_freq= 500000000, clk_parent=fclk_div4, voltage=1150, keep_count=5, threshod=<38 194>, clk_sample=500
+[   11.237229@0]- mali ffe40000.bifrost: ====================3====================
+[   11.237229@0]- clk_freq= 666666666, clk_parent=fclk_div3, voltage=1150, keep_count=5, threshod=<150 203>, clk_sample=666
+[   11.255374@0]- mali ffe40000.bifrost: ====================4====================
+[   11.255374@0]- clk_freq= 846000000, clk_parent=  gp0_pll, voltage=1150, keep_count=5, threshod=<156 255>, clk_sample=846
+[   11.273457@0]- mali ffe40000.bifrost: ====================5====================
+[   11.273457@0]- clk_freq= 846000000, clk_parent=  gp0_pll, voltage=1150, keep_count=5, threshod=<156 255>, clk_sample=846
+[   11.291574@0]- mali ffe40000.bifrost: clock dvfs table size is 6
+[   11.298727@0]- find tzd id: 0
+[   11.300562@0]- gpu cooling register okay with err=0
+[   11.305766@0]- find tzd id: 0
+[   11.308484@0]- gpu core cooling register okay with err=0
+[   11.313573@0]- mali ffe40000.bifrost: kbase_device_runtime_init
+[   11.319460@0]- mali ffe40000.bifrost: pm_callback_runtime_on
+[   11.325141@0]- mali ffe40000.bifrost: pm_runtime_get_sync ret=0
+[   11.330974@0]- mali ffe40000.bifrost: pm_runtime enabled
+[   11.336263@0]- mali ffe40000.bifrost: shader_present=1, tiler_present=1, l2_present=1
+[   11.344393@0]- mali ffe40000.bifrost: GPU identified as 0x3 arch 7.0.9 r0p0 status 0
+[   11.351858@0]- mali ffe40000.bifrost: No priority control manager is configured
+[   11.359138@0]- mali ffe40000.bifrost: No memory group manager is configured
+[   11.367100@3]- mali ffe40000.bifrost: Probed as mali0
+[   11.452769@3]- NetBpfLoad: NetBpfLoad v0.46 (/apex/com.android.tethering/bin/netbpfload) api:35/35 kver:4090151 (32-on-aarch64) uid:0 rc:01
+[   11.461030@3]- NetBpfLoad: Tethering APEX version 352090000
+[   11.465388@3]- NetBpfLoad: Android U requires kernel 4.14.
+[   11.470716@3]- NetBpfLoad: Android V requires kernel 4.19.
+[   11.476603@3]- NetBpfLoad: open('/proc/sys/net/core/bpf_jit_enable', O_WRONLY | O_CLOEXEC) -> No such file or directory
+[   11.486921@3]- NetBpfLoad: open('/proc/sys/net/core/bpf_jit_kallsyms', O_WRONLY | O_CLOEXEC) -> No such file or directory
+[   11.566082@1]- NetBpfLoad: bpfGetFdProgId failed, ret: -1 [22]
+[   11.568829@1]- NetBpfLoad: bpfGetFdProgId failed, ret: -1 [22]
+[   11.572611@1]- NetBpfLoad: bpfGetFdProgId failed, ret: -1 [22]
+[   11.578362@1]- NetBpfLoad: bpfGetFdProgId failed, ret: -1 [22]
+[   11.804176@0]- netbpfload: 90 output lines suppressed due to ratelimiting
+[   11.854081@2]- file system registered
+[   11.859803@0]- using random self ethernet address
+[   11.859841@0]- using random host ethernet address
+[   11.864957@0]- using random self ethernet address
+[   11.868298@0]- using random host ethernet address
+[   11.879401@0]- assign_ffs_buffer FFS_BUFFER_MAX=100!!!
+[   11.880035@3]- binder: 3840:3840 ioctl 40046210 ffae70a0 returned -22
+[   11.884328@0]- assign_ffs_buffer FFS_BUFFER_MAX=100!!!
+[   11.886366@0]- assign_ffs_buffer FFS_BUFFER_MAX=100!!!
+[   11.908898@1]- assign_ffs_buffer FFS_BUFFER_MAX=100!!!
+[   11.908979@1]- ffs_data_put(): freeing
+[   11.913262@0]- assign_ffs_buffer FFS_BUFFER_MAX=100!!!
+[   11.917379@0]- ffs_data_put(): freeing
+[   11.921721@0]- assign_ffs_buffer FFS_BUFFER_MAX=100!!!
+[   11.926321@0]- ffs_data_put(): freeing
+[   11.946121@3]- ammvdec_h264 module init
+[   11.963705@3]- amvdec_h265 module init
+[   11.972724@3]- ammvdec_mpeg12 module init
+[   11.976576@3]- ammvdec_mpeg4_driver_init_module 
+[   11.980491@3]- amvdec_vc1 module init
+[   11.993715@3]- amvdec_vp9 module init
+[   12.013494@0]- amvenc_avc probe start.
+[   12.013527@0]- amvenc_avc_probe -- reserved memory config fail.
+[   12.017601@0]- amvenc_avc - cma memory pool size: 60 MB
+[   12.022938@0]- encode_wq_init.
+[   12.025868@0]- encode start monitor.
+[   12.030759@0]- encode workqueue monitor start.
+[   12.037340@3]- vpu_init
+[   12.037673@3]- vpu_probe fuck, clock_a: 0, clock_b: 0, clock_c: 0
+[   12.042393@3]- HevcEnc reserved memory config fail.
+[   12.047132@3]- HevcEnc - cma memory pool size: 64 MB
+[   12.052064@3]- HevcEnc - wave420l_irq: 47
+[   12.056162@3]- vpu base address get from platform driver physical base addr=0xff610000, virtual base=0xffffff800ede4000
+[   12.067183@3]- SUCCESS alloc_chrdev_region
+[   12.070863@3]- success to probe vpu device with video memory from cma
+[   12.088108@1]- binder: 3839:3839 ioctl 40046210 ffe82850 returned -22
+[   12.092519@3]- decoder registered as /dev/video26
+[   12.095267@0]- amlogic_fbc_lib: disagrees about version of symbol module_layout
+[   12.095710@3]- binder: 3839:3839 ioctl 40046210 ffe82a30 returned -22
+[   12.107476@0]- amlogic_fbc_lib: module license 'Copyright (C) 2015 Amlogic, Inc. All rights reserved.' taints kernel.
+[   12.117971@0]- Disabling lock debugging due to kernel taint
+[   12.123625@0]- amlogic_fbc_lib: disagrees about version of symbol register_amlogic_afbc_dec_fun
+[   12.132264@0]- amlogic_fbc_lib: disagrees about version of symbol register_amlogic_afbc_dec_fun_v1
+[   12.141149@0]- amlogic_fbc_lib: disagrees about version of symbol printk
+[   12.148076@0]- register_amlogic_afbc_dec_fun
+[   12.152010@0]- register_amlogic_afbc_dec_fun
+[   12.177590@3]- amvdec_av1 module init
+[   12.315935@3]- binder: 3917:3917 ioctl 40046210 ff93d698 returned -22
+[   12.342726@0]- binder: 3918:3918 ioctl 40046210 ffaa12c8 returned -22
+[   12.343922@0]- binder: 3918:3918 ioctl 40046210 ffaa12b8 returned -22
+[   12.351160@0]- binder: 3918:3918 ioctl 40046210 ffaa12f0 returned -22
+[   12.371708@2]- binder: 3916:3916 ioctl 40046210 ff9e9468 returned -22
+[   12.372353@0]- binder: 3919:3919 ioctl 40046210 ff911c88 returned -22
+[   12.379190@2]- binder: 3916:3916 ioctl 40046210 ff9e9490 returned -22
+[   12.424984@3]- binder: 3929:3929 ioctl 40046210 ffe153e8 returned -22
+[   12.461066@3]- binder: 3928:3928 ioctl 40046210 ffc37e58 returned -22
+[   12.484985@3]- healthd: BatteryTemperaturePath not found
+[   12.485032@3]- healthd: BatteryCycleCountPath not found
+[   12.487058@2]- binder: 3921:3921 ioctl 40046210 ffe099b0 returned -22
+[   12.497272@3]- healthd: batteryCapacityLevelPath not found
+[   12.526264@3]- healthd: batteryChargeTimeToFullNowPath. not found
+[   12.526735@3]- healthd: batteryFullChargeDesignCapacityUahPath. not found
+[   12.538795@3]- binder: 3941:3941 ioctl 40046210 ffe24040 returned -22
+[   12.548397@2]- binder: 3922:3922 ioctl 40046210 ffebcfd8 returned -22
+[   12.551690@2]- binder: 3936:3936 ioctl 40046210 ffaf2820 returned -22
+[   12.553560@2]- servicemanager: Caller(pid=3922,uid=1013,sid=u:r:hal_drm_clearkey_aidl:s0) Found android.hardware.drm.IDrmFactory/clearkey in device VINTF manifest.
+[   12.560419@2]- logd: Loaded bug_map file: /system_ext/etc/selinux/bug_map
+[   12.560754@2]- logd: Loaded bug_map file: /vendor/etc/selinux/selinux_denial_metadata
+[   12.568088@2]- binder: 3939:3939 ioctl 40046210 ffbffdd8 returned -22
+[   12.590479@2]- logd: Loaded bug_map file: /system/etc/selinux/bug_map
+[   12.590529@2]- type=1400 audit(1420070421.308:6): avc:  denied  { execute } for  comm="init" name="android.hardware.wifi-service" dev="mmcblk0p17" ino=803 scontext=u:r:init:s0 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=1
+[   12.590662@2]- type=1400 audit(1420070421.308:7): avc:  denied  { execute_no_trans } for  comm="init" path="/vendor/bin/hw/android.hardware.wifi-service" dev="mmcblk0p17" ino=803 scontext=u:r:init:s0 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=1
+[   12.603480@3]- binder: 3944:3944 ioctl 40046210 ffb3ce90 returned -22
+[   12.634334@2]- type=1400 audit(1420070421.380:8): avc:  denied  { execute } for  comm="android.hardwar" path="/vendor/lib/libutils.so" dev="mmcblk0p17" ino=653 scontext=u:r:init:s0 tcontext=u:object_r:same_process_hal_file:s0 tclass=file permissive=1
+[   12.643644@2]- binder: 3923:3923 ioctl 40046210 ffaf88d8 returned -22
+[   12.668287@0]- binder: 3955:3955 ioctl 40046210 ffe5bee8 returned -22
+[   12.670718@0]- servicemanager: Caller(pid=3955,uid=9999,sid=u:r:hal_memtrack_default:s0) Found android.hardware.memtrack.IMemtrack/default in device VINTF manifest.
+[   12.672298@2]- binder: 3920:3920 ioctl 40046210 ffd5c9c0 returned -22
+[   12.679653@2]- binder: 3950:3950 ioctl 40046210 ff7f7a78 returned -22
+[   12.680125@2]- type=1400 audit(1420070421.432:9): avc:  denied  { call } for  comm="android.hardwar" scontext=u:r:init:s0 tcontext=u:r:servicemanager:s0 tclass=binder permissive=1
+[   12.681072@2]- type=1400 audit(1420070421.432:10): avc:  denied  { transfer } for  comm="android.hardwar" scontext=u:r:init:s0 tcontext=u:r:servicemanager:s0 tclass=binder permissive=1
+[   12.682301@2]- SELinux: avc:  denied  { add } for pid=3950 uid=1010 name=android.hardware.wifi.IWifi/default scontext=u:r:init:s0 tcontext=u:object_r:hal_wifi_service:s0 tclass=service_manager permissive=1
+[   12.682762@2]- servicemanager: Caller(pid=3950,uid=1010,sid=u:r:init:s0) Found android.hardware.wifi.IWifi/default in device VINTF manifest.
+[   12.703570@0]- binder: 3930:3930 ioctl 40046210 ffa394f0 returned -22
+[   12.703979@0]- binder: 3930:3930 ioctl 40046210 ffa39518 returned -22
+[   12.742724@0]- fb: osd_open, 1536, fb_index=0,fb_rmem_size=26738688
+[   12.742866@0]- fb: osd_open, 1536, fb_index=1,fb_rmem_size=1048576
+[   12.742897@0]- fb: osd_open, 1536, fb_index=2,fb_rmem_size=1048576
+[   12.743125@0]- fb: vpu clkc clock is 199 MHZ
+[   12.743135@0]d vpu: switch_vpu_mem_pd: unsupport vpu mod: 18
+[   12.743137@0]d vpu: switch_vpu_mem_pd: unsupport vpu mod: 22
+[   12.743138@0]d vpu: switch_vpu_mem_pd: unsupport vpu mod: 54
+[   12.743144@0]- fb: osd_open, 1536, fb_index=3,fb_rmem_size=8388608
+[   12.743296@0]- video_composer_open iminor(inode) =0
+[   12.753572@0]- video_composer_open iminor(inode) =1
+[   12.768193@0]- vout: vout_ioctl: cmd_dir = 0x2, cmd_nr = 0x0
+[   12.769214@1]- binder: 3960:3960 ioctl 40046210 ffc80d38 returned -22
+[   12.775227@2]- binder: 3964:3964 ioctl 40046210 ffe9caf8 returned -22
+[   12.776392@1]- vout: vout_ioctl: cmd_dir = 0x2, cmd_nr = 0x0
+[   12.786696@0]- vfm_map_store:rm default
+[   12.787021@0]- vfm_map_store:add default decoder ppmgr deinterlace amvideo
+[   12.789961@2]- cpufreq_interactive: cpufreq_hmp_boost_start()
+[   12.789964@2]- cpufreq_interactive: no need to active hmp boost!
+[   12.796359@0]- hdmitx: store_valid_mode[3162] 2160p60hzrgb,8bit
+[   12.796408@0]- hdmitx: show_valid_mode[3129] 2160p60hzrgb,8bit
+[   12.796419@0]- hdmitx: system: sname = 2160p60hz
+[   12.796421@0]- hdmitx: system: char_clk = 594000
+[   12.796422@0]- hdmitx: system: cd = 4
+[   12.796424@0]- hdmitx: system: cs = 0
+[   12.796427@0]- hdmitx: RX tmds clk: 600   Calc clk: 594
+[   12.799375@0]- hdmitx: store_valid_mode[3162] 2160p60hzrgb,8bit
+[   12.799425@0]- hdmitx: show_valid_mode[3129] 2160p60hzrgb,8bit
+[   12.799438@0]- hdmitx: system: sname = 2160p60hz
+[   12.799440@0]- hdmitx: system: char_clk = 594000
+[   12.799441@0]- hdmitx: system: cd = 4
+[   12.799443@0]- hdmitx: system: cs = 0
+[   12.799446@0]- hdmitx: RX tmds clk: 600   Calc clk: 594
+[   12.808847@0]- hdmitx: system: set hdcp_pwr 1
+[   12.851728@1]- hdmitx: system: restore hdcp_pwr 0
+[   12.873836@0]- hdmitx: store_avmute -1
+[   12.873840@0]- hdmitx: hw: avmute set to 1
+[   12.968164@0]- binder: 3972:3972 ioctl 40046210 ffb974b8 returned -22
+[   12.970880@2]- binder: 3972:3972 ioctl 40046210 ffb97490 returned -22
+[   13.008566@0]- binder: 3956:3956 ioctl 40046210 ffbd9dc8 returned -22
+[   13.008834@0]- binder: 3956:3956 ioctl 40046210 ffbd9da0 returned -22
+[   13.013533@2]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Could not find android.hardware.audio.core.IModule/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   13.021076@2]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Could not find android.hardware.audio.effect.IFactory/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   13.069171@3]- healthd: batteryStateOfHealthPath not found
+[   13.074562@3]- healthd: batteryHealthStatusPath not found
+[   13.079967@3]- healthd: batteryManufacturingDatePath not found
+[   13.085767@3]- healthd: batteryFirstUsageDatePath not found
+[   13.090374@0]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Could not find android.hardware.audio.effect.IFactory/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   13.092199@0]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Could not find android.hardware.audio.core.IModule/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   13.127951@3]- healthd: chargingStatePath not found
+[   13.133829@3]- binder: 3931:3931 ioctl 40046210 ffc2a1c0 returned -22
+[   13.141117@2]- servicemanager: Caller(pid=3931,uid=1000,sid=u:r:hal_health_default:s0) Found android.hardware.health.IHealth/default in device VINTF manifest.
+[   13.346886@1]- servicemanager: Caller(pid=3972,uid=1000,sid=u:r:surfaceflinger:s0) Could not find android.hardware.graphics.composer3.IComposer/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   13.422790@3]- binder: 3972:3996 ioctl 40046210 e933b088 returned -22
+[   13.427475@0]- RTW: module init start
+[   13.427510@0]- RTW: rtl88x2cs v5.14.0.2-0-g4c549b2.20210914_COEX20230106-1700-20240507
+[   13.435427@0]- RTW: build time: Nov 24 2026 18:10:56
+[   13.440127@0]- RTW: rtl88x2cs BT-Coex version = COEX20211210-2727
+[   13.446608@0]- platform_wifi_power_on: set_usb_wifi_power(1)
+[   13.658219@0]- meson-mmc: [sdio_notify] finish
+[   13.659707@0]h meson-mmc: sdio: resp_timeout,vstat:0xa1ff2800,virqc:3fff
+[   13.663704@0]h meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   13.670245@2]- meson-mmc: meson_mmc_irq_thread_v3 660 sdio: cmd:52
+[   13.677431@0]h meson-mmc: sdio: resp_timeout,vstat:0xa1ff2800,virqc:3fff
+[   13.683036@0]h meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   13.689581@2]- meson-mmc: meson_mmc_irq_thread_v3 660 sdio: cmd:52
+[   13.700413@0]h meson-mmc: sdio: resp_timeout,vstat:0xa1ff2800,virqc:3fff
+[   13.702358@0]h meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   13.708904@2]- meson-mmc: meson_mmc_irq_thread_v3 660 sdio: cmd:8
+[   13.736567@0]- meson-aml-mmc ffe03000.sdio: card claims to support voltages below defined range
+[   13.782864@0]- meson-mmc: sdio: clk 166666664 tuning start
+[   13.796885@0]- meson-mmc: sdio: adj_win: < 0 1 2 4 5 >
+[   13.796925@0]- meson-mmc: step:4, delay1:0x104104, delay2:0x4000000
+[   13.808516@0]- meson-mmc: sdio: adj_win: < 0 1 2 5 >
+[   13.808553@0]- meson-mmc: left:4, right:0, mid:5, size:5
+[   13.813406@0]- meson-mmc: step:0, delay1:0x0, delay2:0x0
+[   13.818572@0]- meson-mmc: sdio: sd_emmc_regs->gclock=0x10000246,sd_emmc_regs->gadjust=0x2000
+[   13.829063@0]- sdio: new ultra high speed SDR104 SDIO card at address 0001
+[   13.833878@0]- sdio: clock 166666664, 4-bit-bus-width
+ [   13.844714@1]- meson-mmc: [sdio_reinit] finish
+[   13.845142@0]- RTW: == SDIO Card Info ==
+[   13.847551@0]- RTW:   card: 0000000095e41d94
+[   13.851964@0]- RTW:   clock: 167000000 Hz
+[   13.855761@0]- RTW:   timing spec: sd uhs SDR104
+[   13.860326@0]- RTW:   sd3_bus_mode: TRUE
+[   13.864269@0]- RTW:   func num: 1
+[   13.867594@0]- RTW:   func1: 00000000329b66ed (*)
+[   13.872299@0]- RTW: ================
+[   13.876310@0]- RTW: [HALMAC]55772M
+[   13.876310@0]- HALMAC_MAJOR_VER = 1
+[   13.876310@0]- HALMAC_PROTOTYPE_VER = 6
+[   13.876310@0]- HALMAC_MINOR_VER = 6
+[   13.876310@0]- HALMAC_PATCH_VER = 26
+[   13.953404@0]- RTW: HW EFUSE
+[   13.953444@0]- RTW: 0x000: 29 81 00 8F  FF 20 28 00  9A 04 ED 75  10 0F F1 EB  
+[   13.957935@1]- RTW: 0x010: 4D 4E 50 50  50 50 3F 40  42 42 42 12  00 00 FF FF  
+[   13.965251@1]- RTW: 0x020: FF FF 4E 50  50 50 49 49  4B 4B 49 46  47 46 42 44  
+[   13.972496@1]- RTW: 0x030: 12 20 FF FF  00 FF 30 20  FF FF 5D 5D  5E 60 60 5E  
+[   13.979779@1]- RTW: 0x040: 49 4B 4C 4D  4A 12 00 00  FF FF FF FF  4E 50 50 50  
+[   13.987052@1]- RTW: 0x050: 49 49 4B 4B  49 46 47 46  42 44 12 00  FF FF 00 FF  
+[   13.994334@1]- RTW: 0x060: 30 F0 FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.001612@1]- RTW: 0x070: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.008893@1]- RTW: 0x080: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.016175@1]- RTW: 0x090: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.023452@1]- RTW: 0x0A0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.030732@1]- RTW: 0x0B0: FF FF FF FF  FF FF FF FF  7F 51 FF 00  FF FF FF FF  
+[   14.038013@1]- RTW: 0x0C0: FF 21 00 10  00 00 FF FF  00 33 04 FF  FF FF FF FF  
+[   14.045294@1]- RTW: 0x0D0: 20 20 FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.052574@1]- RTW: 0x0E0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.059852@1]- RTW: 0x0F0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.067131@1]- RTW: 0x100: F0 94 65 D3  58 C5 FF FF  CD F0 FF FF  FF FF FF FF  
+[   14.074413@1]- RTW: 0x110: 51 51 FC A0  D8 D8 FD FF  35 8C FF FF  FF FF FF FF  
+[   14.081693@1]- RTW: 0x120: FE DF 01 23  34 FF FF FF  FF FF 4C 02  22 C8 FF FF  
+[   14.088972@1]- RTW: 0x130: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.096307@1]- RTW: 0x140: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.103532@1]- RTW: 0x150: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.110813@1]- RTW: 0x160: FF FF FF FF  FF FF FF FF  FF FF 44 EF  BF F8 32 50  
+[   14.118092@1]- RTW: 0x170: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.125372@1]- RTW: 0x180: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.132652@1]- RTW: 0x190: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.139942@1]- RTW: 0x1A0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.147211@1]- RTW: 0x1B0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.154494@1]- RTW: 0x1C0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.161774@1]- RTW: 0x1D0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.169052@1]- RTW: 0x1E0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.176347@1]- RTW: 0x1F0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.183611@1]- RTW: 0x200: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.190893@1]- RTW: 0x210: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.198237@1]- RTW: 0x220: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.205452@1]- RTW: 0x230: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.212732@1]- RTW: 0x240: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.220012@1]- RTW: 0x250: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.227292@1]- RTW: 0x260: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.234572@1]- RTW: 0x270: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.241852@1]- RTW: 0x280: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.249134@1]- RTW: 0x290: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.256412@1]- RTW: 0x2A0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.263692@1]- RTW: 0x2B0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.270971@1]- RTW: 0x2C0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.278271@1]- RTW: 0x2D0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.285532@1]- RTW: 0x2E0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.292812@1]- RTW: 0x2F0: FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF  
+[   14.300106@1]- RTW: rtw_rfctl_decide_init_chplan chplan:0x7F
+[   14.338845@0]- RTW: WARN Invalid rate 0x0 in MRateToHwRate
+[   14.338887@0]- RTW: WARN Invalid rate 0x0 in MRateToHwRate
+[   14.344626@0]- RTW: WARN Invalid rate 0x0 in MRateToHwRate
+[   14.349692@0]- RTW: WARN Invalid rate 0x0 in MRateToHwRate
+[   14.373136@0]- RTW: [RF_PATH] ver_id.RF_TYPE:RF_2T2R
+[   14.373173@0]- RTW: [RF_PATH] HALSPEC's rf_reg_trx_path_bmp:0x33, rf_reg_path_avail_num:2, max_tx_cnt:2
+[   14.382154@0]- RTW: [RF_PATH] PG's trx_path_bmp:0x33, max_tx_cnt:0
+[   14.388147@0]- RTW: [RF_PATH] Registry's trx_path_bmp:0x00, tx_path_lmt:0, rx_path_lmt:0
+[   14.396329@0]- RTW: [RF_PATH] HALDATA's trx_path_bmp:0x33, max_tx_cnt:2
+[   14.402807@0]- RTW: [RF_PATH] HALDATA's rf_type:RF_2T2R, NumTotalRFPath:2
+[   14.409580@0]- RTW: [TRX_Nss] HALSPEC - tx_nss:2, rx_nss:2
+[   14.415019@0]- RTW: [TRX_Nss] Registry - tx_nss:0, rx_nss:0
+[   14.420493@0]- RTW: [TRX_Nss] HALDATA - tx_nss:2, rx_nss:2
+[   14.426243@0]- RTW: txpath=0x3, rxpath=0x3
+[   14.430226@0]- RTW: txpath_1ss:0x1, num:1
+[   14.434007@0]- RTW: txpath_2ss:0x3, num:2
+[   14.438823@1]- RTW: rtw_regsty_chk_target_tx_power_valid return _FALSE for band:0, path:0, rs:0, t:-1
+[   14.452954@1]- RTW: rtw_ndev_init(wlan0) if1 mac_addr=44:ef:bf:f8:32:50
+[   14.455917@1]- RTW: rtw_ndev_init(p2p0) if2 mac_addr=46:ef:bf:f8:32:50
+[   14.463566@1]- RTW: module init ret=0
+[   14.618025@3]- binder: 4054:4054 ioctl 40046210 ff8b5090 returned -22
+[   14.860416@0]- binder: 4066:4066 ioctl 40046210 ffb017f8 returned -22
+[   14.877886@0]- binder: 4070:4070 ioctl 40046210 ff859958 returned -22
+[   15.005505@0]- binder: 4071:4071 ioctl 40046210 ffd4d4f8 returned -22
+[   15.104301@2]- binder: 4072:4072 ioctl 40046210 ffd4a978 returned -22
+[   15.145470@3]- binder: 4079:4079 ioctl 40046210 ff91b858 returned -22
+[   15.153418@1]- binder: 4075:4075 ioctl 40046210 ff864bd0 returned -22
+[   15.287557@0]- binder: 4078:4078 ioctl 40046210 fff59db8 returned -22
+[   15.335486@2]- binder: 4078:4078 ioctl 40046210 fff59db0 returned -22
+[   15.416436@0]- binder: 4087:4087 ioctl 40046210 ffdd6fe0 returned -22
+[   15.429371@1]- binder: 4085:4085 ioctl 40046210 ff9ac468 returned -22
+[   15.449356@0]- binder: 4085:4085 ioctl 40046210 ff9ac3c8 returned -22
+[   15.485824@0]- binder: 4087:4087 ioctl 40046210 ffdd6ea0 returned -22
+[   15.692042@3]- binder: 4081:4081 ioctl 40046210 ffcf4bb0 returned -22
+[   15.693304@3]- binder: 4081:4081 ioctl 40046210 ffcf4bd8 returned -22
+[   15.746975@0]- read descriptors
+[   15.747017@0]- read strings
+[   15.751274@3]- aml_tdm_open
+[   15.766014@2]- audio_ddr_mngr: frddrs[0] registered by device ff660000.audiobus:tdm@1
+[   15.768353@2]- aml_dai_set_tdm_sysclk(), mpll no change, keep clk
+[   15.774316@2]- aml_dai_set_tdm_sysclk(), mclk no change, keep clk
+[   15.780388@2]- set mclk:12288000, mpll:24576000, get mclk:12287994, mpll:24575987
+[   15.787842@2]- asoc aml_dai_set_tdm_fmt, 0x4001, 00000000a7578947, id(1), clksel(1)
+[   15.795461@2]- aml_dai_set_tdm_fmt(), fmt not change
+[   15.800436@2]- dump_pcm_setting(00000000a7578947)
+[   15.805078@2]- 	pcm_mode(1)
+[   15.807878@2]- 	sysclk(12288000)
+[   15.811066@2]- 	sysclk_bclk_ratio(4)
+[   15.814143@3]- avc open
+[   15.814148@3]- amvenc_avc  check CMA pool success, max instance: 3.
+[   15.823307@2]- 	bclk(3072000)
+[   15.826267@2]- 	bclk_lrclk_ratio(64)
+[   15.829735@2]- 	lrclk(48000)
+[   15.832640@2]- 	tx_mask(0x3)
+[   15.835523@2]- 	rx_mask(0x3)
+[   15.838330@2]- 	slots(2)
+[   15.840837@2]- 	slot_width(32)
+[   15.843951@2]- 	lane_mask_in(0x2)
+[   15.847191@2]- 	lane_mask_out(0x1)
+[   15.850564@2]- 	lane_oe_mask_in(0x0)
+[   15.854089@2]- 	lane_oe_mask_out(0x0)
+[   15.857788@2]- 	lane_lb_mask_in(0x0)
+[   15.861335@2]- aml_dai_set_tdm_sysclk(), mpll no change, keep clk
+[   15.867426@2]- aml_dai_set_tdm_sysclk(), mclk no change, keep clk
+[   15.873476@2]- set mclk:12288000, mpll:24576000, get mclk:12287994, mpll:24575987
+[   15.880966@2]- aml_dai_set_clkdiv, div 4, clksel(1)
+[   15.885785@2]- aml_dai_set_bclk_ratio, select I2S mode
+[   15.890935@2]- aml_dai_tdm_hw_params(), enable mclk for TDM-B
+[   15.896697@2]- aml_tdm_prepare(), reset fddr
+[   15.900921@2]- spdif_a fifo ctrl, frddr:0 type:1, 16 bits, chmask 0x3, swap 0x10
+[   15.908240@2]- spdif_info: rate: 48000, channel status ch0_l:0x100, ch0_r:0x100, ch1_l:0x200, ch1_r:0x200
+[   15.917797@2]- hdmitx: audio: aout notify format CT_PCM
+[   15.922940@2]- hdmitx: audio: aout notify channel num: 2
+[   15.928275@2]- hdmitx: hw: set audio
+[   15.931801@2]- hdmitx: hw: hdmitx tx_aud_src = 0
+[   15.936419@2]- hdmitx: fs = 3, cd = 4, tmds_clk = 593407
+[   15.941694@2]- hdmitx: hw: aud_n_para = 5824
+[   15.945980@2]- hdmitx: hw: set channel status
+[   15.950251@2]- hdmitx: hw: [0x10e3] = 0xf
+[   15.954274@2]- hdmitx: audio: Audio Type: PCM
+[   15.958549@2]- hdmitx: audio: set audio param
+[   15.961498@1]- binder: 4052:4052 ioctl 40046210 ffdd78b8 returned -22
+[   15.964498@1]- binder: 4074:4074 ioctl 40046210 ffe5fc90 returned -22
+[   15.975739@2]- audio_ddr_mngr: frddr_set_sharebuffer_enable sel:1, dst_src:3
+[   15.983513@2]- tdm playback mute: 0, lane_cnt = 8
+[   15.983651@3]- allocating phys 0xbd800000, size 20480k, wq:00000000ae5554ac.
+[   15.983655@3]- amvenc_avc  memory config success, buff start:0xbd800000, size is 0x1400000, wq:00000000ae5554ac.
+[   15.983786@3]- avc release, wq:00000000ae5554ac
+[   15.983791@3]- remove  encode_work_queue 00000000ae5554ac success, _destroy_encode_work_queue line 3930.
+[   15.984285@3]- [+] vpu_open
+[   16.022070@2]- asoc-aml-card auge_sound: tdm playback enable
+[   16.023646@3]- allocating phys 0xbd800000, virt addr 0x0, size 65536k
+[   16.023980@3]- the vdec            clock on, ref cnt: 1
+[   16.024004@3]- [-] vpu_open, ret: 0
+[   16.024136@3]- vpu_release
+[   16.024138@3]- vpu_free_buffers
+[   16.024140@3]- vpu_free_instances
+[   16.024143@3]- vpu_release, s_video_memory 0xbd800000
+[   16.024912@3]- the vdec            clock off, ref cnt: 0
+[   16.061462@2]- spdif_a is set to enable
+[   16.069669@0]- binder: 4069:4069 ioctl 40046210 ffdf7fd0 returned -22
+[   16.072869@0]- binder: 4069:4069 ioctl 40046210 ffdf7f98 returned -22
+[   16.099443@1]- init: Control message: Could not find 'aidl/activity' for ctl.interface_start from pid: 3342 (/system/bin/servicemanager)
+[   16.103630@0]- binder: 4077:4077 ioctl 40046210 ff8e5940 returned -22
+[   16.225386@2]- binder: 4076:4076 ioctl 40046210 ffa93850 returned -22
+[   16.248872@3]- binder: 4076:4076 ioctl 40046210 ffa93878 returned -22
+[   16.276659@2]- binder: 4083:4083 ioctl 40046210 ffc6f9d8 returned -22
+[   16.277917@2]- binder: 4083:4083 ioctl 40046210 ffc6fa10 returned -22
+[   16.429512@2]- type=1400 audit(1420070425.180:11): avc:  denied  { open } for  comm="BootAnimation" path="/dev/__properties__/u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=11393 scontext=u:r:bootanim:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=1
+[   16.448731@2]- type=1400 audit(1420070425.180:12): avc:  denied  { getattr } for  comm="BootAnimation" path="/dev/__properties__/u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=11393 scontext=u:r:bootanim:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=1
+[   16.450943@1]- binder: 4052:4150 ioctl 40046210 e3b3b588 returned -22
+[   16.584057@0]- binder: 4052:4150 ioctl 40046210 e3b3b4f0 returned -22
+[   16.600402@0]- binder: 3930:3930 ioctl 40046210 ffa38900 returned -22
+[   17.097290@2]- init: Control message: Could not find 'aidl/activity' for ctl.interface_start from pid: 3342 (/system/bin/servicemanager)
+[   18.096918@0]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Since 'activity' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[   18.114928@2]- init: Control message: Could not find 'aidl/activity' for ctl.interface_start from pid: 3342 (/system/bin/servicemanager)
+[   18.126227@0]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Tried to start aidl service activity as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[   18.219466@2]- binder: 4168:4177 ioctl 40046210 d332bad8 returned -22
+[   18.712202@2]- servicemanager: Notifying apexservice they do (previously: don't) have clients when service is guaranteed to be in use
+[   18.719028@2]- AidlLazyServiceRegistrar: Process has 1 (of 1 available) client(s) in use after notification apexservice has clients: 1
+[   18.731194@2]- AidlLazyServiceRegistrar: Shutdown prevented by forcePersist override flag.
+[   18.739392@2]- apexd: getActivePackages received by ApexService
+[   18.810747@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find android.hardware.power.stats.IPowerStats/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   18.826745@2]- binder: 4168:4168 ioctl 40046210 ffaa0280 returned -22
+[   18.836919@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Found android.frameworks.stats.IStats/default in framework VINTF manifest.
+[   18.847257@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Found android.hardware.memtrack.IMemtrack/default in device VINTF manifest.
+[   19.114766@0]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Since 'activity' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[   19.132571@3]- init: Control message: Could not find 'aidl/activity' for ctl.interface_start from pid: 3342 (/system/bin/servicemanager)
+[   19.144062@1]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Tried to start aidl service activity as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[   19.199208@0]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Found android.system.suspend.ISystemSuspend/default in framework VINTF manifest.
+[   19.211484@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Found android.hardware.power.IPower/default in device VINTF manifest.
+[   20.133818@2]- init: Control message: Could not find 'aidl/activity' for ctl.interface_start from pid: 3342 (/system/bin/servicemanager)
+[   21.134590@0]- init: Control message: Could not find 'aidl/activity' for ctl.interface_start from pid: 3342 (/system/bin/servicemanager)
+[   22.135723@0]- init: Control message: Could not find 'aidl/activity' for ctl.interface_start from pid: 3342 (/system/bin/servicemanager)
+[   23.135583@0]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Since 'activity' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[   23.153306@2]- init: Control message: Could not find 'aidl/activity' for ctl.interface_start from pid: 3342 (/system/bin/servicemanager)
+[   23.164801@3]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Tried to start aidl service activity as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[   24.068283@0]- fb: osd[0] enable: 1 scale:0x10001 (composer@2.4-se)
+[   24.068701@3]- type=1400 audit(1420070432.820:13): avc:  denied  { read write } for  comm="composer@2.4-se" name="free_scale_switch" dev="sysfs" ino=8103 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   24.068845@3]- type=1400 audit(1420070432.820:14): avc:  denied  { open } for  comm="composer@2.4-se" path="/sys/devices/platform/fb/graphics/fb0/free_scale_switch" dev="sysfs" ino=8103 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   24.116433@1]- fb: osd[0] enable: 1 scale:0x10001 (composer@2.4-se)
+[   24.135697@1]- fb: free_scale_switch to fb0, mode: 0x10001
+[   24.136451@0]- fb: set logo loaded
+[   24.153075@3]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Since 'activity' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[   24.171219@2]- init: Control message: Could not find 'aidl/activity' for ctl.interface_start from pid: 3342 (/system/bin/servicemanager)
+[   24.183262@1]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Tried to start aidl service activity as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[   24.724821@2]- apexd: getAllPackages received by ApexService
+[   25.171052@3]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Since 'activity' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[   25.188787@1]- init: Control message: Could not find 'aidl/activity' for ctl.interface_start from pid: 3342 (/system/bin/servicemanager)
+[   25.200186@0]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Tried to start aidl service activity as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[   26.188752@3]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Since 'activity' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[   26.206877@3]- init: Control message: Could not find 'aidl/activity' for ctl.interface_start from pid: 3342 (/system/bin/servicemanager)
+[   26.217906@0]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Tried to start aidl service activity as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[   26.789276@0]- BpBinder: onLastStrongRef automatically unlinking death recipients: 
+[   26.801327@1]- servicemanager: Caller(pid=3956,uid=1041,sid=u:r:audioserver:s0) Since 'sensor_privacy' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[   26.820495@0]- init: Control message: Could not find 'aidl/sensor_privacy' for ctl.interface_start from pid: 3342 (/system/bin/servicemanager)
+[   26.867587@2]- init: service 'idmap2d' requested start, but it is already running (flags: 4)
+[   26.870601@2]- init: Control message: Processed ctl.start for 'idmap2d' from pid: 4168 (system_server)
+[   27.068145@0]- healthd: battery l=100 v=4 t=0.0 h=2 st=2 c=1100 fc=10000000 chg=u
+[   28.005366@0]- init: processing action (sys.sysctl.extra_free_kbytes=*) from (/system/etc/init/hw/init.rc:1284)
+[   28.013747@0]- init: starting service 'exec 16 (/system/bin/extra_free_kbytes.sh 24300)'...
+[   28.027582@0]- init: ... started service 'exec 16 (/system/bin/extra_free_kbytes.sh 24300)' has pid 4285
+[   28.032242@0]- init: SVC_EXEC service 'exec 16 (/system/bin/extra_free_kbytes.sh 24300)' pid 4285 (uid 0 gid 0+0 context default) started; waiting...
+[   28.059272@3]- init: Service 'exec 16 (/system/bin/extra_free_kbytes.sh 24300)' (pid 4285) exited with status 0 waiting took 0.037000 seconds
+[   28.066664@3]- init: Sending signal 9 to service 'exec 16 (/system/bin/extra_free_kbytes.sh 24300)' (pid 4285) process group...
+[   28.275953@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   28.296491@1]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   28.662964@1]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Found android.hardware.wifi.IWifi/default in device VINTF manifest.
+[   28.677412@3]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Found android.hardware.wifi.supplicant.ISupplicant/default in device VINTF manifest.
+[   28.690521@3]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Found android.hardware.wifi.supplicant.ISupplicant/default in device VINTF manifest.
+[   29.068271@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Found android.frameworks.location.altitude.IAltitudeService/default in framework VINTF manifest.
+[   29.170588@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find android.hardware.soundtrigger3.ISoundTriggerHw/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   29.220612@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find android.hardware.thermal.IThermal/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   29.236802@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find android.hardware.usb.gadget.IUsbGadget/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   29.264240@2]- read descriptors
+[   29.264283@2]- read strings
+[   29.264698@2]- read descriptors
+[   29.267780@2]- read strings
+[   29.281693@1]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find android.hardware.usb.IUsb/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   30.032172@0]- type=1400 audit(1794977920.572:15): avc:  denied  { call } for  comm="WifiHandlerThre" scontext=u:r:system_server:s0 tcontext=u:r:init:s0 tclass=binder permissive=1
+[   30.043690@0]- type=1400 audit(1794977920.572:16): avc:  denied  { transfer } for  comm="WifiHandlerThre" scontext=u:r:system_server:s0 tcontext=u:r:init:s0 tclass=binder permissive=1
+[   30.060789@0]- type=1400 audit(1794977920.572:17): avc:  denied  { call } for  comm="binder:3950_1" scontext=u:r:init:s0 tcontext=u:r:system_server:s0 tclass=binder permissive=1
+[   30.075502@0]- type=1400 audit(1794977920.588:18): avc:  denied  { transfer } for  comm="binder:3950_1" scontext=u:r:init:s0 tcontext=u:r:system_server:s0 tclass=binder permissive=1
+[   30.078530@3]- meson6-dwmac ff3f0000.ethernet eth0: fail to init PTP.
+[   30.080443@3]- IPv6: ADDRCONF(NETDEV_UP): eth0: link is not ready
+[   30.288873@0]- apexd: getSessions() received by ApexService
+[   30.988929@1]- resman: 1 appname:OMX-0, type=0
+[   31.011586@2]- resman: 2 appname:OMX-1, type=0
+[   31.033073@3]- resman: 3 appname:OMX-2, type=0
+[   31.062318@2]- resman: 4 appname:OMX-3, type=0
+[   31.079878@2]- resman: 5 appname:OMX-4, type=0
+[   31.103082@0]- resman: 6 appname:OMX-5, type=0
+[   31.125172@1]- resman: 7 appname:OMX-6, type=0
+[   31.127166@3]- binder: 4389:4389 ioctl 40046210 ffdd1620 returned -22
+[   31.150812@3]- resman: 8 appname:OMX-7, type=0
+[   31.190543@1]- resman: 9 appname:OMX-8, type=0
+[   31.212886@0]- init: ... started service 'blur_sysprop_notifier' has pid 4401
+[   31.216482@3]- start_addr=(0x20000), end_addr=(0x40000), buffer_size=(0x20000), smp_number_max=(16384)
+[   31.224538@2]- resman: 10 appname:OMX-9, type=0
+[   31.243946@0]- init: Command 'start blur_sysprop_notifier' action=vendor.media.gpu.readable=* (/system_ext/etc/init/blur_sysprop_notifier.rc:9) took 67ms and succeeded
+[   31.247370@2]- resman: 11 appname:OMX-10, type=0
+[   31.260201@2]- resman: 12 appname:OMX-11, type=0
+[   31.273923@3]- binder: 4401:4401 ioctl 40046210 ffd65f60 returned -22
+[   31.279482@2]- IPv6: ADDRCONF(NETDEV_UP): wlan0: link is not ready
+[   31.280343@1]- type=1400 audit(1794977921.820:19): avc:  denied  { create } for  comm="binder:3950_1" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   31.280474@1]- type=1400 audit(1794977921.820:20): avc:  denied  { setopt } for  comm="binder:3950_1" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   31.280640@1]- type=1400 audit(1794977921.820:21): avc:  denied  { bind } for  comm="binder:3950_1" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   31.280720@1]- type=1400 audit(1794977921.820:22): avc:  denied  { getattr } for  comm="binder:3950_1" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   31.280786@1]- type=1400 audit(1794977921.820:23): avc:  denied  { write } for  comm="binder:3950_1" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   31.293068@1]- type=1400 audit(1794977921.820:24): avc:  denied  { read } for  comm="binder:3950_1" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   31.309562@3]- binder: 4409:4409 ioctl 40046210 ffaa0990 returned -22
+[   31.414350@3]- init: Service 'blur_sysprop_notifier' (pid 4401) exited with status 0 oneshot service took 0.226000 seconds in background
+[   31.426244@3]- init: Sending signal 9 to service 'blur_sysprop_notifier' (pid 4401) process group...
+[   31.436255@3]- libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_2000/pid_4401
+[   31.447304@1]- init: processing action (vendor.media.gpu.readable=*) from (/system_ext/etc/init/blur_sysprop_notifier.rc:8)
+[   31.455383@1]- init: starting service 'blur_sysprop_notifier'...
+[   31.478422@0]- init: ... started service 'blur_sysprop_notifier' has pid 4435
+[   31.482136@0]- init: File /vendor/bin/hw/wpa_supplicant (labeled "u:object_r:vendor_file:s0") has incorrect label or no domain transition from u:r:init:s0 to another SELinux domain defined. Have you configured your service correctly? https://source.android.com/security/selinux/device-policy#label_new_services_and_address_denials
+[   31.507091@2]- binder: 4435:4435 ioctl 40046210 fffece20 returned -22
+[   31.515778@0]- init: starting service 'wpa_supplicant'...
+[   31.998307@3]- capability: warning: `wpa_supplicant' uses 32-bit capabilities (legacy support in use)
+[   32.020621@2]- binder: 4437:4437 ioctl 40046210 ffdddac0 returned -22
+[   32.281326@2]- AidlLazyServiceRegistrar: Process has 0 (of 1 available) client(s) in use after notification apexservice has clients: 0
+[   32.288909@2]- AidlLazyServiceRegistrar: Shutdown prevented by forcePersist override flag.
+[   32.317602@3]- binder: 4453:4453 ioctl 40046210 ffaa0990 returned -22
+[   32.491192@2]- binder: 4472:4472 ioctl 40046210 ffaa0990 returned -22
+[   32.831603@3]- binder: 4513:4513 ioctl 40046210 ffaa0990 returned -22
+[   32.929133@2]- binder: 4524:4524 ioctl 40046210 ffaa0990 returned -22
+[   33.044336@2]- binder: 4543:4543 ioctl 40046210 ffaa0990 returned -22
+[   33.193432@1]- binder: 4524:4524 ioctl 40046210 ffa9ff48 returned -22
+[   33.326686@3]- RTW: nolinked power save enter
+[   33.532061@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find android.hardware.input.processor.IInputProcessor/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   33.581444@2]- binder: 4543:4572 ioctl 40046210 bcc7e5a0 returned -22
+[   33.621972@2]- servicemanager: Caller(pid=4543,uid=10085,sid=u:r:untrusted_app:s0:c85,c256,c512,c768) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   33.629966@3]- binder: 4409:4602 ioctl 40046210 b8b3f5a0 returned -22
+[   33.660649@2]- Process IpClient.wlan0 granted CAP_NET_ADMIN from Android group net_admin.
+[   33.660794@1]- servicemanager: Caller(pid=4543,uid=10085,sid=u:r:untrusted_app:s0:c85,c256,c512,c768) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   33.668499@3]- binder: 4543:4572 ioctl 40046210 bcc7e490 returned -22
+[   33.673186@0]- servicemanager: Caller(pid=4409,uid=10056,sid=u:r:platform_app:s0:c512,c768) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   33.713889@3]- servicemanager: Caller(pid=4409,uid=10056,sid=u:r:platform_app:s0:c512,c768) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   33.718470@2]- binder: 4409:4602 ioctl 40046210 b8b3f490 returned -22
+[   33.777348@2]-   Please update the .rc file to explictly set 'capabilities NET_ADMIN'
+[   33.785207@2]-   Implicit grants are deprecated and will be removed in the future.
+[   33.792797@2]- Process IpClient.wlan0 granted CAP_NET_ADMIN from Android group net_admin.
+[   33.800891@2]-   Please update the .rc file to explictly set 'capabilities NET_ADMIN'
+[   33.808707@2]-   Implicit grants are deprecated and will be removed in the future.
+[   33.816254@2]- Process IpClient.wlan0 granted CAP_NET_ADMIN from Android group net_admin.
+[   33.824362@2]-   Please update the .rc file to explictly set 'capabilities NET_ADMIN'
+[   33.832204@2]-   Implicit grants are deprecated and will be removed in the future.
+[   33.937980@2]- binder: 4513:4513 ioctl 40046210 ffa9f294 returned -22
+[   33.989715@1]- servicemanager: Caller(pid=4513,uid=1002,sid=u:r:bluetooth:s0) Could not find android.hardware.bluetooth.IBluetoothHci/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   34.640175@2]- meson_uart ffd24000.serial: ttyS1 use xtal(24M) 24000000 change 0 to 9600
+[   34.642814@2]- meson_uart ffd24000.serial: ttyS1 use xtal(24M) 24000000 change 9600 to 9600
+[   34.651339@2]- meson_uart ffd24000.serial: ttyS1 use xtal(24M) 24000000 change 9600 to 115200
+[   34.723368@0]- meson_uart ffd24000.serial: ttyS1 use xtal(24M) 24000000 change 115200 to 1500000
+[   34.726635@0]- meson_uart ffd24000.serial: ttyS1 use xtal(24M) 24000000 change 1500000 to 1500000
+[   35.344141@2]- servicemanager: Caller(pid=4513,uid=1002,sid=u:r:bluetooth:s0) Could not find android.hardware.bluetooth.ranging.IBluetoothChannelSounding/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   35.361645@0]- servicemanager: Caller(pid=4513,uid=1002,sid=u:r:bluetooth:s0) Could not find android.hardware.bluetooth.ranging.IBluetoothChannelSounding/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   37.003049@2]- init: Sending signal 9 to service 'idmap2d' (pid 4070) process group...
+[   37.010244@3]- libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_4070
+[   37.013289@1]- init: Control message: Processed ctl.stop for 'idmap2d' from pid: 4168 (system_server)
+[   37.022936@1]- init: Service 'idmap2d' (pid 4070) received signal 9
+[   37.028225@1]- init: Sending signal 9 to service 'idmap2d' (pid 4070) process group...
+[   37.036642@1]- libprocessgroup: Failed to open /sys/fs/cgroup/uid_1000/pid_4070/cgroup.procs: No such file or directory
+[   38.406867@2]- binder: undelivered transaction 48930, process died.
+[   38.407600@3]- init: Service 'bootanim' (pid 4052) exited with status 0 oneshot service took 23.937000 seconds in background
+[   38.418837@3]- init: Sending signal 9 to service 'bootanim' (pid 4052) process group...
+[   38.427192@3]- libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1003/pid_4052
+[   38.545351@1]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find vendor.lineage.livedisplay.IAdaptiveBacklight/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   38.567935@3]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find vendor.lineage.livedisplay.IColorEnhancement/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   38.586350@0]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find vendor.lineage.livedisplay.IAutoContrast/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   38.592702@3]- random mac_addr: 00000000: 8a 5f 30 a5 79 0d                                ._0.y.
+[   38.593557@3]- type=1400 audit(1794977929.128:66): avc:  denied  { call } for  comm="WifiHandlerThre" scontext=u:r:system_server:s0 tcontext=u:r:init:s0 tclass=binder permissive=1
+[   38.628331@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find vendor.lineage.livedisplay.IDisplayColorCalibration/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   38.647523@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find vendor.lineage.livedisplay.IDisplayModes/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   38.666037@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find vendor.lineage.livedisplay.IReadingEnhancement/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   38.685406@3]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find vendor.lineage.livedisplay.IAntiFlicker/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   38.705093@0]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find vendor.lineage.livedisplay.IColorBalance/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   38.725762@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find vendor.lineage.livedisplay.ISunlightEnhancement/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   38.743365@2]- servicemanager: Caller(pid=4168,uid=1000,sid=u:r:system_server:s0) Could not find vendor.lineage.livedisplay.IPictureAdjustment/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   38.770663@2]- AidlLazyServiceRegistrar: Process has 1 (of 1 available) client(s) in use after notification apexservice has clients: 1
+[   38.774643@0]- apexd: markBootCompleted() received by ApexService
+[   38.783300@2]- AidlLazyServiceRegistrar: Shutdown prevented by forcePersist override flag.
+[   38.794478@2]- init: processing action (sys.boot_completed=1) from (/system/etc/init/hw/init.rc:1275)
+[   38.865120@0]- binder: 4721:4721 ioctl 40046210 ffaa0990 returned -22
+[   38.870625@1]- zram0: detected capacity change from 0 to 268435456
+[   38.899309@2]- mkswap: Swapspace size: 262140k, UUID=a44c1bbc-94d6-4e18-9574-cd290e998c99
+[   38.904012@1]- Adding 262140k swap on /dev/block/zram0.  Priority:-1 extents:1 across:262140k SS
+[   38.911905@3]- zram: Cannot change disksize for initialized device
+[   38.934291@1]- binder: 4724:4724 ioctl 40046210 ffaa0990 returned -22
+[   38.940546@2]- mkswap: Swapspace size: 262140k, UUID=f92eb2b3-81e9-4287-8a11-50e5dfe28bad
+[   39.309627@2]- binder: 4763:4763 ioctl 40046210 ffa38a30 returned -22
+[   39.330765@0]- binder: 4762:4762 ioctl 40046210 ffaa0990 returned -22
+[   39.345282@2]- start_addr=(0x20000), end_addr=(0x40000), buffer_size=(0x20000), smp_number_max=(16384)
+[   39.352641@3]- apexd: destroyCeSnapshotsNotSpecified() received by ApexService user_id : 0 retain_rollback_ids : []
+[   39.372584@2]- RTW: nolinked power save leave
+[   39.382085@0]- type=1400 audit(1794977929.920:67): avc:  denied  { read } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   39.393686@2]- RTW: wlan0- hw port(0) mac_addr =8a:5f:30:a5:79:0d
+[   39.393807@2]- RTW: p2p0- hw port(1) mac_addr =46:ef:bf:f8:32:50
+[   39.397088@3]- binder: 4778:4778 ioctl 40046210 ff9fd9d0 returned -22
+[   39.474612@0]- sdcardfs version 2.0
+[   39.474616@0]- sdcardfs: dev_name -> /data/media
+[   39.474617@0]- sdcardfs: options -> fsuid=1023,fsgid=1023,multiuser,derive_gid,default_normal,unshared_obb,mask=6,userid=0,gid=1015
+[   39.474622@0]- sdcardfs: mnt -> 00000000564f791f
+[   39.474691@0]- sdcardfs: mounted on top of /data/media type ext4
+[   39.476389@0]- Remount options were mask=23,gid=9997 for vfsmnt 000000005031d08e.
+[   39.476398@0]- sdcardfs : options - debug:1
+[   39.476400@0]- sdcardfs : options - gid:9997
+[   39.476401@0]- sdcardfs : options - mask:23
+[   39.476825@0]- Remount options were mask=7,gid=9997 for vfsmnt 000000000867c0fb.
+[   39.476831@0]- sdcardfs : options - debug:1
+[   39.476833@0]- sdcardfs : options - gid:9997
+[   39.476834@0]- sdcardfs : options - mask:7
+[   39.477223@0]- Remount options were mask=7,gid=9997 for vfsmnt 000000001eec9d21.
+[   39.477229@0]- sdcardfs : options - debug:1
+[   39.477231@0]- sdcardfs : options - gid:9997
+[   39.477232@0]- sdcardfs : options - mask:7
+[   39.757210@1]- binder: 4799:4799 ioctl 40046210 ffaa0990 returned -22
+[   39.762864@1]- binder: 4804:4804 ioctl 40046210 ffaa0990 returned -22
+[   40.094426@2]- apexd: Deleting unused dm device com.android.btservices
+[   40.100935@1]- binder: 4830:4830 ioctl 40046210 ffaa0990 returned -22
+[   40.117747@3]- apexd: Deleting unused dm device com.android.i18n
+[   40.141551@0]- binder: 4828:4828 ioctl 40046210 ffaa0990 returned -22
+[   40.143014@1]- binder: 4831:4831 ioctl 40046210 ffaa0990 returned -22
+[   40.150073@3]- apexd: Deleting unused dm device com.android.runtime
+[   40.171013@3]- apexd: Deleting unused dm device com.android.rkpd
+[   40.184813@1]- binder: 4848:4848 ioctl 40046210 ffaa0990 returned -22
+[   40.188421@3]- apexd: Deleting unused dm device com.android.healthfitness
+[   40.207727@2]- apexd: Deleting unused dm device com.android.apex.cts.shim
+[   40.707106@0]- binder: 4933:4933 ioctl 40046210 ffaa0990 returned -22
+[   41.084797@0]- binder: 4933:4933 ioctl 40046210 ffaa0228 returned -22
+[   41.130068@1]- binder: 4804:4962 ioctl 40046210 bc802920 returned -22
+[   41.135093@1]- resman: 13 appname:OMX-12, type=0
+[   41.188355@2]- binder: 4967:4967 ioctl 40046210 ff8c1160 returned -22
+[   41.308490@0]- binder: 4974:4974 ioctl 40046210 ffaa0990 returned -22
+[   41.517134@1]- binder: 4998:4998 ioctl 40046210 ffaa0990 returned -22
+[   41.653914@1]- binder: 5008:5008 ioctl 40046210 ffaa0990 returned -22
+[   41.916443@1]- binder: 5024:5024 ioctl 40046210 ffaa0990 returned -22
+[   42.078084@1]- binder: 5037:5037 ioctl 40046210 ffaa0990 returned -22
+[   42.079685@0]- binder: 5036:5036 ioctl 40046210 ffaa0990 returned -22
+[   42.271413@1]- binder: 5062:5062 ioctl 40046210 ffaa0990 returned -22
+[   42.287128@2]- init: Service 'apexd' (pid 3570) exited with status 0 oneshot service took 32.876999 seconds in background
+[   42.292705@2]- init: Sending signal 9 to service 'apexd' (pid 3570) process group...
+[   42.298303@3]- kworker/3:2: 163 output lines suppressed due to ratelimiting
+[   42.307838@2]- libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_3570
+[   42.531681@0]- binder: 5077:5077 ioctl 40046210 ffaa0990 returned -22
+[   42.700846@1]- binder: 4831:5097 ioctl 40046210 b8a6f640 returned -22
+[   42.726828@0]- binder: 5099:5099 ioctl 40046210 ffaa0990 returned -22
+[   42.951088@0]- binder: 5126:5126 ioctl 40046210 ffaa0990 returned -22
+[   43.105277@0]- binder: 5147:5147 ioctl 40046210 ffaa0990 returned -22
+[   43.176901@1]- binder: 5158:5158 ioctl 40046210 ffaa0990 returned -22
+[   43.459117@0]- type=1400 audit(1794977934.000:68): avc:  denied  { read } for  comm="ps" name="pid_max" dev="proc" ino=28833 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:proc_pid_max:s0 tclass=file permissive=1 app=com.xiaodianshi.tv.yst
+[   43.517710@0]- type=1400 audit(1794977934.000:69): avc:  denied  { open } for  comm="ps" path="/proc/sys/kernel/pid_max" dev="proc" ino=28833 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:proc_pid_max:s0 tclass=file permissive=1 app=com.xiaodianshi.tv.yst
+[   43.537186@0]- type=1400 audit(1794977934.044:70): avc:  denied  { read } for  comm="thread_backgrou" name="thermal" dev="sysfs" ino=9755 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=1 app=com.xiaodianshi.tv.yst
+[   43.586854@3]- RTW: wlan0- hw port(0) mac_addr =44:ef:bf:f8:32:50
+[   43.586955@3]- RTW: p2p0- hw port(1) mac_addr =46:ef:bf:f8:32:50
+[   43.596607@3]- ========== ACS (VER-3) ==========
+[   43.596609@3]- Best 24G Channel:8
+[   43.596610@3]- Best 5G Channel:44
+[   43.596610@3]- 
+[   43.603422@3]- RTW: nolinked power save enter
+[   43.614024@1]- audit: audit_lost=1 audit_rate_limit=5 audit_backlog_limit=64
+[   43.614027@1]- audit: rate limit exceeded
+[   43.719015@1]- binder: 5177:5177 ioctl 40046210 ffaa0990 returned -22
+[   43.835582@1]- type=1400 audit(1794977934.044:71): avc:  denied  { open } for  comm="thread_backgrou" path="/sys/class/thermal" dev="sysfs" ino=9755 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=1 app=com.xiaodianshi.tv.yst
+[   43.993090@1]- binder: 5189:5189 ioctl 40046210 ffaa0990 returned -22
+[   44.052068@1]- type=1400 audit(1794977934.136:72): avc:  denied  { read } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   44.063437@1]- type=1400 audit(1794977934.136:73): avc:  denied  { setopt } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   44.087204@1]- type=1400 audit(1794977934.136:74): avc:  denied  { write } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   44.102452@1]- type=1400 audit(1794977934.152:75): avc:  denied  { read } for  comm="thread_backgrou" name="u:object_r:wifi_prop:s0" dev="tmpfs" ino=11424 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:wifi_prop:s0 tclass=file permissive=1 app=com.xiaodianshi.tv.yst
+[   44.544472@1]- binder: 5217:5217 ioctl 40046210 ffaa0990 returned -22
+[   44.698856@3]- start_addr=(0x20000), end_addr=(0x40000), buffer_size=(0x20000), smp_number_max=(16384)
+[   44.718684@3]- RTW: nolinked power save leave
+[   44.726529@3]s RTW: rtw_set_802_11_connect(wlan0)  fw_state=0x00000008
+[   44.728249@3]d ------------[ cut here ]------------
+[   44.728259@0]- type=1400 audit(1794977935.268:105): avc:  denied  { read } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   44.748837@3]d WARNING: CPU: 3 PID: 4362 at net/wireless/nl80211.c:2599 nl80211_send_chandef+0x12c/0x138
+[   44.758269@3]d Modules linked in: 8822cs(O) media_sync(O) amvdec_av1(O) amvdec_mavs(O) amlogic_fbc_lib(PO) amvdec_ports(O) vpu(O) encoder(O) amvdec_avs2(O) amvdec_vp9(O) amvdec_vc1(O) amvdec_mmpeg4(O) amvdec_mmpeg12(O) amvdec_mmjpeg(O) amvdec_h265(O) amvdec_h264mvc(O) amvdec_mh264(O) aml_hardware_dmx(O) mali_kbase(O) stream_input(O) decoder_common(O) video_framerate_adapter(O) firmware(O) media_clock(O)
+[   44.793888@3]d 
+[   44.795624@3]d CPU: 3 PID: 4362 Comm: RTW_CMD_THREAD Tainted: P           O    4.9.337 #1
+[   44.803768@3]d Hardware name: Amlogic (DT)
+[   44.807842@3]d task: 000000009ad7a0d7 task.stack: 00000000f2828900
+[   44.814011@3]d PC is at nl80211_send_chandef+0x12c/0x138
+[   44.819282@3]d LR is at nl80211_send_chandef+0x24/0x138
+[   44.824482@3]d R1  : ffffff8020be3bd8, PFN:827e6
+[   44.829088@3]d R16 : ffffff800f5f6000, PFN:ab953
+[   44.833667@3]d R20 : ffffff8020be3bd8, PFN:827e6
+[   44.838261@3]d R24 : ffffff8020be3bd8, PFN:827e6
+[   44.842854@3]d R29 : ffffff8020be3b10, PFN:827e6
+[   44.847449@3]d R30 : ffffff8009c7b67c, PFN: 1c7b
+[   44.852041@3]d pc : [<ffffff8009c7b784>] lr : [<ffffff8009c7b67c>] pstate: 20c00149
+[   44.859667@3]d sp : ffffff8020be3b00
+[   44.863221@3]d x29: ffffff8020be3b10 x28: 0000000000000062 
+[   44.868767@3]d x27: 0000000000000001 x26: ffffffc0ab566000 
+[   44.874313@3]d x25: ffffffc0b2fa8000 x24: ffffff8020be3bd8 
+[   44.879860@3]d x23: ffffffc08b2cd014 x22: 000000000000006e 
+[   44.885406@3]d x21: 0000000000000000 x20: ffffff8020be3bd8 
+[   44.890953@3]d x19: ffffffc083bf4800 x18: 000000000000000a 
+[   44.896500@3]d x17: 0000000000000008 x16: ffffff800f5f6000 
+[   44.902046@3]d x15: 0000000000000081 x14: 0000000000005a24 
+[   44.907593@3]d x13: 00000000000000fe x12: 000000000000001c 
+[   44.913141@3]d x11: 0000000000000ec0 x10: 0000000020be3c5a 
+[   44.918687@3]d x9 : 0000000020be3c60 x8 : 000000000000ffc0 
+[   44.924234@3]d x7 : 0000000000000000 x6 : ffffffc08b2cd01c 
+[   44.929780@3]d x5 : 0000000000000000 x4 : 0000000000000004 
+[   44.935327@3]d x3 : 0000000000000007 x2 : 0000000000000004 
+[   44.940874@3]d x1 : ffffff8020be3bd8 x0 : 0000000000000000 
+[   44.946429@3]d 
+[   44.946429@3]d X6: 0xffffffc08b2ccf9c:
+[   44.951881@3]d cf9c  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   44.960287@3]d cfbc  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   44.968694@3]d cfdc  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   44.977100@3]d cffc  00000000 00000014 00000013 00000000 00000000 0000016e 00030008 00000007
+[   44.985507@3]d d01c  7379732f 2f6d6574 2f637465 62617478 2e73656c 6b636f6c 5b202d00 5d303a30
+[   44.993914@3]d d03c  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.002320@3]d d05c  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.010726@3]d d07c  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.019140@3]d 
+[   45.019140@3]d X19: 0xffffffc083bf4780:
+[   45.024680@3]d 4780  00000000 00010000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.033087@3]d 47a0  00000000 00000000 00000000 00000000 00000000 00000000 ffff0000 ffff0000
+[   45.041494@3]d 47c0  000000ba 000006c0 8d8f7800 ffffffc0 8d8f7800 ffffffc0 00000900 00000001
+[   45.049902@3]d 47e0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.058308@3]d 4800  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.066714@3]d 4820  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.075121@3]d 4840  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.083527@3]d 4860  00000000 00000000 00000000 00000000 00000000 00000000 0000001c 00000000
+[   45.091936@3]d 
+[   45.091936@3]d X23: 0xffffffc08b2ccf94:
+[   45.097480@3]d cf94  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.105888@3]d cfb4  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.114293@3]d cfd4  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.122701@3]d cff4  00000000 00000000 00000000 00000014 00000013 00000000 00000000 0000016e
+[   45.131107@3]d d014  00030008 00000007 7379732f 2f6d6574 2f637465 62617478 2e73656c 6b636f6c
+[   45.139513@3]d d034  5b202d00 5d303a30 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.147921@3]d d054  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.156327@3]d d074  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.164739@3]d 
+[   45.164739@3]d X25: 0xffffffc0b2fa7f80:
+[   45.170283@3]d 7f80  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.178687@3]d 7fa0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.187094@3]d 7fc0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.195500@3]d 7fe0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.203908@3]d 8000  6e616c77 00000030 00000000 00000000 00000000 00000000 bb97d0e0 ffffffc0
+[   45.212314@3]d 8020  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.220721@3]d 8040  00000000 00000000 00000007 00000000 b2fae050 ffffffc0 940bc050 ffffffc0
+[   45.229128@3]d 8060  0f55cde0 ffffff80 0f55cde0 ffffff80 b2fa8070 ffffffc0 b2fa8070 ffffffc0
+[   45.237536@3]d 
+[   45.237536@3]d X26: 0xffffffc0ab565f80:
+[   45.243081@3]d 5f80  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.251487@3]d 5fa0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.259894@3]d 5fc0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.268300@3]d 5fe0  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.276707@3]d 6000  00042c0f 00000000 00000000 00000000 00000000 00000000 00000002 00000003
+[   45.285114@3]d 6020  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.293521@3]d 6040  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.301927@3]d 6060  00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+[   45.310337@3]d 
+[   45.312069@3]d ---[ end trace e52d9d9d733ee6cb ]---
+[   45.316924@3]d Call trace:
+[   45.319611@3]d Exception stack(0xffffff8020be39a0 to 0xffffff8020be3ad0)
+[   45.326285@3]d 39a0: 0000000020c00149 0000000000000003 ffffff8009c7b784 ffffffc0f0871c10
+[   45.334343@3]d 39c0: 0000007fffffffff ffffffc083bf4800 0000000000000000 ffffff8020be3bd8
+[   45.342403@3]d 39e0: 0000000000000004 0000000000000007 0000000000000004 0000000000000000
+[   45.350463@3]d 3a00: ffffffc08b2cd01c 0000000000000000 000000000000ffc0 0000000020be3c60
+[   45.358523@3]d 3a20: 0000000020be3c5a 0000000000000ec0 000000000000001c 00000000000000fe
+[   45.366582@3]d 3a40: 0000000000005a24 0000000000000081 ffffff800f5f6000 0000000000000008
+[   45.374643@3]d 3a60: 000000000000000a ffffffc083bf4800 ffffff8020be3bd8 0000000000000000
+[   45.382703@3]d 3a80: 000000000000006e ffffffc08b2cd014 ffffff8020be3bd8 ffffffc0b2fa8000
+[   45.390763@3]d 3aa0: ffffffc0ab566000 0000000000000001 0000000000000062 ffffff8020be3b10
+[   45.398821@3]d 3ac0: ffffff8009c7b67c ffffff8020be3b00
+[   45.403940@3]d [ffffff8020be3b10+  32][<ffffff8009c7b784>] nl80211_send_chandef+0x12c/0x138
+[   45.412258@3]d [ffffff8020be3b30+  80][<ffffff8009c7b27c>] nl80211_ch_switch_notify+0xa0/0x194
+[   45.420838@3]d [ffffff8020be3b80+  96][<ffffff8009c7b3bc>] cfg80211_ch_switch_started_notify+0x4c/0x100
+[   45.430318@3]d [ffffff8020be3be0+ 128][<ffffff8002103cc8>] rtw_cfg80211_ch_switch_notify+0x84/0xac [8822cs]
+[   45.440021@3]d [ffffff8020be3c60+ 192][<ffffff8002090d38>] rtw_chk_start_clnt_join+0x4b0/0x5b0 [8822cs]
+[   45.449372@3]d [ffffff8020be3d20+ 144][<ffffff8002090670>] join_cmd_hdl+0x220/0x438 [8822cs]
+[   45.457772@3]d [ffffff8020be3db0+ 192][<ffffff800204d144>] rtw_cmd_thread+0x4b8/0x7f4 [8822cs]
+[   45.466259@3]d [ffffff8020be3e70+   0][<ffffff80090d3a6c>] kthread+0xf0/0x100
+[   45.473362@3]d [0000000000000000+   0][<ffffff8009083690>] ret_from_fork+0x10/0x40
+[   45.594996@1]- binder: 5253:5253 ioctl 40046210 ffaa0990 returned -22
+[   45.768893@0]s RTW: start auth
+[   45.771081@0]- RTW: auth success, start assoc
+[   45.775128@2]s RTW: assoc success
+[   45.778969@3]- RTW: ============ STA [bc:bd:84:b0:7b:63]  ===================
+[   45.781121@3]- RTW: mac_id : 0
+[   45.784191@3]- RTW: wireless_mode : 0x0b
+[   45.785039@0]- type=1400 audit(1794977936.316:107): avc:  denied  { read } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   45.785154@0]- type=1400 audit(1794977936.316:106): avc:  denied  { read } for  comm="binder:3950_1" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   45.785220@0]- type=1400 audit(1794977936.316:108): avc:  denied  { setopt } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   45.785280@0]- type=1400 audit(1794977936.316:109): avc:  denied  { write } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   45.809637@1]- audit: audit_lost=30 audit_rate_limit=5 audit_backlog_limit=64
+[   45.809640@1]- audit: rate limit exceeded
+[   45.852074@0]- binder: 5272:5272 ioctl 40046210 ffaa0990 returned -22
+[   45.871987@3]- RTW: mimo_type : 2
+[   45.875272@3]- RTW: static smps : N
+[   45.878725@3]- RTW: bw_mode : 40MHz, ra_bw_mode : 40MHz
+[   45.878784@0]- RTW: recv eapol packet 1/4
+[   45.880629@2]s RTW: send eapol packet 2/4
+[   45.891886@3]- RTW: rate_id : 0
+[   45.894982@3]- RTW: rssi : 44 (%), rssi_level : 0
+[   45.899644@3]- RTW: is_support_sgi : Y, is_vht_enable : N
+[   45.905083@3]- RTW: disable_ra : N, disable_pt : N
+[   45.909797@3]- RTW: is_noisy : N
+[   45.913041@3]- RTW: txrx_state : 0
+[   45.916378@3]- RTW: curr_tx_rate : CCK_1M (L)
+[   45.920716@3]- RTW: curr_tx_bw : 20MHz
+[   45.924432@3]- RTW: curr_retry_ratio : 0
+[   45.928364@3]- RTW: ra_mask : 0x000000000fffffff
+[   45.928364@3]- 
+[   45.939533@1]- RTW: recv eapol packet 3/4
+[   45.942776@3]s RTW: send eapol packet 4/4
+[   45.943419@2]- RTW: set pairwise key camid:0, addr:bc:bd:84:b0:7b:63, kid:0, type:AES
+[   45.951277@2]- RTW: set group key camid:1, addr:bc:bd:84:b0:7b:63, kid:1, type:TKIP
+[   46.009347@0]- binder: 5285:5285 ioctl 40046210 ffaa0990 returned -22
+[   46.108728@1]- Process IpClient.wlan0 granted CAP_NET_ADMIN from Android group net_admin.
+[   46.112687@1]-   Please update the .rc file to explictly set 'capabilities NET_ADMIN'
+[   46.121125@1]-   Implicit grants are deprecated and will be removed in the future.
+[   46.126896@1]- Process IpClient.wlan0 granted CAP_NET_ADMIN from Android group net_admin.
+[   46.134833@1]-   Please update the .rc file to explictly set 'capabilities NET_ADMIN'
+[   46.143712@1]-   Implicit grants are deprecated and will be removed in the future.
+[   46.150323@1]- Process IpClient.wlan0 granted CAP_NET_ADMIN from Android group net_admin.
+[   46.165992@1]-   Please update the .rc file to explictly set 'capabilities NET_ADMIN'
+[   46.168275@1]-   Implicit grants are deprecated and will be removed in the future.
+[   46.344456@0]- binder: 5305:5305 ioctl 40046210 ffaa0990 returned -22
+[   46.571857@0]- binder: 5318:5318 ioctl 40046210 ffaa0990 returned -22
+[   46.675180@1]d NOHZ: local_softirq_pending 08
+[   46.675262@1]d NOHZ: local_softirq_pending 08
+[   46.954045@0]- binder: 5336:5336 ioctl 40046210 ffaa0990 returned -22
+[   47.255185@0]d NOHZ: local_softirq_pending 08
+[   48.235319@2]d NOHZ: local_softirq_pending 08
+[   48.528811@2]d NOHZ: local_softirq_pending 08
+[   48.537283@2]d NOHZ: local_softirq_pending 08
+[   48.706716@2]d NOHZ: local_softirq_pending 08
+[   49.019457@0]d NOHZ: local_softirq_pending 08
+[   49.025597@2]d NOHZ: local_softirq_pending 08
+[   49.072889@2]d NOHZ: local_softirq_pending 08
+[   49.334111@0]- audit: audit_lost=43 audit_rate_limit=5 audit_backlog_limit=64
+[   49.342231@0]- audit: rate limit exceeded
+[   49.519772@3]- binder: 5393:5393 ioctl 40046210 ffa05860 returned -22
+[   49.549233@0]- binder: 5253:5397 ioctl 40046210 bd43c1c0 returned -22
+[   49.595533@3]- binder: 5407:5407 ioctl 40046210 ffdb1af0 returned -22
+[   59.742911@0]- binder: 5448:5448 ioctl 40046210 ff8e5f40 returned -22
+[   59.820674@2]- binder: 5454:5454 ioctl 40046210 ffdd3200 returned -22
+[   61.283859@0]- type=1400 audit(1794977951.824:136): avc:  denied  { setopt } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   61.295533@0]- type=1400 audit(1794977951.824:137): avc:  denied  { write } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   61.314010@0]- type=1400 audit(1794977951.852:138): avc:  denied  { read } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   62.798198@0]- fb: mem_free_work, free memory: addr:800000
+[   64.321051@0]- type=1400 audit(1796010089.295:139): avc:  denied  { call } for  comm="WifiHandlerThre" scontext=u:r:system_server:s0 tcontext=u:r:init:s0 tclass=binder permissive=1
+[   64.429504@0]- audit: audit_lost=46 audit_rate_limit=5 audit_backlog_limit=64
+[   64.430643@1]- type=1400 audit(1796010089.403:140): avc:  denied  { open } for  comm="getprop" path="/dev/__properties__/u:object_r:aac_drc_prop:s0" dev="tmpfs" ino=826 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:aac_drc_prop:s0 tclass=file permissive=1 app=com.xiaodianshi.tv.yst
+[   64.430768@1]- type=1400 audit(1796010089.403:141): avc:  denied  { getattr } for  comm="getprop" path="/dev/__properties__/u:object_r:aac_drc_prop:s0" dev="tmpfs" ino=826 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:aac_drc_prop:s0 tclass=file permissive=1 app=com.xiaodianshi.tv.yst
+[   64.430846@1]- type=1400 audit(1796010089.403:142): avc:  denied  { open } for  comm="getprop" path="/dev/__properties__/u:object_r:ab_update_gki_prop:s0" dev="tmpfs" ino=828 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:ab_update_gki_prop:s0 tclass=file permissive=1 app=com.xiaodianshi.tv.yst
+[   64.430913@1]- type=1400 audit(1796010089.403:143): avc:  denied  { getattr } for  comm="getprop" path="/dev/__properties__/u:object_r:ab_update_gki_prop:s0" dev="tmpfs" ino=828 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:ab_update_gki_prop:s0 tclass=file permissive=1 app=com.xiaodianshi.tv.yst
+[   64.430982@1]- type=1400 audit(1796010089.403:144): avc:  denied  { open } for  comm="getprop" path="/dev/__properties__/u:object_r:adaptive_haptics_prop:s0" dev="tmpfs" ino=829 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:adaptive_haptics_prop:s0 tclass=file permissive=1 app=com.xiaodianshi.tv.yst
+[   64.431047@1]- type=1400 audit(1796010089.403:145): avc:  denied  { getattr } for  comm="getprop" path="/dev/__properties__/u:object_r:adaptive_haptics_prop:s0" dev="tmpfs" ino=829 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:adaptive_haptics_prop:s0 tclass=file permissive=1 app=com.xiaodianshi.tv.yst
+[   64.595232@0]- audit: rate limit exceeded
+[   69.991509@2]- binder: 5486:5486 ioctl 40046210 ffc7c310 returned -22
+[   70.069017@1]- binder: 5492:5492 ioctl 40046210 ffe4a350 returned -22
+[   73.175325@3]- healthd: battery l=100 v=4 t=0.0 h=2 st=2 c=1100 fc=10000000 chg=u
+[   73.429694@1]- type=1400 audit(1796010098.403:606): avc:  denied  { setopt } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   73.443230@1]- type=1400 audit(1796010098.403:607): avc:  denied  { write } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   73.458778@1]- type=1400 audit(1796010098.423:608): avc:  denied  { read } for  comm="wpa_supplicant" scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=netlink_generic_socket permissive=1
+[   76.495265@1]- type=1400 audit(1796010101.467:609): avc:  denied  { call } for  comm="WifiHandlerThre" scontext=u:r:system_server:s0 tcontext=u:r:init:s0 tclass=binder permissive=1
+[   80.214933@1]- binder: 5504:5504 ioctl 40046210 ffdcddd0 returned -22
+[   80.288065@1]- binder: 5510:5510 ioctl 40046210 ffedbbe0 returned -22

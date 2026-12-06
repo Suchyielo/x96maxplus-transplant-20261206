@@ -1,0 +1,12 @@
+"schema_version" = 2
+
+["soc"]
+"name" = "sm1"
+"description" = "Amlogic SM1 (S905X3)"
+# Hardware facts source: the transplant project's notes/05 (full parse of
+# the stock losdtb FDT) and the LineageOS 4.9 kernel that runs on the box.
+# No upstream Linux DTS is pinned yet (TODO: select and pin one, the way
+# sm8550-common pins sm8550-mainline).
+
+["components"]
+"include" = ["ArmCpu", "ArmDTPlatform"]

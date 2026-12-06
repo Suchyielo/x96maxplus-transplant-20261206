@@ -1,0 +1,9 @@
+
+mw - memory write (fill)
+
+Usage:
+mw [.b, .w, .l, .q] address value [count]
+g12a_u212_v1#mw.l 0xdf800000 0xffffffff 64
+g12a_u212_v1#md.l 0xdf800000 4
+df800000: ffffffff ffffffff ffffffff ffffffff    ................
+g12a_u212_v1#

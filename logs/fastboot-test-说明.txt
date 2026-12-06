@@ -1,0 +1,68 @@
+X96max+ U-Boot fastboot 连通性测试 —— 过程说明
+日期：2026-11-29
+执行：lingling 上的本地 AI agent
+原则：只读测试。盒子侧只发了 `fastboot` 一条命令；PC 侧只用了 `fastboot --version` 和 `fastboot devices`。
+
+〇、现场条件（与任务书不同之处）
+- 串口已从 COM3 换到 COM5（仍是 CH340，USB\VID_1A86&PID_7523，115200 8N1，无流控，DTR/RTS 关闭）。
+- 老板发现盒子不接 DC、仅靠双公头 USB 线就能开机。因此本次“断电重上电”= 拔插双公头线；两轮之间换口本身就是一次断电重启。
+- 没有 DC 适配器在手边，全程靠 USB 供电。
+- fastboot 工具：D:\opoocode\X96max+\tools\platform-tools\fastboot.exe，version 37.0.1-15733141。
+
+一、结论（直接回答任务书的问题）
+- **黑色 USB 2.0 口：完全没有枚举。** U-Boot 启动时的 USB 探测是 `InUsbBurn / noSof / sof timeout`；进 fastboot 后串口只有 `g_dnl_register ... usb_dnl_fastboot` 一行，之后完全安静。Windows 设备管理器没有任何新设备，`fastboot devices` 20 秒内 10 次全为空。
+- **蓝色 USB 3.0 口：USB 电气层是通的，但 Windows 缺驱动，fastboot 仍然不可用。**
+  - U-Boot 启动时探测到主机：`InUsbBurn / [MSG]sof / Set Addr 10 / Get DT cfg x3 / Try connect time out`（PC 确实发了 SOF、SET_ADDRESS、GET_DESCRIPTOR）。
+  - 进 fastboot 后串口打印 4 次 `USB RESET` + 4 次 `SPEED ENUM` + 2 次 `sof timeout, reset usb phy tuning`。
+  - Windows 设备管理器出现了新设备（断电后消失，确认就是盒子）：
+      InstanceId     : USB\VID_18D1&PID_0D02\6&3AF0F9CE&0&7
+      Status         : Error，Problem Code 28（CM_PROB_FAILED_INSTALL，驱动未安装）
+      Hardware IDs   : USB\VID_18D1&PID_0D02&REV_9999 ; USB\VID_18D1&PID_0D02
+      Compatible IDs : USB\COMPAT_VID_18D1&Class_FF&SubClass_42&Prot_03 等（FF/42/03 = fastboot 接口）
+      Location       : Port_#0007.Hub_#0001（与 CH340 同一个根集线器）
+      LastArrivalDate: 2026-11-29 13:50:43
+  - 因为是 Code 28，没有驱动绑定，`fastboot devices` 在 20 秒轮询窗口内一直为空，13:52:03 再查仍为空。
+  - 按任务书规定没有安装任何驱动，因此到此为止。
+
+对后续的含义（事实陈述，正式判断由老板和 Muse 做）：
+- 蓝色口在 U-Boot 下确实能作为 fastboot 设备被 PC 看见，瓶颈在 Windows 驱动层，不在盒子 USB 硬件。
+- 黑色口在 U-Boot 下没有任何 USB 活动。
+- 目前 `fastboot boot` 测试路径还不能直接用；若允许装 Google USB Driver / WinUSB 绑定 VID_18D1&PID_0D02，才可能继续验证。
+
+二、两轮时间线与操作
+第 1 轮：黑色 USB 2.0 口
+- 13:47:57 开始串口记录（COM5，日志 serial-20261129-fastboot-test-usb2.log）
+- 老板把双公线从蓝色口拔下插到黑色口（同时完成断电重上电）
+- 13:48:53 捕获 "Hit Enter ... -- : 1"，立即发回车（另补 2 个保险回车）
+- 13:48:54 检出提示符 g12a_u212_v1#，发送唯一一条 U-Boot 命令：`fastboot`
+- 13:49:07–13:49:26 每 2 秒跑一次 `fastboot devices`，10 次全空
+- 13:49:26–13:49:36 查设备管理器（无新设备），结束记录
+- fastboot 模式停留约 42 秒
+
+第 2 轮：蓝色 USB 3.0 口
+- 13:49:45 开始串口记录（日志 serial-20261129-fastboot-test-usb3.log）
+- 老板把线从黑色口拔下插到蓝色口（断电重上电）
+- 13:50:27 捕获 "Hit Enter"，发回车
+- 13:50:28 检出提示符，发送 `fastboot`
+- 13:50:34–13:50:53 每 2 秒一次 `fastboot devices`，10 次全空
+- 13:50:43 Windows 记录到新设备到达（VID_18D1&PID_0D02，Code 28）
+- 13:51:34 结束记录（fastboot 模式约 2 分 06 秒，在 3 分钟纪律内）
+- 13:52:03 复查 `fastboot devices` 仍为空
+- 13:53 老板拔线断电；复查 VID_18D1 设备已消失
+
+三、执行纪律确认
+- 盒子侧：只在提示符下执行了 `fastboot`；没有 setenv/saveenv、没有写分区、没有改启动项、没有刷写。
+- PC 侧：只用了 `fastboot --version` 和 `fastboot devices`；没有 getvar（设备未列出）、没有 continue/reboot、没有 flash/erase/oem/set_active/update/boot。
+- 没有安装或修改任何驱动、没有装 Amlogic USB Burning Tool、没有改系统设置。
+- UART 3.3V 始终未接；没有带电插拔 UART 线（只按步骤拔插 USB 线）。
+- 两轮都一次打中提示符，无重试、无乱码、无复位、无异常发热报告。
+
+四、交付文件
+- D:\caogao\serial-20261129-fastboot-test-usb2.log            第 1 轮原始串口日志
+- D:\caogao\serial-20261129-fastboot-test-usb2-meta.log       第 1 轮发送/阶段记录
+- D:\caogao\serial-20261129-fastboot-test-usb3.log            第 2 轮原始串口日志
+- D:\caogao\serial-20261129-fastboot-test-usb3-meta.log       第 2 轮发送/阶段记录
+- D:\caogao\fastboot-test-pc.txt                              PC 侧全部命令原文输出与结论摘要
+- D:\caogao\fastboot-pnp-before-usb2.txt / -during-usb2.txt    第 1 轮设备管理器快照
+- D:\caogao\fastboot-pnp-before-usb3.txt / -during-usb3.txt    第 2 轮设备管理器快照
+- D:\caogao\fastboot-round.ps1                                本轮用的只读抓取脚本（只能发 CR 和 fastboot）

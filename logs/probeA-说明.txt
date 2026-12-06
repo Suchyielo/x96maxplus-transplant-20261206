@@ -1,0 +1,95 @@
+探针 A —— 分阶段 bootm 检查 /chosen（+ 裸 FDT 接受度）说明
+日期：2026-11-29
+执行：lingling 上的本地 AI agent（老板配合：两遍插拔线）
+原则：只装载、不启动。全程没有发 `bootm go`、没有发无子命令的 `bootm`，没有 booti/go/reset，没有写介质、没有改 env。
+
+一、结论摘要
+- 第一遍（losdtb.img + losboot.img）：staged bootm 全程成功；`bootm fdt` 把 DT 放到 `000000001ffe5000`，但在**该 FDT 上 `fdt print /chosen` 返回 `libfdt fdt_path_offset() returned FDT_ERR_NOTFOUND` —— /chosen 节点根本不存在**，更没有 linux,initrd-start/end。原始 losdtb.img 本身也没有 /chosen。
+- 第二遍（dtb.img + losboot.img）：**dtb.img 是裸 FDT**（`fdt addr 1000000` 成功、无报错），原始 `/chosen` 存在但为空（`chosen { };`）。staged bootm 一路走到 `bootm fdt`（`000000001ffeb000`）无 multi-dtb 报错，**bootm fdt 之后 /chosen 仍为空**。
+- **重要保留意见（务必看第五节）**：U-Boot 的 initrd 属性是在 `bootm go` 前的 OS_PREP 阶段由 `fdt_initrd()` 写入的；本探针按任务书停在 `bootm fdt`，看不到那一步。所以本探针只能证明“**fdt 阶段不写 /chosen**”，不能直接证明“内核交接不经过 /chosen”。
+
+二、第一遍：losdtb + losboot（回答 Q1）
+发送序列（逐条，原文见日志）：
+```
+fatload mmc 1:15 1000000 losdtb.img
+fdt addr 1000000
+fdt print /chosen
+fatload mmc 1:15 1080000 losboot.img
+bootm start
+bootm loados
+bootm ramdisk
+bootm fdt
+fdt addr 000000001ffe5000
+fdt print /chosen
+```
+关键输出（原文）：
+- `reading losdtb.img / 94504 bytes read in 5 ms (18 MiB/s)`
+- **losdtb 的 `fdt addr 1000000`：无任何报错输出 = 成功**（与任务书“大概率 bad magic”的预期不同；losdtb.img 实际也是裸 FDT，不是多 DTB 容器）
+- `fdt print /chosen`（原始 losdtb）：`libfdt fdt_path_offset() returned FDT_ERR_NOTFOUND`
+- `bootm start`：`## Booting Android Image at 0x01080000 ...`，随后 `load dtb from 0x1000000 ...... / Amlogic multi-dtb tool / Single dtb detected / find 1 dtbos / dtbos to be applied: 0 / Apply dtbo 0`
+- `bootm loados`：`kernel loaded at 0x01080000, end = 0x027cc020`
+- **`bootm ramdisk`：`Loading Ramdisk to d3cb6000, end d3e4c436 ... OK`**（起止基准：d3cb6000 – d3e4c436）
+- **`bootm fdt`：`Loading Device Tree to 000000001ffe5000, end 000000001ffff2dd ... OK`**
+- 对最终 FDT（`fdt addr 000000001ffe5000` 成功）执行 `fdt print /chosen`：
+```
+libfdt fdt_path_offset() returned FDT_ERR_NOTFOUND
+```
+→ **最终 FDT 里没有 /chosen 节点**（不是“空节点”，是节点不存在）。
+
+三、第二遍：dtb.img + losboot（回答 Q2）
+发送序列同上，只是把 losdtb.img 换成 dtb.img。
+关键输出（原文）：
+- `reading dtb.img / 73342 bytes read in 5 ms (14 MiB/s)`
+- **`fdt addr 1000000`：无报错 = 成功 → dtb.img 是裸 FDT**（U-Boot 直接认它的头）
+- 原始 `fdt print /chosen`：
+```
+chosen {
+};
+```
+- `bootm start`：`## Booting Android Image at 0x01080000 ...`，`load dtb from 0x1000000 ...... / Amlogic multi-dtb tool / Single dtb detected / find 1 dtbos / dtbos to be applied: 0 / Apply dtbo 0` —— **无 multi-dtb 报错**
+- `bootm loados`：`kernel loaded at 0x01080000, end = 0x027cc020`
+- `bootm ramdisk`：`Loading Ramdisk to d3cb6000, end d3e4c436 ... OK`
+- `bootm fdt`：`Loading Device Tree to 000000001ffeb000, end 000000001fffff33 ... OK`
+- 对最终 FDT（`fdt addr 000000001ffeb000`）执行 `fdt print /chosen`：
+```
+chosen {
+};
+```
+→ **bootm fdt 之后 /chosen 仍为空节点，没有任何 linux,initrd-start / linux,initrd-end**。
+
+四、对账（ramdisk 落点 vs /chosen）
+- 两遍 ramdisk 落点完全一致：`d3cb6000` – `d3e4c436`（大小 `0x196436` ≈ 1.66 MB）。
+- 两遍最终 FDT 的 /chosen：第一遍不存在该节点，第二遍为空节点；**都没有与 d3cb6000/d3e4c436 对应的 initrd 属性**。
+- 这说明：在 `bootm fdt` 结束这一时刻，bootm 尚未把 initrd 写进 /chosen。
+
+五、重要保留意见（写报告/判读时请保留）
+1. U-Boot 的 bootm 是分状态的：start → loados → ramdisk → fdt → **OS_PREP(go 前) → OS_GO**。
+   `linux,initrd-start/end` 的写入发生在 **OS_PREP**（`image_setup_libfdt()` → `fdt_initrd()`），且 `fdt_initrd()` 在 /chosen 不存在时会**创建**该节点。本探针按任务书只做到 `bootm fdt`，**没有进入 OS_PREP**，因此“fdt 阶段之后 /chosen 为空”不能直接推出“内核交接不经过 /chosen”。
+2. 侧面证据：之前两轮真正启动的日志里，内核都打印了 `Freeing initrd memory: 1624K`（1624K ≈ 1.66 MB，正好对应上面 ramdisk 的大小），说明 initrd 信息**确实到达了内核**。既然 fdt 阶段没写，最合理的解释就是 go 前的 OS_PREP 写了 /chosen。
+3. 若要把这一条在不启动内核的前提下钉死，下一支探针可用 **`bootm prep`**（只跑 OS_PREP，不 go），随后 `fdt print /chosen`；不过 `bootm prep` 不在本任务书白名单内，需老板/Muse 另行批准。
+4. 因此对 Q1 的准确表述是：**“bootm 的 fdt 阶段不写 /chosen（不创建、不加属性）”**；至于整个 bootm 交接是否用 /chosen，本探针无法单独定案，倾向“是（在 OS_PREP 写入）”。
+
+六、时长与发热
+- 第一遍：约 14:49:52 上电 → 约 14:51:58 断电，**通电约 2 分 06 秒**（命令在 14:50:02 前全部跑完，其余为停在提示符的空闲时间）。
+- 第二遍：约 14:54:58 上电 → 约 14:56:45 断电，**通电约 1 分 50 秒**。
+- 老板确认：两遍合计约 4 分钟，盒子发热正常、无异常、无异味。
+
+七、过程说明（如实记录，不影响数据有效性）
+- 第一遍：脚本的“等待提示符”判断有缺陷（把回车后屏幕上已有的旧提示符当成了命令完成的标志），导致 10 条命令在约 0.5 秒内连发。U-Boot 串口输入按行缓存、**按顺序执行**，原始日志中回显与输出顺序完全正确、无丢命令，数据有效。
+- 第二遍：已修正为“只认命令发出后新产生的提示符”，实测每条 0.4–0.7 秒，逐条执行（meta 里时间戳可见）。
+- 两遍都只发了白名单命令；没有任何 go/启动命令。
+
+八、合规自查（对照任务书第 5 节）
+- 未发 `bootm go`、未发无子命令 `bootm`、未发 booti/go/reset。
+- 只用了 fatload / fdt addr / fdt print / bootm start|loados|ramdisk|fdt；`fdt` 只用 addr 与 print。
+- 未写介质、未改 env、未动文件/接线，3.3V 未接。
+
+九、交付物
+- `serial-20261129-probeA.log` —— 两遍连续的原始串口日志（22,614 字节，未删改，meta 有 PASS 1 / PASS 2 分界）
+- `serial-20261129-probeA-meta.log` —— 每条命令的发送/完成时间与解析结果
+- `probe-a.ps1` —— 本轮脚本（含白名单 deny-list 自检）
+- 本文件 —— 说明
+
+十、对两个问题的直接回答（供判读）
+- Q1（bootm 是否在 fdt 阶段写 /chosen）：**不写**。第一遍最终 FDT 无 /chosen（FDT_ERR_NOTFOUND）；第二遍最终 FDT 的 /chosen 与原始一样是空节点。是否在 go 前 OS_PREP 写入，需 `bootm prep` 或启动侧证据进一步确认（倾向：会写）。
+- Q2（dtb.img 的形式与接受度）：**dtb.img 是裸 FDT**（73,342 字节），`fdt addr` 直接成功；bootm 的 multi-dtb 工具报 `Single dtb detected` 并 `Apply dtbo 0`，一路走到 `bootm fdt` 无报错 → **裸 FDT 可被本 U-Boot 接受，固件 DTB 可以按裸 FDT 打包**。另外 losdtb.img 也是裸 FDT（94,504 字节），不是容器。

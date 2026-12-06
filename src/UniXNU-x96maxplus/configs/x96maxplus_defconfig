@@ -1,0 +1,23 @@
+# Kernel configuration: CONFIG_XNU_<NAME> becomes XNU_<NAME> for the kernel build script.
+# y and n are 1 and 0, a quoted string or a number is passed through, {tree} is the build tree.
+# v1 (2026-11-30): the examples/device set, unchanged, for the first resolver pass.
+# v2 (2026-11-30): + NATIVE_RAM_BLOCK (Stage 6 Data image path; the flag was
+# set by no fragment, notes/22). ARMCPU stays: WP10 (notes/23) settled on a
+# GICv2 backend fork of ArmCpu rather than replacing the component.
+# v3 (2026-11-30): NATIVE_RAM_BLOCK removed again (WP9 round 3, E0048/F0039) —
+# RamBlock is WP12 scope; see the [components] note in board.toml.
+# v4 (2026-11-30, WP12): NATIVE_RAM_BLOCK back on, now with the self-produced
+# storage-ABI audit (work/wp12/interface-audit.json, notes/36).
+CONFIG_XNU_SOURCE_CORECRYPTO14=y
+CONFIG_XNU_SOURCE_PTHREAD=y
+CONFIG_XNU_ARM_DT_PLATFORM=y
+CONFIG_XNU_ARMCPU=y
+CONFIG_XNU_NATIVE_RAM_BLOCK=y
+CONFIG_XNU_NATIVE_MESON_MMC=y
+CONFIG_XNU_OWNER_ROOT_AUDIT=y
+CONFIG_XNU_OWNER_ROOT_TRUST=y
+CONFIG_XNU_OWNER_CACHE_MOUNT=y
+CONFIG_XNU_OWNER_CACHE_STARTUP=y
+CONFIG_XNU_CRYPTO_BOOTSTRAP="prelinked"
+# CONFIG_XNU_NATIVE_UFS is not set
+# CONFIG_XNU_NATIVE_ADRENO is not set
